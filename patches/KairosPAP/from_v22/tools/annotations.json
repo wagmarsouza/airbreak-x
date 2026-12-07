@@ -1,0 +1,91 @@
+{
+ "name": "KPAP comfort layer for SX567-0401 ASV (v22 -> v23)",
+ "description": "Adds the setting 'KPAP' (Off / On) to the clinical Settings list, shown only in the modes CPAP and AutoSet, right before Mask, and the comfort layer it switches: with KPAP On in those two modes the final pressure command is lowered within each breath (two drops during inspiration, given back before the end of expiration), following the reference model of the KPAP study package; the therapy pressure itself (the CPAP setting, the AutoSet algorithm) is not changed. With KPAP Off, or in any other mode, the pressure command is the factory one. Default Off. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the v22 ASV image (v21 + Auto Light).",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v22_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v23_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "var_name_string",
+   "address": "0x0800894A",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXM (id 0x023D) descriptor: name string 222 (empty) -> 125"
+  },
+  {
+   "id": "var_option_strings",
+   "address": "0x08008954",
+   "length": 2,
+   "kind": "data",
+   "title": "Option variable RXM descriptor: option strings base 222 (empty) -> 318 (the factory Off, On)"
+  },
+  {
+   "id": "string_125_pointers",
+   "address": "0x08020994",
+   "length": 28,
+   "kind": "data",
+   "title": "String 125: the 7 language pointers in the raw string table now point at the new text"
+  },
+  {
+   "id": "card_record_code",
+   "address": "0x0803BD00",
+   "length": 132,
+   "kind": "payload",
+   "title": "Injected code (kpap.c): kp_epr_step, which lowers the expiratory pressure the SD card records while KPAP gives relief; in factory-erased flash of the configuration block",
+   "file": "payload/kpap_card_record.bin"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x0803F400",
+   "length": 1692,
+   "kind": "payload",
+   "title": "Injected code (kpap.c): kp_pressure_final, kp_menu_hook and their helpers, in factory-erased flash of the configuration block",
+   "file": "payload/kpap_code.bin"
+  },
+  {
+   "id": "texts",
+   "address": "0x0803FD5A",
+   "length": 35,
+   "kind": "data",
+   "title": "String 125 (\"KPAP\") for the seven languages (UTF-8, NUL-terminated) in erased configuration-block flash"
+  },
+  {
+   "id": "list_capacity",
+   "address": "0x08061FBA",
+   "length": 1,
+   "kind": "code",
+   "title": "Clinical Settings list capacity 80 -> 81 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_mask_item",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the Mask item, bl roof_menu_hook (Roof 12cmH2O) -> bl kp_menu_hook"
+  },
+  {
+   "id": "menu_registry_record",
+   "address": "0x080637CE",
+   "length": 8,
+   "kind": "data",
+   "title": "airbreak custom-menu registry: new record {container 0x7F, option item, variable 0x023D, mode mask 0x00000003 = CPAP and AutoSet} in place of the terminator"
+  },
+  {
+   "id": "epr_step_pointer",
+   "address": "0x080F886C",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the expiratory relief (EPR) module: pass routine 0x080BC081 -> kp_epr_step (which calls it first)"
+  },
+  {
+   "id": "pressure_final_pointer",
+   "address": "0x080F93D0",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the final-pressure module: entry 0x080BC993 (pressure_limit_max_difference) -> kp_pressure_final"
+  }
+ ]
+}

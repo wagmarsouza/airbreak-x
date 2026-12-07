@@ -1,0 +1,57 @@
+
+pal_08064E8C.elf:     file format elf32-littlearm
+
+Contents of section .text:
+ 80fcd18 10b50446 4ff40f70 6af751f9 6ef7bbfa  ...FO..pj.Q.n...
+ 80fcd28 2046bde8 104068f7 5fbf2de9 f0410646   F...@h._.-..A.F
+ 80fcd38 0f464ff4 0f700021 69f708f8 0446a0b1  .FO..p.!i....F..
+ 80fcd48 d0f80080 0c4b9845 0bd17c20 67f702f8  .....K.E..| g...
+ 80fcd58 054630b1 7c224146 6bf7e4fb 074beb64  .F0.|"AFk....K.d
+ 80fcd68 25602146 304668f7 8df83946 3046bde8  %`!F0Fh...9F0F..
+ 80fcd78 f04168f7 87b800bf 14370f08 19cd0f08  .Ah......7......
+
+Disassembly of section .text:
+
+080fcd18 <pal_leave_edit>:
+ 80fcd18:	b510      	push	{r4, lr}
+ 80fcd1a:	4604      	mov	r4, r0
+ 80fcd1c:	f44f 700f 	mov.w	r0, #572	@ 0x23c
+ 80fcd20:	f76a f951 	bl	8066fc6 <fw_text_or_float+0x1271>
+ 80fcd24:	f76e fabb 	bl	806b29e <fw_memcpy+0x2d71>
+ 80fcd28:	4620      	mov	r0, r4
+ 80fcd2a:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+ 80fcd2e:	f768 bf5f 	b.w	8065bf0 <fw_add_item+0xd63>
+
+080fcd32 <pal_menu_hook>:
+ 80fcd32:	e92d 41f0 	stmdb	sp!, {r4, r5, r6, r7, r8, lr}
+ 80fcd36:	4606      	mov	r6, r0
+ 80fcd38:	460f      	mov	r7, r1
+ 80fcd3a:	f44f 700f 	mov.w	r0, #572	@ 0x23c
+ 80fcd3e:	2100      	movs	r1, #0
+ 80fcd40:	f769 f808 	bl	8065d54 <fw_option_leave_edit+0x163>
+ 80fcd44:	4604      	mov	r4, r0
+ 80fcd46:	b1a0      	cbz	r0, 80fcd72 <pal_menu_hook+0x40>
+ 80fcd48:	f8d0 8000 	ldr.w	r8, [r0]
+ 80fcd4c:	4b0c      	ldr	r3, [pc, #48]	@ (80fcd80 <pal_menu_hook+0x4e>)
+ 80fcd4e:	4598      	cmp	r8, r3
+ 80fcd50:	d10b      	bne.n	80fcd6a <pal_menu_hook+0x38>
+ 80fcd52:	207c      	movs	r0, #124	@ 0x7c
+ 80fcd54:	f767 f802 	bl	8063d5c <fw_malloc-0x1>
+ 80fcd58:	4605      	mov	r5, r0
+ 80fcd5a:	b130      	cbz	r0, 80fcd6a <pal_menu_hook+0x38>
+ 80fcd5c:	227c      	movs	r2, #124	@ 0x7c
+ 80fcd5e:	4641      	mov	r1, r8
+ 80fcd60:	f76b fbe4 	bl	806852c <fw_variable_get+0x1565>
+ 80fcd64:	4b07      	ldr	r3, [pc, #28]	@ (80fcd84 <pal_menu_hook+0x52>)
+ 80fcd66:	64eb      	str	r3, [r5, #76]	@ 0x4c
+ 80fcd68:	6025      	str	r5, [r4, #0]
+ 80fcd6a:	4621      	mov	r1, r4
+ 80fcd6c:	4630      	mov	r0, r6
+ 80fcd6e:	f768 f88d 	bl	8064e8c <fw_malloc+0x112f>
+ 80fcd72:	4639      	mov	r1, r7
+ 80fcd74:	4630      	mov	r0, r6
+ 80fcd76:	e8bd 41f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, lr}
+ 80fcd7a:	f768 b887 	b.w	8064e8c <fw_malloc+0x112f>
+ 80fcd7e:	bf00      	nop
+ 80fcd80:	080f3714 	.word	0x080f3714
+ 80fcd84:	080fcd19 	.word	0x080fcd19

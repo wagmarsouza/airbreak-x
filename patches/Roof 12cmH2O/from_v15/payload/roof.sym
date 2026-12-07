@@ -1,0 +1,10 @@
+0803feec D roof_sub2_node
+0803fef8 d roof_sub2_char
+0803ff00 d roof_sub2_bits
+0805fb54 T roof_menu_hook
+0805fb7a T roof_ceiling_hook
+0805fb9e T roof_title_id_hook
+0809990e T roof_pick
+08099910 t roof_pick_body
+0809992a T roof_label_id_hook
+080fd9b1 A roof_chain

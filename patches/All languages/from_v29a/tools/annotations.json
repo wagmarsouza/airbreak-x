@@ -1,0 +1,55 @@
+{
+ "name": "All languages for SX567-0401 ASV (v29a -> v29)",
+ "description": "Languages of the Language setting. The image has the text tables of seven languages (English, Francais, Deutsch, Italiano, Espanol, Portugues, Nederlands) but offers only the ones the configuration of the machine allows. Two reads of the mask of allowed languages (in the factory routine that tells whether an option may be offered and in the one that checks the language in use) are redirected to injected code, which changes the mask as this variant says; the configuration itself is not changed. The row name 'Target RH (%)', a text of the base package that was the same in every language, gets its translations. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). This variant: all seven languages are offered; the Language row is created in the factory in-place style (one window, the dial goes through the languages on the row), because the pool of menu windows of this image has no room for a longer Language page. Input: the v29a ASV image (v27 + Mode HFT), build of 2026-11-23.",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29a_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29_7_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "target_rh_record",
+   "address": "0x08004818",
+   "length": 8,
+   "kind": "data",
+   "title": "String record 183 (\"Target RH (%)\", a row name of the base package that was the same text in the seven languages): longest text 13 -> 14, index array -> 0x0803AF40"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x0803AF00",
+   "length": 60,
+   "kind": "payload",
+   "title": "Injected code (all_languages.c): al_lang_allowed, al_lang_mask and al_lang_row, in factory-erased flash of the configuration block",
+   "file": "payload/al_code.bin"
+  },
+  {
+   "id": "new_strings",
+   "address": "0x0803AF40",
+   "length": 136,
+   "kind": "data",
+   "title": "Index array (one entry per language), seven raw string pointers and the texts of string 183 in the seven languages: \"Target RH (%)\", \"HR cible (%)\", \"Ziel-rF (%)\", \"UR target (%)\", \"HR deseada (%)\", \"UR alvo (%)\", \"Doel-RV (%)\""
+  },
+  {
+   "id": "hook_language_row",
+   "address": "0x080627B2",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that creates the Language row, bl 0x08065D54 (factory of option rows) -> bl al_lang_row (the \"in place\" branch of that factory: the row takes one menu window instead of a page with one window per language)"
+  },
+  {
+   "id": "hook_language",
+   "address": "0x0806A8C4",
+   "length": 4,
+   "kind": "hook",
+   "title": "Allowed options of the Language setting (inside the factory routine 0x0806A894): the call that reads the mask of the languages the machine configuration allows, bl 0x08066F9E -> bl al_lang_allowed (that mask, then OR 0x1AF: English, Francais, Deutsch, Italiano, Espanol, Portugues, Nederlands)"
+  },
+  {
+   "id": "hook_language_check",
+   "address": "0x080765F2",
+   "length": 4,
+   "kind": "hook",
+   "title": "Check of the language in use against the allowed languages (inside the factory routine 0x080765B2): ldr r1, [r1, #0x40] ; blx r1 (the read method of the accessor of word variable 7) -> bl al_lang_mask (the same call; then OR 0x1AF: English, Francais, Deutsch, Italiano, Espanol, Portugues, Nederlands)"
+  }
+ ]
+}

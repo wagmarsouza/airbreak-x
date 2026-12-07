@@ -1,0 +1,41 @@
+{
+ "name": "Ramp Auto in every mode for SX567-0401 ASV (airbreak-plus base image)",
+ "description": "Makes Ramp Time = Auto work in every therapy mode of the ASV image. The input images already show the Auto option in every mode, but only CPAP, AutoSet and VAuto act on it. This patch (1) adds a stable-breathing criterion on the flow signal to the sleep-onset detector for the modes whose breath analysis the factory criterion cannot use (S, ST, T, PAC, iVAPS, ASV, ASVAuto), and (2) gives the ASV ramp, which only knows a timed ramp, the Auto behaviour: wait at the start EPAP, then ramp at 1 cmH2O per minute from sleep onset, within the 30-minute window. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the ASV base image produced by the Base iVAPS+AutoEPAP patch.",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-RampAuto.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "hook_onset",
+   "address": "0x080BA60A",
+   "length": 4,
+   "kind": "hook",
+   "title": "Sleep-onset detector tick: the call of the stable-breathing criterion, bl 0x080BA654 -> bl ra_onset_hook (which calls 0x080BA654 first)"
+  },
+  {
+   "id": "hook_settings_auto",
+   "address": "0x080EB89E",
+   "length": 4,
+   "kind": "hook",
+   "title": "Ramp settings handler, Ramp Time = Auto: mov.w r1,#-1 -> bl ra_settings_auto (stores -1 as Ramp Time, returns the 30-minute window in r1)"
+  },
+  {
+   "id": "settings_auto_nops",
+   "address": "0x080EB8A2",
+   "length": 4,
+   "kind": "code",
+   "title": "Ramp settings handler, Ramp Time = Auto: str r1,[r0] ; movs r1,#0 -> nop ; nop (the timed ramp time now receives the window instead of 0)"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x080FCE28",
+   "length": 364,
+   "kind": "payload",
+   "title": "Injected code (rampauto.c): ra_onset_hook and ra_settings_auto, in factory-erased flash below the airbreak-plus payload area",
+   "file": "payload/rampauto_code.bin"
+  }
+ ]
+}

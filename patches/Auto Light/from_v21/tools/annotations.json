@@ -1,0 +1,97 @@
+{
+ "name": "Auto Light (On / Off) for SX567-0401 ASV (v21 -> v22)",
+ "description": "Adds the setting 'Auto Light' (On / Off) to both My Options lists, below Run Mask Fit (and below Col. Palette when that patch is present) and above Airplane Mode. On keeps the factory behaviour: the display and the key lights dim and then go off some time after the last key press. Off keeps them lit: the display time-out routine then returns without dimming, as it already does for the factory variable ZBO. The setting takes effect at once and is stored with the persistent settings (variable RXW, id 0x023F). No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the v21 ASV image (v20 + Ramp Auto).",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v21_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v22_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "string_96_max_len",
+   "address": "0x08004560",
+   "length": 1,
+   "kind": "data",
+   "title": "String 96 record in the string directory: maximum length 10 -> 13"
+  },
+  {
+   "id": "var_name_string",
+   "address": "0x08008972",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXW (id 0x023F) descriptor: name string 222 (empty) -> 96"
+  },
+  {
+   "id": "var_option_strings",
+   "address": "0x0800897C",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXW descriptor: option strings base 222 (empty) -> 186 (On, Off)"
+  },
+  {
+   "id": "string_96_pointers",
+   "address": "0x08020550",
+   "length": 28,
+   "kind": "data",
+   "title": "String 96: the 7 language pointers in the raw string table now point at the new texts"
+  },
+  {
+   "id": "string_186_187_pointers",
+   "address": "0x08021B84",
+   "length": 56,
+   "kind": "data",
+   "title": "Strings 186 and 187: the 14 language pointers (2 strings x 7 languages) now point at the new texts"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x0803FC00",
+   "length": 74,
+   "kind": "payload",
+   "title": "Injected code (autolight.c): al_menu_hook and al_timeout_gate, in factory-erased flash at the top of the configuration block",
+   "file": "payload/autolight_code.bin"
+  },
+  {
+   "id": "texts",
+   "address": "0x0803FD7D",
+   "length": 131,
+   "kind": "data",
+   "title": "Strings 96, 186 and 187 in seven languages (UTF-8, NUL-terminated) in erased configuration-block flash"
+  },
+  {
+   "id": "list_a_capacity",
+   "address": "0x0806153E",
+   "length": 1,
+   "kind": "code",
+   "title": "My Options list A capacity 17 -> 18 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_airplane_a",
+   "address": "0x08061708",
+   "length": 4,
+   "kind": "hook",
+   "title": "My Options list A: the call that appends the Airplane Mode item, bl pal_menu_hook (Col. Palette) -> bl al_menu_hook"
+  },
+  {
+   "id": "list_b_capacity",
+   "address": "0x08061792",
+   "length": 1,
+   "kind": "code",
+   "title": "My Options list B capacity 12 -> 13 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_airplane_b",
+   "address": "0x08061914",
+   "length": 4,
+   "kind": "hook",
+   "title": "My Options list B: the call that appends the Airplane Mode item, bl pal_menu_hook (Col. Palette) -> bl al_menu_hook"
+  },
+  {
+   "id": "hook_timeout_gate",
+   "address": "0x0807A120",
+   "length": 4,
+   "kind": "hook",
+   "title": "Display time-out routine: the read of the factory variable ZBO, bl variable_get_by_id -> bl al_timeout_gate"
+  }
+ ]
+}

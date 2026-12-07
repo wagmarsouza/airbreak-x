@@ -1,0 +1,174 @@
+{
+ ".": {
+  "units": [
+   [
+    "apapfp.c",
+    [
+     "-fsingle-precision-constant",
+     "-ffp-contract=off",
+     "-fno-strict-aliasing"
+    ]
+   ]
+  ],
+  "defs": {
+   "MODE_FP": "12",
+   "STR_MODE_BASE": "28564",
+   "MODE_ORDER": "0,1,11,2,12,3,4,5,6,7,8,9,10"
+  },
+  "syms": {
+   "fw_malloc": 134626653,
+   "fw_add_item": 134631053,
+   "fw_inplace_ctor": 134636637,
+   "fw_item_update_visible": 134669513,
+   "fw_item_set_flag": 134669491,
+   "fw_item_text": 134636801,
+   "fw_variable_get": 134639559,
+   "fw_variable_set": 134639231,
+   "fw_string": 134664351,
+   "fw_set_text": 134633631,
+   "fw_opt_draw": 134671571,
+   "fw_ivars": 536930128,
+   "fp_chain_mode": 134634837,
+   "fp_chain_response": 134631053,
+   "fp_chain_start": 134631053,
+   "fp_prev_set_vt": 135222908,
+   "fp_prev_set_load": 134633595,
+   "fp_prev_set_commit": 134633601,
+   "fp_prev_mode_vt": 135214868,
+   "fp_prev_mode_text": 134670135,
+   "fp_chain_flat": 134967857,
+   "fp_chain_snore": 134950793,
+   "fp_chain_apnea": 134977269,
+   "fp_chain_sum": 134978645
+  },
+  "hooks": [
+   [
+    "hook_mode",
+    134619224,
+    "fp_hook_mode"
+   ],
+   [
+    "hook_response",
+    134620226,
+    "fp_hook_response"
+   ],
+   [
+    "hook_start",
+    134620356,
+    "fp_hook_start"
+   ]
+  ],
+  "pointers": [
+   [
+    "step_flat",
+    "fp_flat_step"
+   ],
+   [
+    "step_snore",
+    "fp_snore_step"
+   ],
+   [
+    "step_apnea",
+    "fp_apnea_step"
+   ],
+   [
+    "step_sum",
+    "fp_sum_step"
+   ]
+  ]
+ },
+ "from_v26": {
+  "units": [
+   [
+    "apapfp.c",
+    [
+     "-fsingle-precision-constant",
+     "-ffp-contract=off",
+     "-fno-strict-aliasing"
+    ]
+   ],
+   [
+    "kpap_modes.c",
+    [
+     "-Wdouble-promotion"
+    ]
+   ]
+  ],
+  "defs": {
+   "MODE_FP": "13",
+   "STR_MODE_BASE": "28564",
+   "MODE_ORDER": "0,1,11,2,13,3,4,5,6,7,8,9,10,12"
+  },
+  "syms": {
+   "fw_malloc": 134626653,
+   "fw_add_item": 134631053,
+   "fw_inplace_ctor": 134636637,
+   "fw_item_update_visible": 134669513,
+   "fw_item_set_flag": 134669491,
+   "fw_item_text": 134636801,
+   "fw_variable_get": 134639559,
+   "fw_variable_set": 134639231,
+   "fw_string": 134664351,
+   "fw_set_text": 134633631,
+   "fw_opt_draw": 134671571,
+   "fw_ivars": 536930128,
+   "fp_chain_mode": 134474809,
+   "fp_chain_response": 134631053,
+   "fp_chain_start": 134631053,
+   "fp_prev_set_vt": 134475680,
+   "fp_prev_set_load": 134474625,
+   "fp_prev_set_commit": 134474545,
+   "fp_prev_mode_vt": 134475744,
+   "fp_prev_mode_text": 134474687,
+   "fp_chain_flat": 134471681,
+   "fp_chain_snore": 134461953,
+   "fp_chain_apnea": 134462053,
+   "fp_chain_sum": 134978645,
+   "km_chain_final": 134476861,
+   "km_chain_epr": 134462081
+  },
+  "hooks": [
+   [
+    "hook_mode",
+    134619224,
+    "fp_hook_mode"
+   ],
+   [
+    "hook_response",
+    134620226,
+    "fp_hook_response"
+   ],
+   [
+    "hook_start",
+    134620356,
+    "fp_hook_start"
+   ]
+  ],
+  "pointers": [
+   [
+    "step_flat",
+    "fp_flat_step"
+   ],
+   [
+    "step_snore",
+    "fp_snore_step"
+   ],
+   [
+    "step_apnea",
+    "fp_apnea_step"
+   ],
+   [
+    "step_sum",
+    "fp_sum_step"
+   ],
+   [
+    "step_final",
+    "km_pressure_final"
+   ],
+   [
+    "step_epr_record",
+    "km_epr_step"
+   ]
+  ]
+ }
+}

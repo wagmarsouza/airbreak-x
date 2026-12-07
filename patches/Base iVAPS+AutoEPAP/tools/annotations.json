@@ -1,0 +1,5925 @@
+{
+ "name": "Base iVAPS+AutoEPAP (SX567-0401): stock image -> base images",
+ "description": "Turns the stock SX567-0401 image used by this project into the two base images (ASV and AutoSet For Her variants) that the Full iVAPS+AutoEPAP patch takes as input. The base images are the product of the m-kozlowski/airbreak-plus patcher applied to an earlier hand-modified image; this patch reproduces them byte for byte.",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Binários Base/S10-ASV-SX567-0401_All.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin"
+  },
+  "ForHer": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Binários Base/S10-ASV-SX567-0401_All.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "parent_for_her_product_configuration_0001",
+   "address": "0x08004008",
+   "length": 67,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0002",
+   "address": "0x08004134",
+   "length": 54,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "custom_settings_0001",
+   "address": "0x080044A0",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0002",
+   "address": "0x08004818",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0003",
+   "address": "0x08004F18",
+   "length": 29,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "unlock_uilimits_0001",
+   "address": "0x08004FE4",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0004",
+   "address": "0x08005014",
+   "length": 10,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "custom_settings_0003",
+   "address": "0x08005C52",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0004",
+   "address": "0x08005C66",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0005",
+   "address": "0x08005C6E",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0006",
+   "address": "0x08005C82",
+   "length": 3,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0007",
+   "address": "0x08005C8A",
+   "length": 11,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0008",
+   "address": "0x08005C9E",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0009",
+   "address": "0x08005CA6",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0010",
+   "address": "0x08005CBA",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0005",
+   "address": "0x08006258",
+   "length": 57,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0006",
+   "address": "0x08006684",
+   "length": 13,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "custom_settings_0011",
+   "address": "0x08006FFC",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0012",
+   "address": "0x08007018",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0013",
+   "address": "0x08007034",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0014",
+   "address": "0x0800771A",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0007",
+   "address": "0x08007CD0",
+   "length": 2,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "unlock_uilimits_0002",
+   "address": "0x08007F04",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0003",
+   "address": "0x08007F20",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0004",
+   "address": "0x08007F58",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0005",
+   "address": "0x08007F74",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0006",
+   "address": "0x08007F90",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0007",
+   "address": "0x08008038",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "asv_ps_range_0001",
+   "address": "0x08008054",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-asv-ps-range: Unlock ASV/ASVAuto pressure constraints"
+  },
+  {
+   "id": "asv_ps_range_0002",
+   "address": "0x08008070",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-asv-ps-range: Unlock ASV/ASVAuto pressure constraints"
+  },
+  {
+   "id": "unlock_uilimits_0008",
+   "address": "0x0800808C",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0009",
+   "address": "0x080080A8",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0010",
+   "address": "0x080080C4",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "asv_ps_range_0003",
+   "address": "0x080080E0",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-asv-ps-range: Unlock ASV/ASVAuto pressure constraints"
+  },
+  {
+   "id": "asv_ps_range_0004",
+   "address": "0x080080FC",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-asv-ps-range: Unlock ASV/ASVAuto pressure constraints"
+  },
+  {
+   "id": "unlock_uilimits_0011",
+   "address": "0x08008118",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0012",
+   "address": "0x08008134",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "unlock_uilimits_0013",
+   "address": "0x080081C0",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-unlock-uilimits: Unlock higher UI limits"
+  },
+  {
+   "id": "custom_settings_0015",
+   "address": "0x08008224",
+   "length": 56,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0016",
+   "address": "0x08008262",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0017",
+   "address": "0x0800827E",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_therapy_screen_style_0001",
+   "address": "0x080084A8",
+   "length": 1,
+   "kind": "data",
+   "title": "Parent image: therapy-screen style byte"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0008",
+   "address": "0x0800858C",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0009",
+   "address": "0x08008604",
+   "length": 25,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0010",
+   "address": "0x0800870C",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0011",
+   "address": "0x08008798",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "custom_settings_0018",
+   "address": "0x080088CE",
+   "length": 5,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0019",
+   "address": "0x080088DC",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0020",
+   "address": "0x080088F0",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0021",
+   "address": "0x08008904",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0022",
+   "address": "0x08008918",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0023",
+   "address": "0x0800892C",
+   "length": 7,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0024",
+   "address": "0x08008940",
+   "length": 7,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0025",
+   "address": "0x08008954",
+   "length": 7,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0026",
+   "address": "0x08008968",
+   "length": 7,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0027",
+   "address": "0x0800897C",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0012",
+   "address": "0x08008988",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_ramp_auto_option_0001",
+   "address": "0x0800898C",
+   "length": 1,
+   "kind": "data",
+   "title": "Parent image: Ramp Time option mask (adds Auto)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0013",
+   "address": "0x08008B2C",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0014",
+   "address": "0x08008BA4",
+   "length": 5,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0015",
+   "address": "0x08008C1C",
+   "length": 5,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0016",
+   "address": "0x08009210",
+   "length": 17,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0017",
+   "address": "0x08009274",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0018",
+   "address": "0x080092FE",
+   "length": 21,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0019",
+   "address": "0x08009408",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0020",
+   "address": "0x08009498",
+   "length": 25,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0021",
+   "address": "0x0800951A",
+   "length": 1223,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0022",
+   "address": "0x08009A72",
+   "length": 357,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "custom_settings_0028",
+   "address": "0x08009BD8",
+   "length": 3,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0023",
+   "address": "0x08009BDC",
+   "length": 4,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "custom_settings_0029",
+   "address": "0x08009BE0",
+   "length": 3,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0024",
+   "address": "0x08009BE3",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "custom_settings_0030",
+   "address": "0x08009BE4",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_for_her_product_configuration__custom_settings_0001",
+   "address": "0x08009BE5",
+   "length": 2,
+   "kind": "data",
+   "title": "Written by both: For Her product configuration (CCX data of the AutoSet For Her image) and airbreak-plus patch-custom-settings"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0025",
+   "address": "0x08009BE8",
+   "length": 3,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration__custom_settings_0002",
+   "address": "0x08009BEC",
+   "length": 3,
+   "kind": "data",
+   "title": "Written by both: For Her product configuration (CCX data of the AutoSet For Her image) and airbreak-plus patch-custom-settings"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0026",
+   "address": "0x08009BEF",
+   "length": 1,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "parent_for_her_product_configuration__custom_settings_0003",
+   "address": "0x08009BF0",
+   "length": 1,
+   "kind": "data",
+   "title": "Written by both: For Her product configuration (CCX data of the AutoSet For Her image) and airbreak-plus patch-custom-settings"
+  },
+  {
+   "id": "parent_for_her_product_configuration_0027",
+   "address": "0x08009BF1",
+   "length": 6447,
+   "kind": "data",
+   "title": "For Her product configuration (CCX data of the AutoSet For Her image)"
+  },
+  {
+   "id": "custom_settings_0031",
+   "address": "0x08018934",
+   "length": 9,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0032",
+   "address": "0x0801BBC8",
+   "length": 53,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0033",
+   "address": "0x080202B4",
+   "length": 21,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0034",
+   "address": "0x08021B34",
+   "length": 22,
+   "kind": "data",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "variable_callbacks_0001",
+   "address": "0x0803FF80",
+   "length": 124,
+   "kind": "data",
+   "title": "airbreak-plus patch-variable-callbacks: Extend the variable callback table for payload handlers"
+  },
+  {
+   "id": "font_repack_0001",
+   "address": "0x080403A1",
+   "length": 1375,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps",
+   "file": "data/font_repack_0001.bin"
+  },
+  {
+   "id": "font_repack_0002",
+   "address": "0x0804094B",
+   "length": 3221,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps",
+   "file": "data/font_repack_0002.bin"
+  },
+  {
+   "id": "font_repack_0003",
+   "address": "0x0804162B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0004",
+   "address": "0x08041677",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0005",
+   "address": "0x080416C3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0006",
+   "address": "0x0804170F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0007",
+   "address": "0x0804175B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0008",
+   "address": "0x080417A7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0009",
+   "address": "0x080417F3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0010",
+   "address": "0x0804183F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0011",
+   "address": "0x0804188B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0012",
+   "address": "0x080418D7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0013",
+   "address": "0x08041923",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0014",
+   "address": "0x0804196F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0015",
+   "address": "0x080419BB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0016",
+   "address": "0x08041A07",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0017",
+   "address": "0x08041A53",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0018",
+   "address": "0x08041A9F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0019",
+   "address": "0x08041AEB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0020",
+   "address": "0x08041B37",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0021",
+   "address": "0x08041B83",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0022",
+   "address": "0x08041BCF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0023",
+   "address": "0x08041C1B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0024",
+   "address": "0x08041C67",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0025",
+   "address": "0x08041CB3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0026",
+   "address": "0x08041CFF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0027",
+   "address": "0x08041D4B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0028",
+   "address": "0x08041D97",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0029",
+   "address": "0x08041DE3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0030",
+   "address": "0x08041E2F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0031",
+   "address": "0x08041E7B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0032",
+   "address": "0x08041EC7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0033",
+   "address": "0x08041F13",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0034",
+   "address": "0x08041F5F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0035",
+   "address": "0x08041FAB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0036",
+   "address": "0x08041FF7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0037",
+   "address": "0x08042043",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0038",
+   "address": "0x0804208F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0039",
+   "address": "0x080420DB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0040",
+   "address": "0x08042127",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0041",
+   "address": "0x08042173",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0042",
+   "address": "0x080421BF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0043",
+   "address": "0x0804220B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0044",
+   "address": "0x08042257",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0045",
+   "address": "0x080422A3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0046",
+   "address": "0x080422EF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0047",
+   "address": "0x0804233B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0048",
+   "address": "0x08042387",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0049",
+   "address": "0x080423D3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0050",
+   "address": "0x0804241F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0051",
+   "address": "0x0804246B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0052",
+   "address": "0x080424B7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0053",
+   "address": "0x08042503",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0054",
+   "address": "0x0804254F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0055",
+   "address": "0x0804259B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0056",
+   "address": "0x080425E7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0057",
+   "address": "0x08042633",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0058",
+   "address": "0x0804267F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0059",
+   "address": "0x080426CB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0060",
+   "address": "0x08042717",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0061",
+   "address": "0x08042763",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0062",
+   "address": "0x080427AF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0063",
+   "address": "0x080427FB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0064",
+   "address": "0x08042847",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0065",
+   "address": "0x08042893",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0066",
+   "address": "0x080428DF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0067",
+   "address": "0x0804292B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0068",
+   "address": "0x08042977",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0069",
+   "address": "0x080429C3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0070",
+   "address": "0x08042A0F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0071",
+   "address": "0x08042A5B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0072",
+   "address": "0x08042AA7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0073",
+   "address": "0x08042AF3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0074",
+   "address": "0x08042B3F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0075",
+   "address": "0x08042B8B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0076",
+   "address": "0x08042BD7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0077",
+   "address": "0x08042C23",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0078",
+   "address": "0x08042C6F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0079",
+   "address": "0x08042CBB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0080",
+   "address": "0x08042D07",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0081",
+   "address": "0x08042D53",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0082",
+   "address": "0x08042D9F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0083",
+   "address": "0x08042DEB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0084",
+   "address": "0x08042E37",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0085",
+   "address": "0x08042E83",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0086",
+   "address": "0x08042ECF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0087",
+   "address": "0x08042F1B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0088",
+   "address": "0x08042F67",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0089",
+   "address": "0x08042FB3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0090",
+   "address": "0x08042FFF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0091",
+   "address": "0x0804304B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0092",
+   "address": "0x08043097",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0093",
+   "address": "0x080430E3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0094",
+   "address": "0x0804312F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0095",
+   "address": "0x0804317B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0096",
+   "address": "0x080431C7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0097",
+   "address": "0x08043213",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0098",
+   "address": "0x0804325F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0099",
+   "address": "0x080432AB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0100",
+   "address": "0x080432F7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0101",
+   "address": "0x08043343",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0102",
+   "address": "0x0804338F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0103",
+   "address": "0x080433DB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0104",
+   "address": "0x08043427",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0105",
+   "address": "0x08043473",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0106",
+   "address": "0x080434BF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0107",
+   "address": "0x0804350B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0108",
+   "address": "0x08043557",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0109",
+   "address": "0x080435A3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0110",
+   "address": "0x080435EF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0111",
+   "address": "0x0804363B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0112",
+   "address": "0x08043687",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0113",
+   "address": "0x080436D3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0114",
+   "address": "0x0804371F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0115",
+   "address": "0x0804376B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0116",
+   "address": "0x080437B7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0117",
+   "address": "0x08043803",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0118",
+   "address": "0x0804384F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0119",
+   "address": "0x0804389B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0120",
+   "address": "0x080438E7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0121",
+   "address": "0x08043933",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0122",
+   "address": "0x0804397F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0123",
+   "address": "0x080439CB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0124",
+   "address": "0x08043A17",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0125",
+   "address": "0x08043A63",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0126",
+   "address": "0x08043AAF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0127",
+   "address": "0x08043AFB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0128",
+   "address": "0x08043B47",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0129",
+   "address": "0x08043B93",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0130",
+   "address": "0x08043BDF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0131",
+   "address": "0x08043C2B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0132",
+   "address": "0x08043C77",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0133",
+   "address": "0x08043CC3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0134",
+   "address": "0x08043D0F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0135",
+   "address": "0x08043D5B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0136",
+   "address": "0x08043DA7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0137",
+   "address": "0x08043DF3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0138",
+   "address": "0x08043E3F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0139",
+   "address": "0x08043E8B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0140",
+   "address": "0x08043ED7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0141",
+   "address": "0x08043F23",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0142",
+   "address": "0x08043F6F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0143",
+   "address": "0x08043FBB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0144",
+   "address": "0x08044007",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0145",
+   "address": "0x08044053",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0146",
+   "address": "0x0804409F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0147",
+   "address": "0x080440EB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0148",
+   "address": "0x08044137",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0149",
+   "address": "0x08044183",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0150",
+   "address": "0x080441CF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0151",
+   "address": "0x0804421B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0152",
+   "address": "0x08044267",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0153",
+   "address": "0x080442B3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0154",
+   "address": "0x080442FF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0155",
+   "address": "0x0804434B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0156",
+   "address": "0x08044397",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0157",
+   "address": "0x080443E3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0158",
+   "address": "0x0804442F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0159",
+   "address": "0x0804447B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0160",
+   "address": "0x080444C7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0161",
+   "address": "0x08044513",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0162",
+   "address": "0x0804455F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0163",
+   "address": "0x080445AB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0164",
+   "address": "0x080445F7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0165",
+   "address": "0x08044643",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0166",
+   "address": "0x0804468F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0167",
+   "address": "0x080446DB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0168",
+   "address": "0x08044727",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0169",
+   "address": "0x08044773",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0170",
+   "address": "0x080447BF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0171",
+   "address": "0x0804480B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0172",
+   "address": "0x08044857",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0173",
+   "address": "0x080448A3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0174",
+   "address": "0x080448EF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0175",
+   "address": "0x0804493B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0176",
+   "address": "0x08044987",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0177",
+   "address": "0x080449D3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0178",
+   "address": "0x08044A1F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0179",
+   "address": "0x08044A6B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0180",
+   "address": "0x08044AB7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0181",
+   "address": "0x08044B03",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0182",
+   "address": "0x08044B4F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0183",
+   "address": "0x08044B9B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0184",
+   "address": "0x08044BE7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0185",
+   "address": "0x08044C33",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0186",
+   "address": "0x08044C7F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0187",
+   "address": "0x08044CCB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0188",
+   "address": "0x08044D17",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0189",
+   "address": "0x08044D63",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0190",
+   "address": "0x08044DAF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0191",
+   "address": "0x08044DFB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0192",
+   "address": "0x08044E47",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0193",
+   "address": "0x08044E93",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0194",
+   "address": "0x08044EDF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0195",
+   "address": "0x08044F2B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0196",
+   "address": "0x08044F77",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0197",
+   "address": "0x08044FC3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0198",
+   "address": "0x0804500F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0199",
+   "address": "0x0804505B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0200",
+   "address": "0x080450A7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0201",
+   "address": "0x080450F3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0202",
+   "address": "0x0804513F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0203",
+   "address": "0x0804518B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0204",
+   "address": "0x080451D7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0205",
+   "address": "0x08045223",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0206",
+   "address": "0x0804526F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0207",
+   "address": "0x080452BB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0208",
+   "address": "0x08045307",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0209",
+   "address": "0x08045353",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0210",
+   "address": "0x0804539F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0211",
+   "address": "0x080453EB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0212",
+   "address": "0x08045437",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0213",
+   "address": "0x08045483",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0214",
+   "address": "0x080454CF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0215",
+   "address": "0x0804551B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0216",
+   "address": "0x08045567",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0217",
+   "address": "0x080455B3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0218",
+   "address": "0x080455FF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0219",
+   "address": "0x0804564B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0220",
+   "address": "0x08045697",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0221",
+   "address": "0x080456E3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0222",
+   "address": "0x0804572F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0223",
+   "address": "0x0804577B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0224",
+   "address": "0x080457C7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0225",
+   "address": "0x08045813",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0226",
+   "address": "0x0804585F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0227",
+   "address": "0x080458AB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0228",
+   "address": "0x080458F7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0229",
+   "address": "0x08045943",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0230",
+   "address": "0x0804598F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0231",
+   "address": "0x080459DB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0232",
+   "address": "0x08045A27",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0233",
+   "address": "0x08045A73",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0234",
+   "address": "0x08045ABF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0235",
+   "address": "0x08045B0B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0236",
+   "address": "0x08045B57",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0237",
+   "address": "0x08045BA3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0238",
+   "address": "0x08045BEF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0239",
+   "address": "0x08045C3B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0240",
+   "address": "0x08045C87",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0241",
+   "address": "0x08045CD3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0242",
+   "address": "0x08045D1F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0243",
+   "address": "0x08045D6B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0244",
+   "address": "0x08045DB7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0245",
+   "address": "0x08045E03",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0246",
+   "address": "0x08045E4F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0247",
+   "address": "0x08045E9B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0248",
+   "address": "0x08045EE7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0249",
+   "address": "0x08045F33",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0250",
+   "address": "0x08045F7F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0251",
+   "address": "0x08045FCB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0252",
+   "address": "0x08046017",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0253",
+   "address": "0x08046063",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0254",
+   "address": "0x080460AF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0255",
+   "address": "0x080460FB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0256",
+   "address": "0x08046147",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0257",
+   "address": "0x08046193",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0258",
+   "address": "0x080461DF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0259",
+   "address": "0x0804622B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0260",
+   "address": "0x08046277",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0261",
+   "address": "0x080462C3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0262",
+   "address": "0x0804630F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0263",
+   "address": "0x0804635B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0264",
+   "address": "0x080463A7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0265",
+   "address": "0x080463F3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0266",
+   "address": "0x0804643F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0267",
+   "address": "0x0804648B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0268",
+   "address": "0x080464D7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0269",
+   "address": "0x08046523",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0270",
+   "address": "0x0804656F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0271",
+   "address": "0x080465BB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0272",
+   "address": "0x08046607",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0273",
+   "address": "0x08046653",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0274",
+   "address": "0x0804669F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0275",
+   "address": "0x080466EB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0276",
+   "address": "0x08046737",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0277",
+   "address": "0x08046783",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0278",
+   "address": "0x080467CF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0279",
+   "address": "0x0804681B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0280",
+   "address": "0x08046867",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0281",
+   "address": "0x080468B3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0282",
+   "address": "0x080468FF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0283",
+   "address": "0x0804694B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0284",
+   "address": "0x08046997",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0285",
+   "address": "0x080469E3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0286",
+   "address": "0x08046A2F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0287",
+   "address": "0x08046A7B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0288",
+   "address": "0x08046AC7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0289",
+   "address": "0x08046B13",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0290",
+   "address": "0x08046B5F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0291",
+   "address": "0x08046BAB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0292",
+   "address": "0x08046BF7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0293",
+   "address": "0x08046C43",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0294",
+   "address": "0x08046C8F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0295",
+   "address": "0x08046CDB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0296",
+   "address": "0x08046D27",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0297",
+   "address": "0x08046D73",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0298",
+   "address": "0x08046DBF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0299",
+   "address": "0x08046E0B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0300",
+   "address": "0x08046E57",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0301",
+   "address": "0x08046EA3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0302",
+   "address": "0x08046EEF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0303",
+   "address": "0x08046F3B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0304",
+   "address": "0x08046F87",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0305",
+   "address": "0x08046FD3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0306",
+   "address": "0x0804701F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0307",
+   "address": "0x0804706B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0308",
+   "address": "0x080470B7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0309",
+   "address": "0x08047103",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0310",
+   "address": "0x0804714F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0311",
+   "address": "0x0804719B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0312",
+   "address": "0x080471E7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0313",
+   "address": "0x08047233",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0314",
+   "address": "0x0804727F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0315",
+   "address": "0x080472CB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0316",
+   "address": "0x08047317",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0317",
+   "address": "0x08047363",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0318",
+   "address": "0x080473AF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0319",
+   "address": "0x080473FB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0320",
+   "address": "0x08047447",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0321",
+   "address": "0x08047493",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0322",
+   "address": "0x080474DF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0323",
+   "address": "0x0804752B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0324",
+   "address": "0x08047577",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0325",
+   "address": "0x080475C3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0326",
+   "address": "0x0804760F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0327",
+   "address": "0x0804765B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0328",
+   "address": "0x080476A7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0329",
+   "address": "0x080476F3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0330",
+   "address": "0x0804773F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0331",
+   "address": "0x0804778B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0332",
+   "address": "0x080477D7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0333",
+   "address": "0x08047823",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0334",
+   "address": "0x0804786F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0335",
+   "address": "0x080478BB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0336",
+   "address": "0x08047907",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0337",
+   "address": "0x08047953",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0338",
+   "address": "0x0804799F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0339",
+   "address": "0x080479EB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0340",
+   "address": "0x08047A37",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0341",
+   "address": "0x08047A83",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0342",
+   "address": "0x08047ACF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0343",
+   "address": "0x08047B1B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0344",
+   "address": "0x08047B67",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0345",
+   "address": "0x08047BB3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0346",
+   "address": "0x08047BFF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0347",
+   "address": "0x08047C4B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0348",
+   "address": "0x08047C97",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0349",
+   "address": "0x08047CE3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0350",
+   "address": "0x08047D2F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0351",
+   "address": "0x08047D7B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0352",
+   "address": "0x08047DC7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0353",
+   "address": "0x08047E13",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0354",
+   "address": "0x08047E5F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0355",
+   "address": "0x08047EAB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0356",
+   "address": "0x08047EF7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0357",
+   "address": "0x08047F43",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0358",
+   "address": "0x08047F8F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0359",
+   "address": "0x08047FDB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0360",
+   "address": "0x08048027",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0361",
+   "address": "0x08048073",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0362",
+   "address": "0x080480BF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0363",
+   "address": "0x0804810B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0364",
+   "address": "0x08048157",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0365",
+   "address": "0x080481A3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0366",
+   "address": "0x080481EF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0367",
+   "address": "0x0804823B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0368",
+   "address": "0x08048287",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0369",
+   "address": "0x080482D3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0370",
+   "address": "0x0804831F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0371",
+   "address": "0x0804836B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0372",
+   "address": "0x080483B7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0373",
+   "address": "0x08048403",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0374",
+   "address": "0x0804844F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0375",
+   "address": "0x0804849B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0376",
+   "address": "0x080484E7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0377",
+   "address": "0x08048533",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0378",
+   "address": "0x0804857F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0379",
+   "address": "0x080485CB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0380",
+   "address": "0x08048617",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0381",
+   "address": "0x08048663",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0382",
+   "address": "0x080486AF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0383",
+   "address": "0x080486FB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0384",
+   "address": "0x08048747",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0385",
+   "address": "0x08048793",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0386",
+   "address": "0x080487DF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0387",
+   "address": "0x0804882B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0388",
+   "address": "0x08048877",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0389",
+   "address": "0x080488C3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0390",
+   "address": "0x0804890F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0391",
+   "address": "0x0804895B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0392",
+   "address": "0x080489A7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0393",
+   "address": "0x080489F3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0394",
+   "address": "0x08048A3F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0395",
+   "address": "0x08048A8B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0396",
+   "address": "0x08048AD7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0397",
+   "address": "0x08048B23",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0398",
+   "address": "0x08048B6F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0399",
+   "address": "0x08048BBB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0400",
+   "address": "0x08048C07",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0401",
+   "address": "0x08048C53",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0402",
+   "address": "0x08048C9F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0403",
+   "address": "0x08048CEB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0404",
+   "address": "0x08048D37",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0405",
+   "address": "0x08048D83",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0406",
+   "address": "0x08048DCF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0407",
+   "address": "0x08048E1B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0408",
+   "address": "0x08048E67",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0409",
+   "address": "0x08048EB3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0410",
+   "address": "0x08048EFF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0411",
+   "address": "0x08048F4B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0412",
+   "address": "0x08048F97",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0413",
+   "address": "0x08048FE3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0414",
+   "address": "0x0804902F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0415",
+   "address": "0x0804907B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0416",
+   "address": "0x080490C7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0417",
+   "address": "0x08049113",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0418",
+   "address": "0x0804915F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0419",
+   "address": "0x080491AB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0420",
+   "address": "0x080491F7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0421",
+   "address": "0x08049243",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0422",
+   "address": "0x0804928F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0423",
+   "address": "0x080492DB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0424",
+   "address": "0x08049327",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0425",
+   "address": "0x08049373",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0426",
+   "address": "0x080493BF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0427",
+   "address": "0x0804940B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0428",
+   "address": "0x08049457",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0429",
+   "address": "0x080494A3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0430",
+   "address": "0x080494EF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0431",
+   "address": "0x0804953B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0432",
+   "address": "0x08049587",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0433",
+   "address": "0x080495D3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0434",
+   "address": "0x0804961F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0435",
+   "address": "0x0804966B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0436",
+   "address": "0x080496B7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0437",
+   "address": "0x08049703",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0438",
+   "address": "0x0804974F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0439",
+   "address": "0x0804979B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0440",
+   "address": "0x080497E7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0441",
+   "address": "0x08049833",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0442",
+   "address": "0x0804987F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0443",
+   "address": "0x080498CB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0444",
+   "address": "0x08049917",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0445",
+   "address": "0x08049963",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0446",
+   "address": "0x080499AF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0447",
+   "address": "0x080499FB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0448",
+   "address": "0x08049A47",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0449",
+   "address": "0x08049A93",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0450",
+   "address": "0x08049ADF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0451",
+   "address": "0x08049B2B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0452",
+   "address": "0x08049B77",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0453",
+   "address": "0x08049BC3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0454",
+   "address": "0x08049C0F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0455",
+   "address": "0x08049C5B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0456",
+   "address": "0x08049CA7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0457",
+   "address": "0x08049CF3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0458",
+   "address": "0x08049D3F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0459",
+   "address": "0x08049D8B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0460",
+   "address": "0x08049DD7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0461",
+   "address": "0x08049E23",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0462",
+   "address": "0x08049E6F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0463",
+   "address": "0x08049EBB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0464",
+   "address": "0x08049F07",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0465",
+   "address": "0x08049F53",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0466",
+   "address": "0x08049F9F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0467",
+   "address": "0x08049FEB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0468",
+   "address": "0x0804A037",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0469",
+   "address": "0x0804A083",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0470",
+   "address": "0x0804A0CF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0471",
+   "address": "0x0804A11B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0472",
+   "address": "0x0804A167",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0473",
+   "address": "0x0804A1B3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0474",
+   "address": "0x0804A1FF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0475",
+   "address": "0x0804A24B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0476",
+   "address": "0x0804A297",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0477",
+   "address": "0x0804A2E3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0478",
+   "address": "0x0804A32F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0479",
+   "address": "0x0804A37B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0480",
+   "address": "0x0804A3C7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0481",
+   "address": "0x0804A413",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0482",
+   "address": "0x0804A45F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0483",
+   "address": "0x0804A4AB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0484",
+   "address": "0x0804A4F7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0485",
+   "address": "0x0804A543",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0486",
+   "address": "0x0804A58F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0487",
+   "address": "0x0804A5DB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0488",
+   "address": "0x0804A627",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0489",
+   "address": "0x0804A673",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0490",
+   "address": "0x0804A6BF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0491",
+   "address": "0x0804A70B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0492",
+   "address": "0x0804A757",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0493",
+   "address": "0x0804A7A3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0494",
+   "address": "0x0804A7EF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0495",
+   "address": "0x0804A83B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0496",
+   "address": "0x0804A887",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0497",
+   "address": "0x0804A8D3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0498",
+   "address": "0x0804A91F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0499",
+   "address": "0x0804A96B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0500",
+   "address": "0x0804A9B7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0501",
+   "address": "0x0804AA03",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0502",
+   "address": "0x0804AA4F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0503",
+   "address": "0x0804AA9B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0504",
+   "address": "0x0804AAE7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0505",
+   "address": "0x0804AB33",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0506",
+   "address": "0x0804AB7F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0507",
+   "address": "0x0804ABCB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0508",
+   "address": "0x0804AC17",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0509",
+   "address": "0x0804AC63",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0510",
+   "address": "0x0804ACAF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0511",
+   "address": "0x0804ACFB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0512",
+   "address": "0x0804AD47",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0513",
+   "address": "0x0804AD93",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0514",
+   "address": "0x0804ADDF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0515",
+   "address": "0x0804AE2B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0516",
+   "address": "0x0804AE77",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0517",
+   "address": "0x0804AEC3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0518",
+   "address": "0x0804AF0F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0519",
+   "address": "0x0804AF5B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0520",
+   "address": "0x0804AFA7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0521",
+   "address": "0x0804AFF3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0522",
+   "address": "0x0804B03F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0523",
+   "address": "0x0804B08B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0524",
+   "address": "0x0804B0D7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0525",
+   "address": "0x0804B123",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0526",
+   "address": "0x0804B16F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0527",
+   "address": "0x0804B1BB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0528",
+   "address": "0x0804B207",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0529",
+   "address": "0x0804B253",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0530",
+   "address": "0x0804B29F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0531",
+   "address": "0x0804B2EB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0532",
+   "address": "0x0804B337",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0533",
+   "address": "0x0804B383",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0534",
+   "address": "0x0804B3CF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0535",
+   "address": "0x0804B41B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0536",
+   "address": "0x0804B467",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0537",
+   "address": "0x0804B4B3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0538",
+   "address": "0x0804B4FF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0539",
+   "address": "0x0804B54B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0540",
+   "address": "0x0804B597",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0541",
+   "address": "0x0804B5E3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0542",
+   "address": "0x0804B62F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0543",
+   "address": "0x0804B67B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0544",
+   "address": "0x0804B6C7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0545",
+   "address": "0x0804B713",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0546",
+   "address": "0x0804B75F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0547",
+   "address": "0x0804B7AB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0548",
+   "address": "0x0804B7F7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0549",
+   "address": "0x0804B843",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0550",
+   "address": "0x0804B88F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0551",
+   "address": "0x0804B8DB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0552",
+   "address": "0x0804B927",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0553",
+   "address": "0x0804B973",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0554",
+   "address": "0x0804B9BF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0555",
+   "address": "0x0804BA0B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0556",
+   "address": "0x0804BA57",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0557",
+   "address": "0x0804BAA3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0558",
+   "address": "0x0804BAEF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0559",
+   "address": "0x0804BB3B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0560",
+   "address": "0x0804BB87",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0561",
+   "address": "0x0804BBD3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0562",
+   "address": "0x0804BC1F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0563",
+   "address": "0x0804BC6B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0564",
+   "address": "0x0804BCB7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0565",
+   "address": "0x0804BD03",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0566",
+   "address": "0x0804BD4F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0567",
+   "address": "0x0804BD9B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0568",
+   "address": "0x0804BDE7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0569",
+   "address": "0x0804BE33",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0570",
+   "address": "0x0804BE7F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0571",
+   "address": "0x0804BECB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0572",
+   "address": "0x0804ED79",
+   "length": 21695,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps",
+   "file": "data/font_repack_0572.bin"
+  },
+  {
+   "id": "payload_autoepap",
+   "address": "0x08054238",
+   "length": 13940,
+   "kind": "payload",
+   "title": "airbreak-plus payload autoepap (code and data, in the font area freed by the font repack)",
+   "file": "payload/autoepap.bin"
+  },
+  {
+   "id": "font_repack_0573",
+   "address": "0x080578AC",
+   "length": 6402,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps",
+   "file": "data/font_repack_0573.bin"
+  },
+  {
+   "id": "font_repack_0574",
+   "address": "0x08059D8A",
+   "length": 50,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0575",
+   "address": "0x08059E56",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0576",
+   "address": "0x08059E9A",
+   "length": 50,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0577",
+   "address": "0x08059F3A",
+   "length": 74,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0578",
+   "address": "0x0805A152",
+   "length": 26,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0579",
+   "address": "0x0805A25E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0580",
+   "address": "0x0805A3D6",
+   "length": 26,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0581",
+   "address": "0x0805A642",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0582",
+   "address": "0x0805A7E6",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0583",
+   "address": "0x0805A856",
+   "length": 21334,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps",
+   "file": "data/font_repack_0583.bin"
+  },
+  {
+   "id": "font_repack_0584",
+   "address": "0x0805FDE8",
+   "length": 3898,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps",
+   "file": "data/font_repack_0584.bin"
+  },
+  {
+   "id": "custom_settings_0035",
+   "address": "0x08061FBA",
+   "length": 1,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0036",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0037",
+   "address": "0x08062672",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0038",
+   "address": "0x080626FE",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0039",
+   "address": "0x08062750",
+   "length": 64,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0040",
+   "address": "0x080628D2",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "parent_per_mode_screen_hook_site_0001",
+   "address": "0x08062C64",
+   "length": 3,
+   "kind": "code",
+   "title": "Parent image: call site redirected to the per-mode therapy-screen routine"
+  },
+  {
+   "id": "parent_per_mode_screen_hook_site_0002",
+   "address": "0x08062ED4",
+   "length": 3,
+   "kind": "code",
+   "title": "Parent image: call site redirected to the per-mode therapy-screen routine"
+  },
+  {
+   "id": "parent_per_mode_screen_hook_site_0003",
+   "address": "0x0806317E",
+   "length": 3,
+   "kind": "code",
+   "title": "Parent image: call site redirected to the per-mode therapy-screen routine"
+  },
+  {
+   "id": "parent_per_mode_screen_hook_site_0004",
+   "address": "0x08063318",
+   "length": 3,
+   "kind": "code",
+   "title": "Parent image: call site redirected to the per-mode therapy-screen routine"
+  },
+  {
+   "id": "custom_settings_0041",
+   "address": "0x08063778",
+   "length": 604,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu",
+   "file": "data/custom_settings_0041.bin"
+  },
+  {
+   "id": "expand_heap_0001",
+   "address": "0x08068E28",
+   "length": 8,
+   "kind": "code",
+   "title": "airbreak-plus patch-expand-heap: Expand runtime heap by about 13.5 KiB on SX567 firmware"
+  },
+  {
+   "id": "custom_settings_0042",
+   "address": "0x0806C808",
+   "length": 1,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "expand_heap_0002",
+   "address": "0x08072938",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-expand-heap: Expand runtime heap by about 13.5 KiB on SX567 firmware"
+  },
+  {
+   "id": "variable_callbacks_0002",
+   "address": "0x08075F3C",
+   "length": 12,
+   "kind": "code",
+   "title": "airbreak-plus patch-variable-callbacks: Extend the variable callback table for payload handlers"
+  },
+  {
+   "id": "mop_callback_dispatcher_0001",
+   "address": "0x08075F74",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-mop-callback-dispatcher: Install the mode-change callback dispatcher and its handler table"
+  },
+  {
+   "id": "custom_settings_0043",
+   "address": "0x0807601A",
+   "length": 2,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "asv_ps_range_0005",
+   "address": "0x08076BD7",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-asv-ps-range: Unlock ASV/ASVAuto pressure constraints"
+  },
+  {
+   "id": "asv_ps_range_0006",
+   "address": "0x08076C08",
+   "length": 1,
+   "kind": "code",
+   "title": "airbreak-plus patch-asv-ps-range: Unlock ASV/ASVAuto pressure constraints"
+  },
+  {
+   "id": "asv_ps_range_0007",
+   "address": "0x08076C34",
+   "length": 1,
+   "kind": "code",
+   "title": "airbreak-plus patch-asv-ps-range: Unlock ASV/ASVAuto pressure constraints"
+  },
+  {
+   "id": "asv_ps_range_0008",
+   "address": "0x08076CCA",
+   "length": 1,
+   "kind": "code",
+   "title": "airbreak-plus patch-asv-ps-range: Unlock ASV/ASVAuto pressure constraints"
+  },
+  {
+   "id": "custom_settings_0044",
+   "address": "0x0807BD0E",
+   "length": 1,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "font_repack_0585",
+   "address": "0x08094E86",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0586",
+   "address": "0x08094FAE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0587",
+   "address": "0x0809512A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0588",
+   "address": "0x080951AA",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0589",
+   "address": "0x0809522A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0590",
+   "address": "0x080952AA",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0591",
+   "address": "0x0809532A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0592",
+   "address": "0x080953AA",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0593",
+   "address": "0x0809542A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0594",
+   "address": "0x080954AA",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0595",
+   "address": "0x0809552A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0596",
+   "address": "0x080955AA",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0597",
+   "address": "0x0809567E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0598",
+   "address": "0x080956FE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0599",
+   "address": "0x0809577E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0600",
+   "address": "0x080957FE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0601",
+   "address": "0x0809587E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0602",
+   "address": "0x080958FE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0603",
+   "address": "0x0809597E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0604",
+   "address": "0x080959FE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0605",
+   "address": "0x08095B26",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0606",
+   "address": "0x08095BA6",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0607",
+   "address": "0x08095CCE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0608",
+   "address": "0x08095D4E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0609",
+   "address": "0x08095DCE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0610",
+   "address": "0x08095E4E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0611",
+   "address": "0x08095ECE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0612",
+   "address": "0x08095F4E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0613",
+   "address": "0x08095FCE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0614",
+   "address": "0x0809604E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0615",
+   "address": "0x080960CE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0616",
+   "address": "0x080961F6",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0617",
+   "address": "0x08096276",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0618",
+   "address": "0x080962F6",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0619",
+   "address": "0x08096376",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0620",
+   "address": "0x080963F6",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0621",
+   "address": "0x080964CA",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0622",
+   "address": "0x0809654A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0623",
+   "address": "0x0809661E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0624",
+   "address": "0x0809669E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0625",
+   "address": "0x080967C6",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0626",
+   "address": "0x08096942",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0627",
+   "address": "0x080969C2",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0628",
+   "address": "0x08096A42",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0629",
+   "address": "0x08096AC2",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0630",
+   "address": "0x08096C3E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0631",
+   "address": "0x08096CBE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0632",
+   "address": "0x08096E3A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0633",
+   "address": "0x08096F05",
+   "length": 1823,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps",
+   "file": "data/font_repack_0633.bin"
+  },
+  {
+   "id": "font_repack_0634",
+   "address": "0x08097858",
+   "length": 90,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0635",
+   "address": "0x08097AB3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0636",
+   "address": "0x08097AFE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0637",
+   "address": "0x08097B4A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0638",
+   "address": "0x08097B96",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0639",
+   "address": "0x08097C07",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0640",
+   "address": "0x08097C77",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0641",
+   "address": "0x08097CE7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0642",
+   "address": "0x08097D57",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0643",
+   "address": "0x08097DC7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0644",
+   "address": "0x08097E37",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0645",
+   "address": "0x08097EA7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0646",
+   "address": "0x08097F17",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0647",
+   "address": "0x08097F87",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0648",
+   "address": "0x08097FF7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0649",
+   "address": "0x08098042",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0650",
+   "address": "0x080980B3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0651",
+   "address": "0x08098123",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0652",
+   "address": "0x08098193",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0653",
+   "address": "0x08098203",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0654",
+   "address": "0x08098273",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0655",
+   "address": "0x080982E3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0656",
+   "address": "0x08098353",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0657",
+   "address": "0x080983C3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0658",
+   "address": "0x0809840E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0659",
+   "address": "0x0809845A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0660",
+   "address": "0x080984CB",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0661",
+   "address": "0x0809853B",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0662",
+   "address": "0x0809863F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0663",
+   "address": "0x080986AF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0664",
+   "address": "0x0809871F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0665",
+   "address": "0x0809878F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0666",
+   "address": "0x080987FF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0667",
+   "address": "0x0809886F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0668",
+   "address": "0x080988DF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0669",
+   "address": "0x0809894F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0670",
+   "address": "0x080989BF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0671",
+   "address": "0x08098AC3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0672",
+   "address": "0x08098B33",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0673",
+   "address": "0x08098BA3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0674",
+   "address": "0x08098C13",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0675",
+   "address": "0x08098C83",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0676",
+   "address": "0x08098CF3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0677",
+   "address": "0x08098D63",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0678",
+   "address": "0x08098DD3",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0679",
+   "address": "0x08098E1E",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0680",
+   "address": "0x08098E8F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0681",
+   "address": "0x08098EFF",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0682",
+   "address": "0x08098F4A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0683",
+   "address": "0x08098F96",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0684",
+   "address": "0x08099007",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0685",
+   "address": "0x08099052",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0686",
+   "address": "0x08099157",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0687",
+   "address": "0x080991C7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0688",
+   "address": "0x08099237",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0689",
+   "address": "0x080992A7",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0690",
+   "address": "0x080992F2",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0691",
+   "address": "0x08099363",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0692",
+   "address": "0x080993AE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0693",
+   "address": "0x0809941F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0694",
+   "address": "0x0809948F",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0695",
+   "address": "0x08099593",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0696",
+   "address": "0x08099603",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0697",
+   "address": "0x08099673",
+   "length": 1,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0698",
+   "address": "0x080996BE",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0699",
+   "address": "0x0809970A",
+   "length": 2,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "font_repack_0700",
+   "address": "0x08099756",
+   "length": 486,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps",
+   "file": "data/font_repack_0700.bin"
+  },
+  {
+   "id": "font_repack_0701",
+   "address": "0x08099B78",
+   "length": 25,
+   "kind": "data",
+   "title": "airbreak-plus patch-font-repack: Reclaim flash space by sharing identical font bitmaps"
+  },
+  {
+   "id": "autoepap_0001",
+   "address": "0x080A0F74",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0002",
+   "address": "0x080A1F30",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0003",
+   "address": "0x080A22CC",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0004",
+   "address": "0x080A3778",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0005",
+   "address": "0x080A468A",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0006",
+   "address": "0x080A4A62",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0007",
+   "address": "0x080A4B56",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0008",
+   "address": "0x080A5D5C",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0009",
+   "address": "0x080AA8D8",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0010",
+   "address": "0x080AA984",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0011",
+   "address": "0x080ABDCE",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0012",
+   "address": "0x080ABF78",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0013",
+   "address": "0x080AC092",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0014",
+   "address": "0x080AC150",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0015",
+   "address": "0x080BF6BC",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0016",
+   "address": "0x080BFA34",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "custom_settings_0045",
+   "address": "0x080CEFA0",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "target_rh_0001",
+   "address": "0x080D2B80",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-target-rh: Set target RH (default: 85%, y: 85%, n: disabled); custom settings adds a 70-100% menu control"
+  },
+  {
+   "id": "custom_settings_0046",
+   "address": "0x080D33E6",
+   "length": 2,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0047",
+   "address": "0x080EC446",
+   "length": 2,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "custom_settings_0048",
+   "address": "0x080EC510",
+   "length": 4,
+   "kind": "code",
+   "title": "airbreak-plus patch-custom-settings: Add persistent controls to the clinical menu"
+  },
+  {
+   "id": "autoepap_0017",
+   "address": "0x080F496C",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0018",
+   "address": "0x080F91F4",
+   "length": 11,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0019",
+   "address": "0x080F93F6",
+   "length": 1,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0020",
+   "address": "0x080F9650",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0021",
+   "address": "0x080F9658",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0022",
+   "address": "0x080F967C",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0023",
+   "address": "0x080F9C38",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "autoepap_0024",
+   "address": "0x080F9C40",
+   "length": 3,
+   "kind": "code",
+   "title": "airbreak-plus patch-autoepap: Add adaptive EPAP control in iVAPS"
+  },
+  {
+   "id": "payload_tss_mode_screen",
+   "address": "0x080FCF98",
+   "length": 32,
+   "kind": "payload",
+   "title": "Parent image: per-mode therapy-screen routine (32 bytes of code)",
+   "file": "payload/tss_mode_screen.bin"
+  },
+  {
+   "id": "payload_mop_callback_dispatcher",
+   "address": "0x080FCFB8",
+   "length": 36,
+   "kind": "payload",
+   "title": "airbreak-plus payload mop_callback_dispatcher (code + handler table)",
+   "file": "payload/mop_callback_dispatcher.bin"
+  },
+  {
+   "id": "payload_vid_spoof",
+   "address": "0x080FD498",
+   "length": 152,
+   "kind": "payload",
+   "title": "airbreak-plus payload vid_spoof",
+   "file": "payload/vid_spoof.bin"
+  },
+  {
+   "id": "payload_custom_menu_hooks",
+   "address": "0x080FF228",
+   "length": 936,
+   "kind": "payload",
+   "title": "airbreak-plus payload custom_menu_hooks (custom-menu framework)",
+   "file": "payload/custom_menu_hooks.bin"
+  },
+  {
+   "id": "payload_target_rh",
+   "address": "0x080FFCC4",
+   "length": 62,
+   "kind": "payload",
+   "title": "airbreak-plus payload target_rh",
+   "file": "payload/target_rh.bin"
+  }
+ ]
+}

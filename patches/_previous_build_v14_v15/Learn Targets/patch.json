@@ -1,0 +1,150 @@
+{
+ "format": "s10-patch-1",
+ "name": "Learn Targets for the AirCurve 10 SX567-0401 iVAPS menu (v14 -> v15)",
+ "description": "Adds the Learn Targets item below Mask in the iVAPS settings list, the Learn Targets page (mm:ss countdown, Stop Learning), the Targets Learnt page (Accept / Cancel), and the three engine-side enablers the factory 0401 lacks. Input: the two v14 images produced by the Full iVAPS+AutoEPAP patch.",
+ "base_address": "0x08000000",
+ "image_size": 1048576,
+ "crc_blocks": [
+  [
+   "0x00000",
+   "0x04000"
+  ],
+  [
+   "0x04000",
+   "0x3C000"
+  ],
+  [
+   "0x40000",
+   "0xC0000"
+  ]
+ ],
+ "models": {
+  "ASV": {
+   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v14_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo.bin",
+   "input_sha1": "7d6839e1b65b1b545c75714de7659bf5fff7c842",
+   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v15_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets.bin",
+   "output_sha1": "b46cc8bf2a4248c0deda724f6b2a66b94587687e"
+  },
+  "ForHer": {
+   "input_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v14_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo.bin",
+   "input_sha1": "53d5671ccba5db13b8ccde93d5c93e532790c697",
+   "output_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v15_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets.bin",
+   "output_sha1": "593e1a141bd6a01eaf52887844a2a10e74a232a6"
+  }
+ },
+ "regions": [
+  {
+   "id": "zrm_perm_mask",
+   "address": "0x080085B9",
+   "length": 1,
+   "kind": "data",
+   "title": "System-state variable ZRM: allowed-values mask 0xDFF -> 0xFFF (permits state 9 = learning)",
+   "old": "0d",
+   "new": "0f"
+  },
+  {
+   "id": "hook_mask_item",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "hook",
+   "title": "Settings list builder: the call that adds the Mask item now goes to lt_hook_mask (adds Mask, then Learn Targets)",
+   "old": "02f03afd",
+   "new": "9bf0ccfa"
+  },
+  {
+   "id": "hook_default_page",
+   "address": "0x08063C58",
+   "length": 4,
+   "kind": "hook",
+   "title": "Factory 'go to default page' action: page number comes from lt_default_page_hook (page 15 while learning)",
+   "old": "90f82010",
+   "new": "99f0cefe"
+  },
+  {
+   "id": "hook_page_create",
+   "address": "0x0806E28C",
+   "length": 4,
+   "kind": "hook",
+   "title": "Menu controller init: the call to gui_create_menus goes to lt_create_pages (factory pages + pages 15 and 16)",
+   "old": "f3f7d2f8",
+   "new": "8ff044fa"
+  },
+  {
+   "id": "hook_page_var",
+   "address": "0x0806E2F6",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page sync: the read of the page variable goes to lt_page_var_hook (page 16 when valid targets await confirmation)",
+   "old": "f8f766fe",
+   "new": "8ff0e9f9"
+  },
+  {
+   "id": "page_limit",
+   "address": "0x0806E2FC",
+   "length": 1,
+   "kind": "code",
+   "title": "Page sync: page-count limit 15 -> 17 (immediate of cmp r7, #n)",
+   "old": "0f",
+   "new": "11"
+  },
+  {
+   "id": "hook_item_var",
+   "address": "0x0806E314",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page sync: the read of the item variable goes to lt_item_var_hook (cursor on Accept)",
+   "old": "f8f757fe",
+   "new": "8ff0f5f9"
+  },
+  {
+   "id": "page_table_direct",
+   "address": "0x0806E342",
+   "length": 10,
+   "kind": "code",
+   "title": "Page lookup (set page): inline page array -> pointer to page table",
+   "old": "207804eb80002946c06b",
+   "new": "e06b227850f822002946"
+  },
+  {
+   "id": "page_table_zero",
+   "address": "0x0806E362",
+   "length": 10,
+   "kind": "code",
+   "title": "Page lookup (current page, arg 0): inline page array -> pointer to page table",
+   "old": "207804eb80000021c06b",
+   "new": "e06b227850f822000021"
+  },
+  {
+   "id": "page_table_get",
+   "address": "0x0806E378",
+   "length": 8,
+   "kind": "code",
+   "title": "Page lookup (get current page object): inline page array -> pointer to page table",
+   "old": "207804eb8000c06b",
+   "new": "e06b227850f82200"
+  },
+  {
+   "id": "page_table_activate",
+   "address": "0x0806E382",
+   "length": 8,
+   "kind": "code",
+   "title": "Page lookup (activate current page): inline page array -> pointer to page table",
+   "old": "207804eb8000c06b",
+   "new": "e06b217850f82100"
+  },
+  {
+   "id": "payload",
+   "address": "0x080FD530",
+   "length": 1616,
+   "kind": "payload",
+   "title": "Injected code and data (lt_pages.c) in previously erased flash",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/lt_pages_v15.bin",
+    "sha1": "a1ed36bc5d5f1107e5d610a327b9d780075d6275"
+   }
+  }
+ ]
+}

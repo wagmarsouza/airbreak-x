@@ -1,0 +1,12229 @@
+{
+"languages": [
+"English",
+"Français",
+"Deutsch",
+"Italiano",
+"Español",
+"Português"
+],
+"numbers": [
+0,
+1,
+2,
+3,
+4,
+6
+],
+"records": [
+{
+"id": 0,
+"texts": {
+"English": [
+"Home",
+"image"
+],
+"Français": [
+"Accueil",
+"image"
+],
+"Deutsch": [
+"Startseite",
+"image"
+],
+"Italiano": [
+"Home",
+"image"
+],
+"Español": [
+"Inicio",
+"donor 0204"
+],
+"Português": [
+"Início",
+"donor 0204"
+]
+}
+},
+{
+"id": 1,
+"texts": {
+"English": [
+"Settings",
+"image"
+],
+"Français": [
+"Réglages",
+"image"
+],
+"Deutsch": [
+"Einstellungen",
+"image"
+],
+"Italiano": [
+"Impostazioni",
+"image"
+],
+"Español": [
+"Parámetros",
+"donor 0204"
+],
+"Português": [
+"Configurações",
+"donor 0204"
+]
+}
+},
+{
+"id": 2,
+"texts": {
+"English": [
+"My Options",
+"image"
+],
+"Français": [
+"Mes options",
+"image"
+],
+"Deutsch": [
+"Meine Optionen",
+"image"
+],
+"Italiano": [
+"Le mie opzioni",
+"image"
+],
+"Español": [
+"Mis opciones",
+"donor 0204"
+],
+"Português": [
+"Minhas Opções",
+"donor 0204"
+]
+}
+},
+{
+"id": 3,
+"texts": {
+"English": [
+"About",
+"image"
+],
+"Français": [
+"À propos",
+"image"
+],
+"Deutsch": [
+"Info",
+"image"
+],
+"Italiano": [
+"Informazioni su",
+"image"
+],
+"Español": [
+"Acerca de",
+"donor 0204"
+],
+"Português": [
+"Acerca",
+"donor 0204"
+]
+}
+},
+{
+"id": 4,
+"texts": {
+"English": [
+"Humidifier",
+"image"
+],
+"Français": [
+"Humidificateur",
+"image"
+],
+"Deutsch": [
+"Befeuchter",
+"image"
+],
+"Italiano": [
+"Umidificatore",
+"image"
+],
+"Español": [
+"Humidificador",
+"donor 0204"
+],
+"Português": [
+"Humidifica.",
+"donor 0204"
+]
+}
+},
+{
+"id": 5,
+"texts": {
+"English": [
+"Mask Fit",
+"image"
+],
+"Français": [
+"Ajust. Masque",
+"image"
+],
+"Deutsch": [
+"Maskentest",
+"image"
+],
+"Italiano": [
+"Tenuta msc",
+"image"
+],
+"Español": [
+"Ajus masc",
+"donor 0204"
+],
+"Português": [
+"Ajuste Másc",
+"donor 0204"
+]
+}
+},
+{
+"id": 6,
+"texts": {
+"English": [
+"Learn Targets",
+"image"
+],
+"Français": [
+"iVAPS Mesure",
+"image"
+],
+"Deutsch": [
+"IVAPS Diag.-Mod.",
+"image"
+],
+"Italiano": [
+"Rilevamento Tg",
+"image"
+],
+"Español": [
+"Recon Objetivs",
+"donor 0204"
+],
+"Português": [
+"Reconh Alvos",
+"donor 0204"
+]
+}
+},
+{
+"id": 7,
+"texts": {
+"English": [
+"Sleep Report",
+"image"
+],
+"Français": [
+"Rap. somm.",
+"image"
+],
+"Deutsch": [
+"Schlafbericht",
+"image"
+],
+"Italiano": [
+"Rep.  sonno",
+"image"
+],
+"Español": [
+"Infor. Sueño",
+"donor 0204"
+],
+"Português": [
+"Relat. Sono",
+"donor 0204"
+]
+}
+},
+{
+"id": 8,
+"texts": {
+"English": [
+"Monitoring",
+"image"
+],
+"Français": [
+"Monitorage",
+"image"
+],
+"Deutsch": [
+"Daten",
+"image"
+],
+"Italiano": [
+"Monitoraggi",
+"image"
+],
+"Español": [
+"Monitor",
+"donor 0204"
+],
+"Português": [
+"Monitorização",
+"donor 0204"
+]
+}
+},
+{
+"id": 9,
+"texts": {
+"English": [
+"Oximeter",
+"image"
+],
+"Français": [
+"Oxymètre",
+"image"
+],
+"Deutsch": [
+"Oximeter",
+"image"
+],
+"Italiano": [
+"Ossimetro",
+"image"
+],
+"Español": [
+"Oxímetro",
+"donor 0204"
+],
+"Português": [
+"Oxímetro",
+"donor 0204"
+]
+}
+},
+{
+"id": 10,
+"texts": {
+"English": [
+"Exit Clinical Menu",
+"image"
+],
+"Français": [
+"Quitter m. Clinique",
+"image"
+],
+"Deutsch": [
+"Klin. Menü schließen",
+"image"
+],
+"Italiano": [
+"Esci dal menu clinico",
+"image"
+],
+"Español": [
+"Salir del menú clínico",
+"donor 0204"
+],
+"Português": [
+"Sair do Menu Clínico",
+"donor 0204"
+]
+}
+},
+{
+"id": 11,
+"texts": {
+"English": [
+"Therapy",
+"image"
+],
+"Français": [
+"Traitement",
+"image"
+],
+"Deutsch": [
+"Therapie",
+"image"
+],
+"Italiano": [
+"Terapia",
+"image"
+],
+"Español": [
+"Tratamiento",
+"donor 0204"
+],
+"Português": [
+"Terapia",
+"donor 0204"
+]
+}
+},
+{
+"id": 12,
+"texts": {
+"English": [
+"Mode",
+"image"
+],
+"Français": [
+"Mode",
+"image"
+],
+"Deutsch": [
+"Modus",
+"image"
+],
+"Italiano": [
+"Modal.",
+"image"
+],
+"Español": [
+"Modo",
+"donor 0204"
+],
+"Português": [
+"Modo",
+"donor 0204"
+]
+}
+},
+{
+"id": 13,
+"texts": {
+"English": [
+"Height",
+"image"
+],
+"Français": [
+"Taille",
+"image"
+],
+"Deutsch": [
+"Größe",
+"image"
+],
+"Italiano": [
+"Altezza",
+"image"
+],
+"Español": [
+"Altura",
+"donor 0204"
+],
+"Português": [
+"Altura",
+"donor 0204"
+]
+}
+},
+{
+"id": 14,
+"texts": {
+"English": [
+"Target Pt Rate",
+"image"
+],
+"Français": [
+"Fr cible",
+"image"
+],
+"Deutsch": [
+"Zielb.-Freq.",
+"image"
+],
+"Italiano": [
+"Tg freq paz",
+"image"
+],
+"Español": [
+"Frec objetiv pac",
+"donor 0204"
+],
+"Português": [
+"Freq. Resp. Alvo",
+"donor 0204"
+]
+}
+},
+{
+"id": 15,
+"texts": {
+"English": [
+"Target Va",
+"image"
+],
+"Français": [
+"Va cible",
+"image"
+],
+"Deutsch": [
+"Al. Zielvent.",
+"image"
+],
+"Italiano": [
+"Target Va",
+"image"
+],
+"Español": [
+"Va objetivo",
+"donor 0204"
+],
+"Português": [
+"Va Alvo",
+"donor 0204"
+]
+}
+},
+{
+"id": 16,
+"texts": {
+"English": [
+"Vt/kg",
+"image"
+],
+"Français": [
+"Vt/kg",
+"image"
+],
+"Deutsch": [
+"Vt/kg",
+"image"
+],
+"Italiano": [
+"Vt/kg",
+"image"
+],
+"Español": [
+"Vc/kg",
+"donor 0204"
+],
+"Português": [
+"Vt/kg",
+"donor 0204"
+]
+}
+},
+{
+"id": 17,
+"texts": {
+"English": [
+"Set Pressure",
+"image"
+],
+"Français": [
+"Pres. prescrite",
+"image"
+],
+"Deutsch": [
+"Eingest. Druck",
+"image"
+],
+"Italiano": [
+"Pressione imp.",
+"image"
+],
+"Español": [
+"Presión est",
+"donor 0204"
+],
+"Português": [
+"Pressão Def",
+"donor 0204"
+]
+}
+},
+{
+"id": 18,
+"texts": {
+"English": [
+"Max Pressure",
+"image"
+],
+"Français": [
+"Pression max.",
+"image"
+],
+"Deutsch": [
+"Max. Druck",
+"image"
+],
+"Italiano": [
+"Pressione Max.",
+"image"
+],
+"Español": [
+"Presión máx",
+"donor 0204"
+],
+"Português": [
+"Pressão Máx",
+"donor 0204"
+]
+}
+},
+{
+"id": 19,
+"texts": {
+"English": [
+"Min Pressure",
+"image"
+],
+"Français": [
+"Pression min.",
+"image"
+],
+"Deutsch": [
+"Min. Druck",
+"image"
+],
+"Italiano": [
+"Pressione Min.",
+"image"
+],
+"Español": [
+"Presión mín",
+"donor 0204"
+],
+"Português": [
+"Pressão Mín",
+"donor 0204"
+]
+}
+},
+{
+"id": 20,
+"texts": {
+"English": [
+"IPAP",
+"image"
+],
+"Français": [
+"IPAP",
+"image"
+],
+"Deutsch": [
+"IPAP",
+"image"
+],
+"Italiano": [
+"IPAP",
+"image"
+],
+"Español": [
+"IPAP",
+"donor 0204"
+],
+"Português": [
+"IPAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 21,
+"texts": {
+"English": [
+"Max IPAP",
+"image"
+],
+"Français": [
+"IPAP Max",
+"image"
+],
+"Deutsch": [
+"Max IPAP",
+"image"
+],
+"Italiano": [
+"IPAP Max",
+"image"
+],
+"Español": [
+"IPAP Máx",
+"donor 0204"
+],
+"Português": [
+"IPAP Máx",
+"donor 0204"
+]
+}
+},
+{
+"id": 22,
+"texts": {
+"English": [
+"EPAP",
+"image"
+],
+"Français": [
+"EPAP",
+"image"
+],
+"Deutsch": [
+"EPAP",
+"image"
+],
+"Italiano": [
+"EPAP",
+"image"
+],
+"Español": [
+"EPAP",
+"donor 0204"
+],
+"Português": [
+"EPAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 23,
+"texts": {
+"English": [
+"Min EPAP",
+"image"
+],
+"Français": [
+"EPAP Min",
+"image"
+],
+"Deutsch": [
+"Min EPAP",
+"image"
+],
+"Italiano": [
+"EPAP Min",
+"image"
+],
+"Español": [
+"EPAP Mín",
+"donor 0204"
+],
+"Português": [
+"EPAP Mín",
+"donor 0204"
+]
+}
+},
+{
+"id": 24,
+"texts": {
+"English": [
+"Max EPAP",
+"image"
+],
+"Français": [
+"EPAP Max",
+"image"
+],
+"Deutsch": [
+"Max EPAP",
+"image"
+],
+"Italiano": [
+"EPAP Max",
+"image"
+],
+"Español": [
+"EPAP máx",
+"donor 0204"
+],
+"Português": [
+"EPAP Máx",
+"donor 0204"
+]
+}
+},
+{
+"id": 25,
+"texts": {
+"English": [
+"PS",
+"image"
+],
+"Français": [
+"AI",
+"image"
+],
+"Deutsch": [
+"DU",
+"image"
+],
+"Italiano": [
+"PS",
+"image"
+],
+"Español": [
+"PS",
+"donor 0204"
+],
+"Português": [
+"PS",
+"donor 0204"
+]
+}
+},
+{
+"id": 26,
+"texts": {
+"English": [
+"Min PS",
+"image"
+],
+"Français": [
+"AI Min",
+"image"
+],
+"Deutsch": [
+"Min. DU",
+"image"
+],
+"Italiano": [
+"PS Min.",
+"image"
+],
+"Español": [
+"PS Mín",
+"donor 0204"
+],
+"Português": [
+"PS Mín",
+"donor 0204"
+]
+}
+},
+{
+"id": 27,
+"texts": {
+"English": [
+"Max PS",
+"image"
+],
+"Français": [
+"AI Max",
+"image"
+],
+"Deutsch": [
+"Max. DU",
+"image"
+],
+"Italiano": [
+"PS Max.",
+"image"
+],
+"Español": [
+"PS Máx",
+"donor 0204"
+],
+"Português": [
+"PS Máx",
+"donor 0204"
+]
+}
+},
+{
+"id": 28,
+"texts": {
+"English": [
+"Resp. Rate",
+"image"
+],
+"Français": [
+"Freq, resp",
+"image"
+],
+"Deutsch": [
+"Atemfrequenz",
+"image"
+],
+"Italiano": [
+"Freq. Resp.",
+"image"
+],
+"Español": [
+"Frec respiratoria",
+"donor 0204"
+],
+"Português": [
+"Freq Resp",
+"donor 0204"
+]
+}
+},
+{
+"id": 29,
+"texts": {
+"English": [
+"Backup Rate",
+"image"
+],
+"Français": [
+"Freq. de sécurité",
+"image"
+],
+"Deutsch": [
+"Backup Freq.",
+"image"
+],
+"Italiano": [
+"Freq. Backup",
+"image"
+],
+"Español": [
+"Frec de respaldo",
+"donor 0204"
+],
+"Português": [
+"Freq Apoio",
+"donor 0204"
+]
+}
+},
+{
+"id": 30,
+"texts": {
+"English": [
+"Easy-Breathe",
+"image"
+],
+"Français": [
+"Easy Breathe",
+"image"
+],
+"Deutsch": [
+"Easy-Breathe",
+"image"
+],
+"Italiano": [
+"Easy-Breathe",
+"image"
+],
+"Español": [
+"Easy-Breathe",
+"donor 0204"
+],
+"Português": [
+"Easy-Breathe",
+"donor 0204"
+]
+}
+},
+{
+"id": 31,
+"texts": {
+"English": [
+"Ti",
+"image"
+],
+"Français": [
+"Ti",
+"image"
+],
+"Deutsch": [
+"Ti",
+"image"
+],
+"Italiano": [
+"Ti",
+"image"
+],
+"Español": [
+"Ti",
+"donor 0204"
+],
+"Português": [
+"Ti",
+"donor 0204"
+]
+}
+},
+{
+"id": 32,
+"texts": {
+"English": [
+"Ti Max",
+"image"
+],
+"Français": [
+"Ti Max",
+"image"
+],
+"Deutsch": [
+"Ti Max",
+"image"
+],
+"Italiano": [
+"Ti Max",
+"image"
+],
+"Español": [
+"Ti Máx",
+"donor 0204"
+],
+"Português": [
+"Ti Máx",
+"donor 0204"
+]
+}
+},
+{
+"id": 33,
+"texts": {
+"English": [
+"Ti Min",
+"image"
+],
+"Français": [
+"Ti Min",
+"image"
+],
+"Deutsch": [
+"Ti Min",
+"image"
+],
+"Italiano": [
+"Ti Min",
+"image"
+],
+"Español": [
+"Ti Mín",
+"donor 0204"
+],
+"Português": [
+"Ti Mín",
+"donor 0204"
+]
+}
+},
+{
+"id": 34,
+"texts": {
+"English": [
+"Rise Time",
+"image"
+],
+"Français": [
+"Pente inspirat.",
+"image"
+],
+"Deutsch": [
+"Anstiegszeit",
+"image"
+],
+"Italiano": [
+"Rise Time",
+"image"
+],
+"Español": [
+"Tiemp Sub.",
+"donor 0204"
+],
+"Português": [
+"Tempo Sub",
+"donor 0204"
+]
+}
+},
+{
+"id": 35,
+"texts": {
+"English": [
+"Trigger",
+"image"
+],
+"Français": [
+"Sensi.Trigger",
+"image"
+],
+"Deutsch": [
+"TgI",
+"image"
+],
+"Italiano": [
+"Trigger",
+"image"
+],
+"Español": [
+"Activación",
+"donor 0204"
+],
+"Português": [
+"Trigger",
+"donor 0204"
+]
+}
+},
+{
+"id": 36,
+"texts": {
+"English": [
+"Cycle",
+"image"
+],
+"Français": [
+"Sensi.Cyclage",
+"image"
+],
+"Deutsch": [
+"TgE",
+"image"
+],
+"Italiano": [
+"Ciclo",
+"image"
+],
+"Español": [
+"Ciclado",
+"donor 0204"
+],
+"Português": [
+"Ciclo",
+"donor 0204"
+]
+}
+},
+{
+"id": 37,
+"texts": {
+"English": [
+"Learn Targets",
+"image"
+],
+"Français": [
+"iVAPS mesure cible",
+"image"
+],
+"Deutsch": [
+"iVAPS Diag.-Modus",
+"image"
+],
+"Italiano": [
+"Rilevamento Target",
+"image"
+],
+"Español": [
+"Reconocer objetiv",
+"donor 0204"
+],
+"Português": [
+"Reconh Alvos",
+"donor 0204"
+]
+}
+},
+{
+"id": 38,
+"texts": {
+"English": [
+"Comfort",
+"image"
+],
+"Français": [
+"Confort",
+"image"
+],
+"Deutsch": [
+"Komfort",
+"image"
+],
+"Italiano": [
+"Comfort",
+"image"
+],
+"Español": [
+"Confort",
+"donor 0204"
+],
+"Português": [
+"Conforto",
+"donor 0204"
+]
+}
+},
+{
+"id": 39,
+"texts": {
+"English": [
+"Ramp Time",
+"image"
+],
+"Français": [
+"Dur. rampe",
+"image"
+],
+"Deutsch": [
+"Rampe",
+"image"
+],
+"Italiano": [
+"T. rampa",
+"image"
+],
+"Español": [
+"T. rampa",
+"donor 0204"
+],
+"Português": [
+"Tempo rampa",
+"donor 0204"
+]
+}
+},
+{
+"id": 40,
+"texts": {
+"English": [
+"Start Pressure",
+"image"
+],
+"Français": [
+"Pres. initiale",
+"image"
+],
+"Deutsch": [
+"Startdruck",
+"image"
+],
+"Italiano": [
+"Pressione iniz.",
+"image"
+],
+"Español": [
+"Presión inicial",
+"donor 0204"
+],
+"Português": [
+"Pressão Inicial",
+"donor 0204"
+]
+}
+},
+{
+"id": 41,
+"texts": {
+"English": [
+"Start EPAP",
+"image"
+],
+"Français": [
+"EPAP initiale",
+"image"
+],
+"Deutsch": [
+"Start EPAP",
+"image"
+],
+"Italiano": [
+"EPAP iniziale",
+"image"
+],
+"Español": [
+"EPAP inicial",
+"donor 0204"
+],
+"Português": [
+"EPAP Inicial",
+"donor 0204"
+]
+}
+},
+{
+"id": 42,
+"texts": {
+"English": [
+"EPR",
+"image"
+],
+"Français": [
+"EPR",
+"image"
+],
+"Deutsch": [
+"EPR",
+"image"
+],
+"Italiano": [
+"AE",
+"image"
+],
+"Español": [
+"APE",
+"donor 0204"
+],
+"Português": [
+"APE",
+"donor 0204"
+]
+}
+},
+{
+"id": 43,
+"texts": {
+"English": [
+"EPR Type",
+"image"
+],
+"Français": [
+"Type EPR",
+"image"
+],
+"Deutsch": [
+"EPR Typ",
+"image"
+],
+"Italiano": [
+"Tipo AE",
+"image"
+],
+"Español": [
+"Tipo APE",
+"donor 0204"
+],
+"Português": [
+"Tipo de APE",
+"donor 0204"
+]
+}
+},
+{
+"id": 44,
+"texts": {
+"English": [
+"EPR Level",
+"image"
+],
+"Français": [
+"Niveau EPR",
+"image"
+],
+"Deutsch": [
+"EPR-Stufe",
+"image"
+],
+"Italiano": [
+"Livello AE",
+"image"
+],
+"Español": [
+"Nivel APE",
+"donor 0204"
+],
+"Português": [
+"Nível de APE",
+"donor 0204"
+]
+}
+},
+{
+"id": 45,
+"texts": {
+"English": [
+"Response",
+"image"
+],
+"Français": [
+"Réponse",
+"image"
+],
+"Deutsch": [
+"Reaktion",
+"image"
+],
+"Italiano": [
+"Risposta",
+"image"
+],
+"Español": [
+"Respuesta",
+"donor 0204"
+],
+"Português": [
+"Resposta",
+"donor 0204"
+]
+}
+},
+{
+"id": 46,
+"texts": {
+"English": [
+"Climate Ctrl",
+"image"
+],
+"Français": [
+"Climate Ctrl",
+"image"
+],
+"Deutsch": [
+"Climate Ctrl",
+"image"
+],
+"Italiano": [
+"Climate Ctrl",
+"image"
+],
+"Español": [
+"Climate Ctrl",
+"donor 0204"
+],
+"Português": [
+"Climate Ctrl",
+"donor 0204"
+]
+}
+},
+{
+"id": 47,
+"texts": {
+"English": [
+"Tube Temp.",
+"image"
+],
+"Français": [
+"Temp. du circuit",
+"image"
+],
+"Deutsch": [
+"Temperatur",
+"image"
+],
+"Italiano": [
+"Temp. circuito",
+"image"
+],
+"Español": [
+"Temperat tubo",
+"donor 0204"
+],
+"Português": [
+"Temp. do Tubo",
+"donor 0204"
+]
+}
+},
+{
+"id": 48,
+"texts": {
+"English": [
+"Humidity Level",
+"image"
+],
+"Français": [
+"Niv. d'Humidité",
+"image"
+],
+"Deutsch": [
+"Bef. niveau",
+"image"
+],
+"Italiano": [
+"Livello Umidità",
+"image"
+],
+"Español": [
+"Nivel Humedad",
+"donor 0204"
+],
+"Português": [
+"Humidade",
+"donor 0204"
+]
+}
+},
+{
+"id": 49,
+"texts": {
+"English": [
+"Pressure Relief",
+"image"
+],
+"Français": [
+"Aide expiratoire",
+"image"
+],
+"Deutsch": [
+"EPR",
+"image"
+],
+"Italiano": [
+"Aiuto espiratorio",
+"image"
+],
+"Español": [
+"Alivio de presión",
+"donor 0204"
+],
+"Português": [
+"Alívio de Pressão",
+"donor 0204"
+]
+}
+},
+{
+"id": 50,
+"texts": {
+"English": [
+"SmartStart",
+"image"
+],
+"Français": [
+"SmartStart",
+"image"
+],
+"Deutsch": [
+"SmartStart",
+"image"
+],
+"Italiano": [
+"SmartStart",
+"image"
+],
+"Español": [
+"SmartStart",
+"donor 0204"
+],
+"Português": [
+"SmartStart",
+"donor 0204"
+]
+}
+},
+{
+"id": 51,
+"texts": {
+"English": [
+"Accessories",
+"image"
+],
+"Français": [
+"Accessoires",
+"image"
+],
+"Deutsch": [
+"Zubehör",
+"image"
+],
+"Italiano": [
+"Accessori",
+"image"
+],
+"Español": [
+"Accesorios",
+"donor 0204"
+],
+"Português": [
+"Acessórios",
+"donor 0204"
+]
+}
+},
+{
+"id": 52,
+"texts": {
+"English": [
+"Mask",
+"image"
+],
+"Français": [
+"Masque",
+"image"
+],
+"Deutsch": [
+"Maske",
+"image"
+],
+"Italiano": [
+"Maschera",
+"image"
+],
+"Español": [
+"Masc",
+"donor 0204 (one of 2)"
+],
+"Português": [
+"Máscara",
+"donor 0204"
+]
+}
+},
+{
+"id": 53,
+"texts": {
+"English": [
+"Tube",
+"image"
+],
+"Français": [
+"Circuit",
+"image"
+],
+"Deutsch": [
+"Schlauch",
+"image"
+],
+"Italiano": [
+"Circuito",
+"image"
+],
+"Español": [
+"Tubo",
+"donor 0204"
+],
+"Português": [
+"Tubo",
+"donor 0204"
+]
+}
+},
+{
+"id": 54,
+"texts": {
+"English": [
+"Run Mask Fit",
+"image"
+],
+"Français": [
+"Exéc. Ajus. masque",
+"image"
+],
+"Deutsch": [
+"Start Maskentest",
+"image"
+],
+"Italiano": [
+"Esegui ten masc",
+"image"
+],
+"Español": [
+"Ejec. ajuste masc.",
+"donor 0204"
+],
+"Português": [
+"Ajuste de máscara",
+"donor 0204"
+]
+}
+},
+{
+"id": 55,
+"texts": {
+"English": [
+"Stop Mask Fit",
+"image"
+],
+"Français": [
+"Arrêt ajust. masque",
+"image"
+],
+"Deutsch": [
+"Stopp Maskentest",
+"image"
+],
+"Italiano": [
+"Stop test masc",
+"image"
+],
+"Español": [
+"Deten ajuste masc",
+"donor 0204"
+],
+"Português": [
+"Parar Ajuste Másc.",
+"donor 0204"
+]
+}
+},
+{
+"id": 56,
+"texts": {
+"English": [
+"AB Filter",
+"image"
+],
+"Français": [
+"Filtre AB",
+"image"
+],
+"Deutsch": [
+"AB-Filter",
+"image"
+],
+"Italiano": [
+"Filtro AB",
+"image"
+],
+"Español": [
+"Filtro AB",
+"donor 0204"
+],
+"Português": [
+"Filtro AB",
+"donor 0204"
+]
+}
+},
+{
+"id": 57,
+"texts": {
+"English": [
+"Ext. Humidifier",
+"image"
+],
+"Français": [
+"Humidificat. ext.",
+"image"
+],
+"Deutsch": [
+"Ext. Befeuchter",
+"image"
+],
+"Italiano": [
+"Umidif. esterno",
+"image"
+],
+"Español": [
+"Humidificad ext",
+"donor 0204"
+],
+"Português": [
+"Humid. Externo",
+"donor 0204"
+]
+}
+},
+{
+"id": 58,
+"texts": {
+"English": [
+"View Oximeter",
+"image"
+],
+"Français": [
+"Afficher oxymètre",
+"image"
+],
+"Deutsch": [
+"Oximeter anz.",
+"image"
+],
+"Italiano": [
+"Visual. ossim.",
+"image"
+],
+"Español": [
+"Ver oxímetro",
+"donor 0204"
+],
+"Português": [
+"Ver Oxímetro",
+"donor 0204"
+]
+}
+},
+{
+"id": 59,
+"texts": {
+"English": [
+"Alarms",
+"image"
+],
+"Français": [
+"Alarmes",
+"image"
+],
+"Deutsch": [
+"Alarme",
+"image"
+],
+"Italiano": [
+"Allarmi",
+"image"
+],
+"Español": [
+"Alarmas",
+"donor 0204"
+],
+"Português": [
+"Alarmes",
+"donor 0204"
+]
+}
+},
+{
+"id": 60,
+"texts": {
+"English": [
+"Low MV",
+"image"
+],
+"Français": [
+"VM basse",
+"image"
+],
+"Deutsch": [
+"MV tief",
+"image"
+],
+"Italiano": [
+"Basso VM",
+"image"
+],
+"Español": [
+"VM bajo",
+"donor 0204"
+],
+"Português": [
+"VM Baixo",
+"donor 0204"
+]
+}
+},
+{
+"id": 61,
+"texts": {
+"English": [
+"High Leak",
+"image"
+],
+"Français": [
+"Fte importante",
+"image"
+],
+"Deutsch": [
+"Starke Leck.",
+"image"
+],
+"Italiano": [
+"Alte perdite",
+"image"
+],
+"Español": [
+"Fuga grave",
+"donor 0204"
+],
+"Português": [
+"Fuga Alta",
+"donor 0204"
+]
+}
+},
+{
+"id": 62,
+"texts": {
+"English": [
+"Non-Vent Mask",
+"image"
+],
+"Français": [
+"Masque ss fte",
+"image"
+],
+"Deutsch": [
+"NV Maske",
+"image"
+],
+"Italiano": [
+"Maschera NV",
+"image"
+],
+"Español": [
+"Msc sin ven",
+"donor 0204"
+],
+"Português": [
+"Másc NãoVent",
+"donor 0204"
+]
+}
+},
+{
+"id": 63,
+"texts": {
+"English": [
+"Low SpO2",
+"image"
+],
+"Français": [
+"SpO2 bas",
+"image"
+],
+"Deutsch": [
+"SpO2 niedrig",
+"image"
+],
+"Italiano": [
+"Bassa SpO2",
+"image"
+],
+"Español": [
+"SpO2 baja",
+"donor 0204"
+],
+"Português": [
+"SpO2 Baixa",
+"donor 0204"
+]
+}
+},
+{
+"id": 64,
+"texts": {
+"English": [
+"Apnea Alarm",
+"image"
+],
+"Français": [
+"Alar apnée",
+"image"
+],
+"Deutsch": [
+"Apnoealarm",
+"image"
+],
+"Italiano": [
+"Allar apnea",
+"image"
+],
+"Español": [
+"Alarm apne",
+"donor 0204"
+],
+"Português": [
+"Alarme Apneia",
+"donor 0204"
+]
+}
+},
+{
+"id": 65,
+"texts": {
+"English": [
+"Alarm Vol/Test",
+"image"
+],
+"Français": [
+"Test/Vol alarme",
+"image"
+],
+"Deutsch": [
+"Alarmlaut./Test",
+"image"
+],
+"Italiano": [
+"Test vol.allarme",
+"image"
+],
+"Español": [
+"Vol/Test alarma",
+"donor 0204"
+],
+"Português": [
+"Vol/TesteAlarme",
+"donor 0204"
+]
+}
+},
+{
+"id": 66,
+"texts": {
+"English": [
+"Options",
+"image"
+],
+"Français": [
+"Options",
+"image"
+],
+"Deutsch": [
+"Optionen",
+"image"
+],
+"Italiano": [
+"Opzioni",
+"image"
+],
+"Español": [
+"Opciones",
+"donor 0204"
+],
+"Português": [
+"Opções",
+"donor 0204"
+]
+}
+},
+{
+"id": 67,
+"texts": {
+"English": [
+"Essentials",
+"image"
+],
+"Français": [
+"Accès limité",
+"image"
+],
+"Deutsch": [
+"Pat.menü",
+"image"
+],
+"Italiano": [
+"Base",
+"image"
+],
+"Español": [
+"Func básicas",
+"donor 0204"
+],
+"Português": [
+"Acesso",
+"donor 0204"
+]
+}
+},
+{
+"id": 68,
+"texts": {
+"English": [
+"Leak Alert",
+"image"
+],
+"Français": [
+"Alarme fuite",
+"image"
+],
+"Deutsch": [
+"Leckagealarm",
+"image"
+],
+"Italiano": [
+"Allarme perdite",
+"image"
+],
+"Español": [
+"Alerta fuga",
+"donor 0204"
+],
+"Português": [
+"Alerta Fuga",
+"donor 0204"
+]
+}
+},
+{
+"id": 69,
+"texts": {
+"English": [
+"Confirm Stop",
+"image"
+],
+"Français": [
+"Confirmer l'arrêt",
+"image"
+],
+"Deutsch": [
+"Stopp bestätigen",
+"image"
+],
+"Italiano": [
+"Conferma stop",
+"image"
+],
+"Español": [
+"Confir detención",
+"donor 0204"
+],
+"Português": [
+"Conf Paragem",
+"donor 0204"
+]
+}
+},
+{
+"id": 70,
+"texts": {
+"English": [
+"Therapy LED",
+"image"
+],
+"Français": [
+"LED traitement",
+"image"
+],
+"Deutsch": [
+"Therapie-LED",
+"image"
+],
+"Italiano": [
+"LED Terapia",
+"image"
+],
+"Español": [
+"Luz indic tratam",
+"donor 0204"
+],
+"Português": [
+"LED Terapia",
+"donor 0204"
+]
+}
+},
+{
+"id": 71,
+"texts": {
+"English": [
+"Airplane Mode",
+"image"
+],
+"Français": [
+"Mode Avion",
+"image"
+],
+"Deutsch": [
+"Flugmodus",
+"image"
+],
+"Italiano": [
+"Modalità aereo",
+"image"
+],
+"Español": [
+"Modo avión",
+"donor 0204"
+],
+"Português": [
+"Modo Avião",
+"donor 0204"
+]
+}
+},
+{
+"id": 72,
+"texts": {
+"English": [
+"Auto EPAP",
+"image"
+],
+"Français": [
+"Auto EPAP",
+"image"
+],
+"Deutsch": [
+"Auto EPAP",
+"image"
+],
+"Italiano": [
+"Auto EPAP",
+"image"
+],
+"Español": [
+"EPAP automática",
+"donor 0204 (matched by the English text only)"
+],
+"Português": [
+"Auto EPAP",
+"donor 0204 (matched by the English text only)"
+]
+}
+},
+{
+"id": 73,
+"texts": {
+"English": [
+"Configuration",
+"image"
+],
+"Français": [
+"Configuration",
+"image"
+],
+"Deutsch": [
+"Konfiguration",
+"image"
+],
+"Italiano": [
+"Configurazione",
+"image"
+],
+"Español": [
+"Configuración",
+"donor 0204"
+],
+"Português": [
+"Configuração",
+"donor 0204"
+]
+}
+},
+{
+"id": 74,
+"texts": {
+"English": [
+"Language",
+"image"
+],
+"Français": [
+"Langue",
+"image"
+],
+"Deutsch": [
+"Sprache",
+"image"
+],
+"Italiano": [
+"Lingua",
+"image"
+],
+"Español": [
+"Idioma",
+"donor 0204"
+],
+"Português": [
+"Idioma",
+"donor 0204"
+]
+}
+},
+{
+"id": 75,
+"texts": {
+"English": [
+"Date",
+"image"
+],
+"Français": [
+"Date",
+"image"
+],
+"Deutsch": [
+"Datum",
+"image"
+],
+"Italiano": [
+"Data",
+"image"
+],
+"Español": [
+"Fecha",
+"donor 0204"
+],
+"Português": [
+"Data",
+"donor 0204"
+]
+}
+},
+{
+"id": 76,
+"texts": {
+"English": [
+"Time",
+"image"
+],
+"Français": [
+"Heure",
+"image"
+],
+"Deutsch": [
+"Zeit",
+"image"
+],
+"Italiano": [
+"Ora",
+"image"
+],
+"Español": [
+"Hora",
+"donor 0204"
+],
+"Português": [
+"Hora",
+"donor 0204"
+]
+}
+},
+{
+"id": 77,
+"texts": {
+"English": [
+"Press. Units",
+"image"
+],
+"Français": [
+"Unités pres.",
+"image"
+],
+"Deutsch": [
+"Druckeinh.",
+"image"
+],
+"Italiano": [
+"Unità press.",
+"image"
+],
+"Español": [
+"Uds. presión",
+"donor 0204"
+],
+"Português": [
+"Unid Pressão",
+"donor 0204"
+]
+}
+},
+{
+"id": 78,
+"texts": {
+"English": [
+"Temp. Units",
+"image"
+],
+"Français": [
+"Unités temp.",
+"image"
+],
+"Deutsch": [
+"Temp.einheiten",
+"image"
+],
+"Italiano": [
+"Unità temp.",
+"image"
+],
+"Español": [
+"Uds. temp",
+"donor 0204"
+],
+"Português": [
+"Unid Temper",
+"donor 0204"
+]
+}
+},
+{
+"id": 79,
+"texts": {
+"English": [
+"Height Units",
+"image"
+],
+"Français": [
+"Unités de taille",
+"image"
+],
+"Deutsch": [
+"Größeneinheiten",
+"image"
+],
+"Italiano": [
+"Unità altezza",
+"image"
+],
+"Español": [
+"Uds. de altura",
+"donor 0204"
+],
+"Português": [
+"Unids Altura",
+"donor 0204"
+]
+}
+},
+{
+"id": 80,
+"texts": {
+"English": [
+"Restore Defaults",
+"image"
+],
+"Français": [
+"Réglages défaut",
+"image"
+],
+"Deutsch": [
+"Voreinst. wiederh.",
+"image"
+],
+"Italiano": [
+"Ripristina default",
+"image"
+],
+"Español": [
+"Rest. val. predet.",
+"donor 0204"
+],
+"Português": [
+"Rest Predef",
+"donor 0204"
+]
+}
+},
+{
+"id": 81,
+"texts": {
+"English": [
+"Erase Data",
+"image"
+],
+"Français": [
+"Effacer données",
+"image"
+],
+"Deutsch": [
+"Daten löschen",
+"image"
+],
+"Italiano": [
+"Cancella dati",
+"image"
+],
+"Español": [
+"Borrar datos",
+"donor 0204"
+],
+"Português": [
+"Eliminar Dados",
+"donor 0204"
+]
+}
+},
+{
+"id": 82,
+"texts": {
+"English": [
+"Device",
+"image"
+],
+"Français": [
+"Appareil",
+"image"
+],
+"Deutsch": [
+"Gerät",
+"image"
+],
+"Italiano": [
+"Apparecchio",
+"image"
+],
+"Español": [
+"Equipo",
+"donor 0204"
+],
+"Português": [
+"Dispositivo",
+"donor 0204"
+]
+}
+},
+{
+"id": 83,
+"texts": {
+"English": [
+"SW",
+"image"
+],
+"Français": [
+"LOG",
+"image"
+],
+"Deutsch": [
+"SW",
+"image"
+],
+"Italiano": [
+"SW",
+"image"
+],
+"Español": [
+"VS",
+"donor 0204"
+],
+"Português": [
+"VS",
+"donor 0204"
+]
+}
+},
+{
+"id": 84,
+"texts": {
+"English": [
+"Run Hrs",
+"image"
+],
+"Français": [
+"H fonct.",
+"image"
+],
+"Deutsch": [
+"Betriebsstd.",
+"image"
+],
+"Italiano": [
+"Ore acceso",
+"image"
+],
+"Español": [
+"H func",
+"donor 0204"
+],
+"Português": [
+"Hrs Funcion",
+"donor 0204"
+]
+}
+},
+{
+"id": 85,
+"texts": {
+"English": [
+"Humidifier",
+"image"
+],
+"Français": [
+"Humidificateur",
+"image"
+],
+"Deutsch": [
+"Befeuchter",
+"image"
+],
+"Italiano": [
+"Umidificatore",
+"image"
+],
+"Español": [
+"Humidificador",
+"donor 0204"
+],
+"Português": [
+"Humidifica.",
+"donor 0204"
+]
+}
+},
+{
+"id": 86,
+"texts": {
+"English": [
+"CX Number",
+"image"
+],
+"Français": [
+"Code CX",
+"image"
+],
+"Deutsch": [
+"CX-Nummer",
+"image"
+],
+"Italiano": [
+"Numero CX",
+"image"
+],
+"Español": [
+"Número CX",
+"donor 0204"
+],
+"Português": [
+"Número CX",
+"donor 0204"
+]
+}
+},
+{
+"id": 87,
+"texts": {
+"English": [
+"Internal Modem",
+"image"
+],
+"Français": [
+"Modem interne",
+"image"
+],
+"Deutsch": [
+"Internes Modem",
+"image"
+],
+"Italiano": [
+"Modem interno",
+"image"
+],
+"Español": [
+"Módem interno",
+"donor 0204"
+],
+"Português": [
+"Modem Interno",
+"donor 0204"
+]
+}
+},
+{
+"id": 88,
+"texts": {
+"English": [
+"SN",
+"image"
+],
+"Français": [
+"NS",
+"image"
+],
+"Deutsch": [
+"SN",
+"image"
+],
+"Italiano": [
+"SN",
+"image"
+],
+"Español": [
+"NS",
+"donor 0204"
+],
+"Português": [
+"NS",
+"donor 0204"
+]
+}
+},
+{
+"id": 89,
+"texts": {
+"English": [
+"Provider",
+"image"
+],
+"Français": [
+"Fourniss.",
+"image"
+],
+"Deutsch": [
+"Anbieter",
+"image"
+],
+"Italiano": [
+"Gestore",
+"image"
+],
+"Español": [
+"Proveed",
+"donor 0204"
+],
+"Português": [
+"Fornec.",
+"donor 0204"
+]
+}
+},
+{
+"id": 90,
+"texts": {
+"English": [
+"Type",
+"image"
+],
+"Français": [
+"Type",
+"image"
+],
+"Deutsch": [
+"Typ",
+"image"
+],
+"Italiano": [
+"Tipo",
+"image"
+],
+"Español": [
+"Tipo",
+"donor 0204"
+],
+"Português": [
+"Tipo",
+"donor 0204"
+]
+}
+},
+{
+"id": 91,
+"texts": {
+"English": [
+"Service",
+"image"
+],
+"Français": [
+"Service",
+"image"
+],
+"Deutsch": [
+"Service",
+"image"
+],
+"Italiano": [
+"Manutenzione",
+"image"
+],
+"Español": [
+"Servicio",
+"donor 0204"
+],
+"Português": [
+"Manutenção",
+"donor 0204"
+]
+}
+},
+{
+"id": 92,
+"texts": {
+"English": [
+"Signal",
+"image"
+],
+"Français": [
+"Signal",
+"image"
+],
+"Deutsch": [
+"Signal",
+"image"
+],
+"Italiano": [
+"Segnale",
+"image"
+],
+"Español": [
+"Señal",
+"donor 0204"
+],
+"Português": [
+"Sinal",
+"donor 0204"
+]
+}
+},
+{
+"id": 93,
+"texts": {
+"English": [
+"OK",
+"image"
+],
+"Français": [
+"OK",
+"image"
+],
+"Deutsch": [
+"OK",
+"image"
+],
+"Italiano": [
+"OK",
+"image"
+],
+"Español": [
+"Aceptar",
+"donor 0204"
+],
+"Português": [
+"OK",
+"donor 0204"
+]
+}
+},
+{
+"id": 94,
+"texts": {
+"English": [
+"Back",
+"image"
+],
+"Français": [
+"Retour",
+"image"
+],
+"Deutsch": [
+"Zurück",
+"image"
+],
+"Italiano": [
+"Indietro",
+"image"
+],
+"Español": [
+"Atrás",
+"donor 0204"
+],
+"Português": [
+"Atrás",
+"donor 0204"
+]
+}
+},
+{
+"id": 95,
+"texts": {
+"English": [
+"Cancel",
+"image"
+],
+"Français": [
+"Annuler",
+"image"
+],
+"Deutsch": [
+"Abbrechen",
+"image"
+],
+"Italiano": [
+"Annulla",
+"image"
+],
+"Español": [
+"Cancelar",
+"donor 0204"
+],
+"Português": [
+"Cancelar",
+"donor 0204"
+]
+}
+},
+{
+"id": 96,
+"texts": {
+"English": [
+"Auto Light",
+"image"
+],
+"Français": [
+"Lumière auto",
+"image"
+],
+"Deutsch": [
+"Auto-Licht",
+"image"
+],
+"Italiano": [
+"Luce auto",
+"image"
+],
+"Español": [
+"Luz auto",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Luz auto",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 97,
+"texts": {
+"English": [
+"Col. Palette",
+"image"
+],
+"Français": [
+"Palette coul.",
+"image"
+],
+"Deutsch": [
+"Farbpalette",
+"image"
+],
+"Italiano": [
+"Palette col.",
+"image"
+],
+"Español": [
+"Paleta col.",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Paleta cores",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 98,
+"texts": {
+"English": [
+"Blue",
+"image"
+],
+"Français": [
+"Bleu",
+"image"
+],
+"Deutsch": [
+"Blau",
+"image"
+],
+"Italiano": [
+"Blu",
+"image"
+],
+"Español": [
+"Azul",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Azul",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 99,
+"texts": {
+"English": [
+"Pink",
+"image"
+],
+"Français": [
+"Rose",
+"image"
+],
+"Deutsch": [
+"Rosa",
+"image"
+],
+"Italiano": [
+"Rosa",
+"image"
+],
+"Español": [
+"Rosa",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Rosa",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 100,
+"texts": {
+"English": [
+"Learning…",
+"image"
+],
+"Français": [
+"Mesure…",
+"image"
+],
+"Deutsch": [
+"Identifikation…",
+"image"
+],
+"Italiano": [
+"Rilevamento…",
+"image"
+],
+"Español": [
+"Reconociendo…",
+"donor 0204"
+],
+"Português": [
+"Reconhecendo",
+"donor 0204"
+]
+}
+},
+{
+"id": 101,
+"texts": {
+"English": [
+"Calculating…",
+"image"
+],
+"Français": [
+"Calcul…",
+"image"
+],
+"Deutsch": [
+"Berech. läuft…",
+"image"
+],
+"Italiano": [
+"Calcolo...",
+"image"
+],
+"Español": [
+"Calculando…",
+"donor 0204"
+],
+"Português": [
+"A calcular…",
+"donor 0204"
+]
+}
+},
+{
+"id": 102,
+"texts": {
+"English": [
+"Accept",
+"image"
+],
+"Français": [
+"Accepter",
+"image"
+],
+"Deutsch": [
+"Annehmen",
+"image"
+],
+"Italiano": [
+"Accetta",
+"image"
+],
+"Español": [
+"Aceptar",
+"donor 0204"
+],
+"Português": [
+"Aceitar",
+"donor 0204"
+]
+}
+},
+{
+"id": 103,
+"texts": {
+"English": [
+"Usage",
+"image"
+],
+"Français": [
+"Heures",
+"image"
+],
+"Deutsch": [
+"Nutzung",
+"image"
+],
+"Italiano": [
+"Uso",
+"image"
+],
+"Español": [
+"Horas",
+"donor 0204"
+],
+"Português": [
+"Horas de",
+"donor 0204"
+]
+}
+},
+{
+"id": 104,
+"texts": {
+"English": [
+"hours",
+"image"
+],
+"Français": [
+"d'utilisation",
+"image"
+],
+"Deutsch": [
+"Std.",
+"image"
+],
+"Italiano": [
+"ore",
+"image"
+],
+"Español": [
+"de uso",
+"donor 0204"
+],
+"Português": [
+"utilização",
+"donor 0204"
+]
+}
+},
+{
+"id": 105,
+"texts": {
+"English": [
+"Events (AHI)",
+"image"
+],
+"Français": [
+"Évén. (IAH)",
+"image"
+],
+"Deutsch": [
+"Ereign. (AHI)",
+"image"
+],
+"Italiano": [
+"Eventi (AHI)",
+"image"
+],
+"Español": [
+"Evts. (IAH)",
+"donor 0204"
+],
+"Português": [
+"Even. (IAH)",
+"donor 0204"
+]
+}
+},
+{
+"id": 106,
+"texts": {
+"English": [
+"per hour",
+"image"
+],
+"Français": [
+"par heure",
+"image"
+],
+"Deutsch": [
+"pro Stunde",
+"image"
+],
+"Italiano": [
+"per ora",
+"image"
+],
+"Español": [
+"por hora",
+"donor 0204"
+],
+"Português": [
+"por hora",
+"donor 0204"
+]
+}
+},
+{
+"id": 107,
+"texts": {
+"English": [
+"Events",
+"image"
+],
+"Français": [
+"Événements",
+"image"
+],
+"Deutsch": [
+"Ereignisse",
+"image"
+],
+"Italiano": [
+"Eventi",
+"image"
+],
+"Español": [
+"Eventos",
+"donor 0204"
+],
+"Português": [
+"Eventos",
+"donor 0204"
+]
+}
+},
+{
+"id": 108,
+"texts": {
+"English": [
+"Mask",
+"image"
+],
+"Français": [
+"Étanchéité",
+"image"
+],
+"Deutsch": [
+"Maskensitz",
+"image"
+],
+"Italiano": [
+"Tenuta",
+"image"
+],
+"Español": [
+"Ajuste de",
+"donor 0204"
+],
+"Português": [
+"Vedação da",
+"donor 0204"
+]
+}
+},
+{
+"id": 109,
+"texts": {
+"English": [
+"Seal",
+"image"
+],
+"Français": [
+"masque",
+"image"
+],
+"Deutsch": [
+"Dichtigkeit",
+"image"
+],
+"Italiano": [
+"maschera",
+"image"
+],
+"Español": [
+"mascarilla",
+"donor 0204"
+],
+"Português": [
+"máscara",
+"donor 0204"
+]
+}
+},
+{
+"id": 110,
+"texts": {
+"English": [
+"More Info",
+"image"
+],
+"Français": [
+"Infos détaillées",
+"image"
+],
+"Deutsch": [
+"Detailinfo",
+"image"
+],
+"Italiano": [
+"Maggiori informazioni",
+"image"
+],
+"Español": [
+"Más información",
+"donor 0204"
+],
+"Português": [
+"Mais Informação",
+"donor 0204"
+]
+}
+},
+{
+"id": 111,
+"texts": {
+"English": [
+"Total Used Hrs",
+"image"
+],
+"Français": [
+"Tps total utilis.",
+"image"
+],
+"Deutsch": [
+"Gesamtnutzg",
+"image"
+],
+"Italiano": [
+"Ore totali uso",
+"image"
+],
+"Español": [
+"Total h usado",
+"donor 0204"
+],
+"Português": [
+"Total Hrs Uso",
+"donor 0204"
+]
+}
+},
+{
+"id": 112,
+"texts": {
+"English": [
+"Period",
+"image"
+],
+"Français": [
+"Période",
+"image"
+],
+"Deutsch": [
+"Zeitraum",
+"image"
+],
+"Italiano": [
+"Periodo",
+"image"
+],
+"Español": [
+"Período",
+"donor 0204"
+],
+"Português": [
+"Período",
+"donor 0204"
+]
+}
+},
+{
+"id": 113,
+"texts": {
+"English": [
+"Days Used",
+"image"
+],
+"Français": [
+"Jours d'utilis.",
+"image"
+],
+"Deutsch": [
+"Ntzg. Tage",
+"image"
+],
+"Italiano": [
+"Giorni uso",
+"image"
+],
+"Español": [
+"Días usado",
+"donor 0204"
+],
+"Português": [
+"Dias de Uso",
+"donor 0204"
+]
+}
+},
+{
+"id": 114,
+"texts": {
+"English": [
+"Days 4hrs+",
+"image"
+],
+"Français": [
+"Jours 4 h+",
+"image"
+],
+"Deutsch": [
+"Tage 4 Std.+",
+"image"
+],
+"Italiano": [
+"Giorni 4+ ore",
+"image"
+],
+"Español": [
+"Días + de 4 h",
+"donor 0204"
+],
+"Português": [
+"Dias 4hrs+",
+"donor 0204"
+]
+}
+},
+{
+"id": 115,
+"texts": {
+"English": [
+"Avg. Usage",
+"image"
+],
+"Français": [
+"Utilis. moy.",
+"image"
+],
+"Deutsch": [
+"Dschn Ntzg.",
+"image"
+],
+"Italiano": [
+"Uso medio",
+"image"
+],
+"Español": [
+"Uso prom",
+"donor 0204"
+],
+"Português": [
+"Méd de Uso",
+"donor 0204"
+]
+}
+},
+{
+"id": 116,
+"texts": {
+"English": [
+"Used Hrs",
+"image"
+],
+"Français": [
+"Heures utilis.",
+"image"
+],
+"Deutsch": [
+"Ntzg.std.",
+"image"
+],
+"Italiano": [
+"Ore uso",
+"image"
+],
+"Español": [
+"H usado",
+"donor 0204"
+],
+"Português": [
+"Hrs Uso",
+"donor 0204"
+]
+}
+},
+{
+"id": 117,
+"texts": {
+"English": [
+"Pressure",
+"image"
+],
+"Français": [
+"Pression",
+"image"
+],
+"Deutsch": [
+"Druck",
+"image"
+],
+"Italiano": [
+"Pressione",
+"image"
+],
+"Español": [
+"Presión",
+"donor 0204"
+],
+"Português": [
+"Pressão",
+"donor 0204"
+]
+}
+},
+{
+"id": 118,
+"texts": {
+"English": [
+"Insp. Pressure",
+"image"
+],
+"Français": [
+"Pression insp",
+"image"
+],
+"Deutsch": [
+"Insp.-Druck",
+"image"
+],
+"Italiano": [
+"Pressione Insp.",
+"image"
+],
+"Español": [
+"Presión insp.",
+"donor 0204"
+],
+"Português": [
+"Pressão Insp",
+"donor 0204"
+]
+}
+},
+{
+"id": 119,
+"texts": {
+"English": [
+"Exp. Pressure",
+"image"
+],
+"Français": [
+"Pression exp",
+"image"
+],
+"Deutsch": [
+"Exsp.-Druck",
+"image"
+],
+"Italiano": [
+"Pressione Esp.",
+"image"
+],
+"Español": [
+"Presión esp.",
+"donor 0204"
+],
+"Português": [
+"Pressão Exp",
+"donor 0204"
+]
+}
+},
+{
+"id": 120,
+"texts": {
+"English": [
+"Spont Trig",
+"image"
+],
+"Français": [
+"Spont Trig",
+"image"
+],
+"Deutsch": [
+"Spont TgI",
+"image"
+],
+"Italiano": [
+"Spont Trig",
+"image"
+],
+"Español": [
+"espon. insp.",
+"donor 0204"
+],
+"Português": [
+"Espont Trig",
+"donor 0204"
+]
+}
+},
+{
+"id": 121,
+"texts": {
+"English": [
+"Spont Cyc",
+"image"
+],
+"Français": [
+"Spont Cyc",
+"image"
+],
+"Deutsch": [
+"Spont TgE",
+"image"
+],
+"Italiano": [
+"Spont Cicli",
+"image"
+],
+"Español": [
+"espon. esp.",
+"donor 0204"
+],
+"Português": [
+"Espont Cic",
+"donor 0204"
+]
+}
+},
+{
+"id": 122,
+"texts": {
+"English": [
+"AHI",
+"image"
+],
+"Français": [
+"IAH",
+"image"
+],
+"Deutsch": [
+"AHI",
+"image"
+],
+"Italiano": [
+"AHI",
+"image"
+],
+"Español": [
+"IAH",
+"donor 0204"
+],
+"Português": [
+"IAH",
+"donor 0204"
+]
+}
+},
+{
+"id": 123,
+"texts": {
+"English": [
+"Total AI",
+"image"
+],
+"Français": [
+"IA total",
+"image"
+],
+"Deutsch": [
+"AI Gesamt",
+"image"
+],
+"Italiano": [
+"AI totale",
+"image"
+],
+"Español": [
+"IA total",
+"donor 0204"
+],
+"Português": [
+"IA Total",
+"donor 0204"
+]
+}
+},
+{
+"id": 124,
+"texts": {
+"English": [
+"Central AI",
+"image"
+],
+"Français": [
+"IA central",
+"image"
+],
+"Deutsch": [
+"AI Zentral",
+"image"
+],
+"Italiano": [
+"AI centrale",
+"image"
+],
+"Español": [
+"IA central",
+"donor 0204"
+],
+"Português": [
+"IA Central",
+"donor 0204"
+]
+}
+},
+{
+"id": 125,
+"texts": {
+"English": [
+"KPAP",
+"image"
+],
+"Français": [
+"KPAP",
+"image"
+],
+"Deutsch": [
+"KPAP",
+"image"
+],
+"Italiano": [
+"KPAP",
+"image"
+],
+"Español": [
+"KPAP",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"KPAP",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 126,
+"texts": {
+"English": [
+"PS",
+"image"
+],
+"Français": [
+"AI",
+"image"
+],
+"Deutsch": [
+"DU",
+"image"
+],
+"Italiano": [
+"PS",
+"image"
+],
+"Español": [
+"PS",
+"donor 0204"
+],
+"Português": [
+"PS",
+"donor 0204"
+]
+}
+},
+{
+"id": 127,
+"texts": {
+"English": [
+"SpO2",
+"image"
+],
+"Français": [
+"SpO2",
+"image"
+],
+"Deutsch": [
+"SpO2",
+"image"
+],
+"Italiano": [
+"SpO2",
+"image"
+],
+"Español": [
+"SpO2",
+"donor 0204"
+],
+"Português": [
+"SpO2",
+"donor 0204"
+]
+}
+},
+{
+"id": 128,
+"texts": {
+"English": [
+"Pulse",
+"image"
+],
+"Français": [
+"Pouls",
+"image"
+],
+"Deutsch": [
+"Puls",
+"image"
+],
+"Italiano": [
+"Polso",
+"image"
+],
+"Español": [
+"Pulso",
+"donor 0204"
+],
+"Português": [
+"Pulso",
+"donor 0204"
+]
+}
+},
+{
+"id": 129,
+"texts": {
+"English": [
+"Leak",
+"image"
+],
+"Français": [
+"Fuite",
+"image"
+],
+"Deutsch": [
+"Leck.",
+"image"
+],
+"Italiano": [
+"Perdit.",
+"image"
+],
+"Español": [
+"Fuga",
+"donor 0204"
+],
+"Português": [
+"Fuga",
+"donor 0204"
+]
+}
+},
+{
+"id": 130,
+"texts": {
+"English": [
+"RR",
+"image"
+],
+"Français": [
+"FR",
+"image"
+],
+"Deutsch": [
+"AF",
+"image"
+],
+"Italiano": [
+"RR",
+"image"
+],
+"Español": [
+"FR",
+"donor 0204"
+],
+"Português": [
+"FR",
+"donor 0204"
+]
+}
+},
+{
+"id": 131,
+"texts": {
+"English": [
+"MV",
+"image"
+],
+"Français": [
+"VM",
+"image"
+],
+"Deutsch": [
+"MV",
+"image"
+],
+"Italiano": [
+"MV",
+"image"
+],
+"Español": [
+"VM",
+"donor 0204"
+],
+"Português": [
+"VM",
+"donor 0204"
+]
+}
+},
+{
+"id": 132,
+"texts": {
+"English": [
+"Vt",
+"image"
+],
+"Français": [
+"VC",
+"image"
+],
+"Deutsch": [
+"Vt",
+"image"
+],
+"Italiano": [
+"Vt",
+"image"
+],
+"Español": [
+"Vc",
+"donor 0204"
+],
+"Português": [
+"Vt",
+"donor 0204"
+]
+}
+},
+{
+"id": 133,
+"texts": {
+"English": [
+"TgMV",
+"image"
+],
+"Français": [
+"VMCi",
+"image"
+],
+"Deutsch": [
+"ZMV",
+"image"
+],
+"Italiano": [
+"VMTg",
+"image"
+],
+"Español": [
+"VOb",
+"donor 0204"
+],
+"Português": [
+"VmAl",
+"donor 0204"
+]
+}
+},
+{
+"id": 134,
+"texts": {
+"English": [
+"Va",
+"image"
+],
+"Français": [
+"Va",
+"image"
+],
+"Deutsch": [
+"VA",
+"image"
+],
+"Italiano": [
+"Va",
+"image"
+],
+"Español": [
+"Va",
+"donor 0204"
+],
+"Português": [
+"Va",
+"donor 0204"
+]
+}
+},
+{
+"id": 135,
+"texts": {
+"English": [
+"TgVa",
+"image"
+],
+"Français": [
+"VaCi",
+"image"
+],
+"Deutsch": [
+"ZVA",
+"image"
+],
+"Italiano": [
+"VaTg",
+"image"
+],
+"Español": [
+"VaO",
+"donor 0204"
+],
+"Português": [
+"VaAl",
+"donor 0204"
+]
+}
+},
+{
+"id": 136,
+"texts": {
+"English": [
+"I:E",
+"image"
+],
+"Français": [
+"I/E",
+"image"
+],
+"Deutsch": [
+"I:E",
+"image"
+],
+"Italiano": [
+"I:E",
+"image"
+],
+"Español": [
+"I:E",
+"donor 0204"
+],
+"Português": [
+"I:E",
+"donor 0204"
+]
+}
+},
+{
+"id": 137,
+"texts": {
+"English": [
+"iVAPS LT",
+"image"
+],
+"Français": [
+"iVAPS LT",
+"image"
+],
+"Deutsch": [
+"iVAPS LT",
+"image"
+],
+"Italiano": [
+"iVAPS LT",
+"image"
+],
+"Español": [
+"iVAPS LT",
+"donor 0204"
+],
+"Português": [
+"iVAPS LT",
+"donor 0204"
+]
+}
+},
+{
+"id": 138,
+"texts": {
+"English": [
+"Good",
+"image"
+],
+"Français": [
+"Bon",
+"image"
+],
+"Deutsch": [
+"Gut",
+"image"
+],
+"Italiano": [
+"Buona",
+"image"
+],
+"Español": [
+"Bueno",
+"donor 0204"
+],
+"Português": [
+"Bom",
+"donor 0204"
+]
+}
+},
+{
+"id": 139,
+"texts": {
+"English": [
+"Adjust",
+"image"
+],
+"Français": [
+"Ajuster",
+"image"
+],
+"Deutsch": [
+"Korrig.",
+"image"
+],
+"Italiano": [
+"Sistema",
+"image"
+],
+"Español": [
+"Ajustar",
+"donor 0204"
+],
+"Português": [
+"Ajustar",
+"donor 0204"
+]
+}
+},
+{
+"id": 140,
+"texts": {
+"English": [
+"ml/kg IBW",
+"image"
+],
+"Français": [
+"ml/kg IMC",
+"image"
+],
+"Deutsch": [
+"ml/kg iKG",
+"image"
+],
+"Italiano": [
+"ml/kg IBW",
+"image"
+],
+"Español": [
+"ml/kg PCI",
+"donor 0204"
+],
+"Português": [
+"ml/kg IMC",
+"donor 0204"
+]
+}
+},
+{
+"id": 141,
+"texts": {
+"English": [
+"bpm",
+"image"
+],
+"Français": [
+"bpm",
+"image"
+],
+"Deutsch": [
+"bpm",
+"image"
+],
+"Italiano": [
+"bpm",
+"image"
+],
+"Español": [
+"rpm",
+"donor 0204"
+],
+"Português": [
+"cpm",
+"donor 0204"
+]
+}
+},
+{
+"id": 142,
+"texts": {
+"English": [
+"°",
+"image"
+],
+"Français": [
+"°",
+"image"
+],
+"Deutsch": [
+"°",
+"image"
+],
+"Italiano": [
+"°",
+"image"
+],
+"Español": [
+"°",
+"donor 0204"
+],
+"Português": [
+"°",
+"donor 0204"
+]
+}
+},
+{
+"id": 143,
+"texts": {
+"English": [
+"%",
+"image"
+],
+"Français": [
+"%",
+"image"
+],
+"Deutsch": [
+"%",
+"image"
+],
+"Italiano": [
+"%",
+"image"
+],
+"Español": [
+"%",
+"donor 0204"
+],
+"Português": [
+"%",
+"donor 0204"
+]
+}
+},
+{
+"id": 144,
+"texts": {
+"English": [
+"mths",
+"image"
+],
+"Français": [
+"mois",
+"image"
+],
+"Deutsch": [
+"Mte",
+"image"
+],
+"Italiano": [
+"mesi",
+"image"
+],
+"Español": [
+"mes.",
+"donor 0204"
+],
+"Português": [
+"mes.",
+"donor 0204"
+]
+}
+},
+{
+"id": 145,
+"texts": {
+"English": [
+"hrs",
+"image"
+],
+"Français": [
+"h",
+"image"
+],
+"Deutsch": [
+"Std.",
+"image"
+],
+"Italiano": [
+"ore",
+"image"
+],
+"Español": [
+"h",
+"donor 0204"
+],
+"Português": [
+"hrs",
+"donor 0204"
+]
+}
+},
+{
+"id": 146,
+"texts": {
+"English": [
+"min.",
+"image"
+],
+"Français": [
+"min.",
+"image"
+],
+"Deutsch": [
+"min.",
+"image"
+],
+"Italiano": [
+"min.",
+"image"
+],
+"Español": [
+"min",
+"donor 0204"
+],
+"Português": [
+"min",
+"donor 0204"
+]
+}
+},
+{
+"id": 147,
+"texts": {
+"English": [
+"s",
+"image"
+],
+"Français": [
+"s",
+"image"
+],
+"Deutsch": [
+"s",
+"image"
+],
+"Italiano": [
+"s",
+"image"
+],
+"Español": [
+"s",
+"donor 0204"
+],
+"Português": [
+"s",
+"donor 0204"
+]
+}
+},
+{
+"id": 148,
+"texts": {
+"English": [
+"ms",
+"image"
+],
+"Français": [
+"ms",
+"image"
+],
+"Deutsch": [
+"ms",
+"image"
+],
+"Italiano": [
+"ms",
+"image"
+],
+"Español": [
+"ms",
+"donor 0204"
+],
+"Português": [
+"ms",
+"donor 0204"
+]
+}
+},
+{
+"id": 149,
+"texts": {
+"English": [
+"L/min",
+"image"
+],
+"Français": [
+"l/min",
+"image"
+],
+"Deutsch": [
+"L/min",
+"image"
+],
+"Italiano": [
+"l/min",
+"image"
+],
+"Español": [
+"l/min",
+"donor 0204"
+],
+"Português": [
+"l/m",
+"donor 0204"
+]
+}
+},
+{
+"id": 150,
+"texts": {
+"English": [
+"L/s",
+"image"
+],
+"Français": [
+"l/sec",
+"image"
+],
+"Deutsch": [
+"l/s",
+"image"
+],
+"Italiano": [
+"L/s",
+"image"
+],
+"Español": [
+"l/s",
+"donor 0204"
+],
+"Português": [
+"l/s",
+"donor 0204"
+]
+}
+},
+{
+"id": 151,
+"texts": {
+"English": [
+"mg/L",
+"image"
+],
+"Français": [
+"mg/l",
+"image"
+],
+"Deutsch": [
+"mg/l",
+"image"
+],
+"Italiano": [
+"mg/L",
+"image"
+],
+"Español": [
+"mg/l",
+"donor 0204"
+],
+"Português": [
+"mg/l",
+"donor 0204"
+]
+}
+},
+{
+"id": 152,
+"texts": {
+"English": [
+"ml",
+"image"
+],
+"Français": [
+"ml",
+"image"
+],
+"Deutsch": [
+"ml",
+"image"
+],
+"Italiano": [
+"ml",
+"image"
+],
+"Español": [
+"ml",
+"donor 0204"
+],
+"Português": [
+"ml",
+"donor 0204"
+]
+}
+},
+{
+"id": 153,
+"texts": {
+"English": [
+"--",
+"image"
+],
+"Français": [
+"--",
+"image"
+],
+"Deutsch": [
+"--",
+"image"
+],
+"Italiano": [
+"--",
+"image"
+],
+"Español": [
+"--",
+"donor 0204"
+],
+"Português": [
+"--",
+"donor 0204"
+]
+}
+},
+{
+"id": 154,
+"texts": {
+"English": [
+"dBm",
+"image"
+],
+"Français": [
+"dBm",
+"image"
+],
+"Deutsch": [
+"dBm",
+"image"
+],
+"Italiano": [
+"dBm",
+"image"
+],
+"Español": [
+"dBm",
+"donor 0204"
+],
+"Português": [
+"dBm",
+"donor 0204"
+]
+}
+},
+{
+"id": 155,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 156,
+"texts": {
+"English": [
+"Please Wait",
+"image"
+],
+"Français": [
+"Attendre SVP",
+"image"
+],
+"Deutsch": [
+"Bitte warten",
+"image"
+],
+"Italiano": [
+"Attendere prego",
+"image"
+],
+"Español": [
+"Espere",
+"donor 0204"
+],
+"Português": [
+"Aguarde",
+"donor 0204"
+]
+}
+},
+{
+"id": 157,
+"texts": {
+"English": [
+"Complete",
+"image"
+],
+"Français": [
+"Tâche achevée",
+"image"
+],
+"Deutsch": [
+"Abgeschlossen",
+"image"
+],
+"Italiano": [
+"Fine procedura",
+"image"
+],
+"Español": [
+"Finalizado",
+"donor 0204"
+],
+"Português": [
+"Concluído",
+"donor 0204"
+]
+}
+},
+{
+"id": 158,
+"texts": {
+"English": [
+"Are you sure?",
+"image"
+],
+"Français": [
+"Êtes-vous sûr?",
+"image"
+],
+"Deutsch": [
+"Sind Sie sicher?",
+"image"
+],
+"Italiano": [
+"Sei sicuro?",
+"image"
+],
+"Español": [
+"¿Está seguro?",
+"donor 0204"
+],
+"Português": [
+"Tem certeza?",
+"donor 0204"
+]
+}
+},
+{
+"id": 159,
+"texts": {
+"English": [
+"Res Run Hours",
+"image"
+],
+"Français": [
+"Réinit. h fonct.",
+"image"
+],
+"Deutsch": [
+"Reset Betr.std.",
+"image"
+],
+"Italiano": [
+"Azz. ore acceso",
+"image"
+],
+"Español": [
+"Reinic. hs func",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Reset Hrs Func.",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 160,
+"texts": {
+"English": [
+"Attention",
+"image"
+],
+"Français": [
+"Attention",
+"image"
+],
+"Deutsch": [
+"Achtung",
+"image"
+],
+"Italiano": [
+"Attenzione",
+"image"
+],
+"Español": [
+"Atención",
+"donor 0204"
+],
+"Português": [
+"Atenção",
+"donor 0204"
+]
+}
+},
+{
+"id": 161,
+"texts": {
+"English": [
+"myAir",
+"image"
+],
+"Français": [
+"myAir",
+"image"
+],
+"Deutsch": [
+"myAir",
+"image"
+],
+"Italiano": [
+"myAir",
+"image"
+],
+"Español": [
+"myAir",
+"donor 0204"
+],
+"Português": [
+"myAir",
+"donor 0204"
+]
+}
+},
+{
+"id": 162,
+"texts": {
+"English": [
+"Please Wait…",
+"image"
+],
+"Français": [
+"Attendre SVP…",
+"image"
+],
+"Deutsch": [
+"Bitte warten…",
+"image"
+],
+"Italiano": [
+"Attendere prego…",
+"image"
+],
+"Español": [
+"Espere…",
+"donor 0204"
+],
+"Português": [
+"Aguarde…",
+"donor 0204"
+]
+}
+},
+{
+"id": 163,
+"texts": {
+"English": [
+"Error",
+"image"
+],
+"Français": [
+"Erreur",
+"image"
+],
+"Deutsch": [
+"Fehler",
+"image"
+],
+"Italiano": [
+"Errore",
+"image"
+],
+"Español": [
+"Error",
+"donor 0204"
+],
+"Português": [
+"Erro",
+"donor 0204"
+]
+}
+},
+{
+"id": 164,
+"texts": {
+"English": [
+"Alarm",
+"image"
+],
+"Français": [
+"Alarme",
+"image"
+],
+"Deutsch": [
+"Alarm",
+"image"
+],
+"Italiano": [
+"Allarme",
+"image"
+],
+"Español": [
+"Alarma",
+"donor 0204"
+],
+"Português": [
+"Alarme",
+"donor 0204"
+]
+}
+},
+{
+"id": 165,
+"texts": {
+"English": [
+"Preparing SD card,\ndo not remove power or your card",
+"image"
+],
+"Français": [
+"Préparation de la carte SD en cours, ne pas couper l'alimentation ni retirer votre carte",
+"image"
+],
+"Deutsch": [
+"Auf SD-Karte wird zugegriffen. Nicht entfernen oder Gerät ausschalten.",
+"image"
+],
+"Italiano": [
+"Preparazione scheda SD, non spegnere o rimuovere la scheda",
+"image"
+],
+"Español": [
+"Preparando tarjeta SD: no desconecte la alimentación ni la tarjeta",
+"donor 0204"
+],
+"Português": [
+"A preparar cartão SD; não desligue nem retire cartão",
+"donor 0204"
+]
+}
+},
+{
+"id": 166,
+"texts": {
+"English": [
+"Updating device, do not remove power",
+"image"
+],
+"Français": [
+"Mise à jour de l'appareil en cours, ne pas couper l'alimentation",
+"image"
+],
+"Deutsch": [
+"Software wird aktualisiert. Nicht ausschalten.",
+"image"
+],
+"Italiano": [
+"Aggiornamento apparecchio, non spegnere",
+"image"
+],
+"Español": [
+"Actualizando equipo: no desconecte la alimentación",
+"donor 0204"
+],
+"Português": [
+"A actualizar dispositivo; não desligue",
+"donor 0204"
+]
+}
+},
+{
+"id": 167,
+"texts": {
+"English": [
+"Updating settings, do not remove power or your SD card",
+"image"
+],
+"Français": [
+"Mise à jour des réglages en cours, ne pas couper l'alimentation ni retirer votre carte",
+"image"
+],
+"Deutsch": [
+"Einstell. werden aktualisiert. Gerät nicht aussch. o. SD-Karte entf..",
+"image"
+],
+"Italiano": [
+"Aggiornamento impostazioni, non spegnere o rimuovere scheda SD",
+"image"
+],
+"Español": [
+"Actualizando configuración: no desconecte la alimentación ni la tarjeta SD",
+"donor 0204"
+],
+"Português": [
+"A actualizar configurações; não desligue nem retire cartão SD",
+"donor 0204"
+]
+}
+},
+{
+"id": 168,
+"texts": {
+"English": [
+"Restoring factory defaults",
+"image"
+],
+"Français": [
+"Restauration en cours des réglages usine par défaut",
+"image"
+],
+"Deutsch": [
+"Voreinstellungen werden wiederhergestellt",
+"image"
+],
+"Italiano": [
+"Ripristino impostazioni di fabbrica in corso",
+"image"
+],
+"Español": [
+"Restableciendo valores de fábrica",
+"donor 0204"
+],
+"Português": [
+"Restab predefinições",
+"donor 0204"
+]
+}
+},
+{
+"id": 169,
+"texts": {
+"English": [
+"Erasing all data",
+"image"
+],
+"Français": [
+"Effacement de toutes les données",
+"image"
+],
+"Deutsch": [
+"Alle Daten werden gelöscht",
+"image"
+],
+"Italiano": [
+"Cancellazione di tutti i dati in corso",
+"image"
+],
+"Español": [
+"Borrando todos los datos",
+"donor 0204"
+],
+"Português": [
+"A eliminar todos os dados",
+"donor 0204"
+]
+}
+},
+{
+"id": 170,
+"texts": {
+"English": [
+"Calculating targets",
+"image"
+],
+"Français": [
+"Calcul des cibles",
+"image"
+],
+"Deutsch": [
+"Zielberechn. Läuft",
+"image"
+],
+"Italiano": [
+"Calcolo target",
+"image"
+],
+"Español": [
+"Calculando objetivos",
+"donor 0204"
+],
+"Português": [
+"A calcular alvos",
+"donor 0204"
+]
+}
+},
+{
+"id": 171,
+"texts": {
+"English": [
+"ClimateLineAir connected",
+"image"
+],
+"Français": [
+"ClimateLineAir connecté",
+"image"
+],
+"Deutsch": [
+"ClimateLineAir angeschlossen",
+"image"
+],
+"Italiano": [
+"ClimateLineAir collegato",
+"image"
+],
+"Español": [
+"ClimateLineAir conectado",
+"donor 0204"
+],
+"Português": [
+"ClimateLineAir ligado",
+"donor 0204"
+]
+}
+},
+{
+"id": 172,
+"texts": {
+"English": [
+"Settings updated, remove SD card to continue",
+"image"
+],
+"Français": [
+"Mise à jour des réglages réussie, retirez la carte SD",
+"image"
+],
+"Deutsch": [
+"Einstellungen aktualisiert. Bitte SD-Karte entfernen!",
+"image"
+],
+"Italiano": [
+"Impostazioni aggiornate, rimuovere scheda SD per continuare",
+"image"
+],
+"Español": [
+"Configuración actualizada: retire tarjeta SD para continuar",
+"donor 0204"
+],
+"Português": [
+"Configurações actualizadas; retire cartão SD para continuar",
+"donor 0204"
+]
+}
+},
+{
+"id": 173,
+"texts": {
+"English": [
+"Settings updated, press OK to continue",
+"image"
+],
+"Français": [
+"Mise à jour des réglages réussie, appuyez sur OK pour continuer",
+"image"
+],
+"Deutsch": [
+"Einstellungen aktualisiert. Bitte OK drücken! ",
+"image"
+],
+"Italiano": [
+"Impostazioni aggiornate, premere OK per continuare",
+"image"
+],
+"Español": [
+"Configuración actualizada: pulse Aceptar para continuar",
+"donor 0204 (matched by the English text only)"
+],
+"Português": [
+"Configurações actualizadas; prima OK para continuar",
+"donor 0204 (matched by the English text only)"
+]
+}
+},
+{
+"id": 174,
+"texts": {
+"English": [
+"Factory defaults restored",
+"image"
+],
+"Français": [
+"Restauration des réglages usine réussie",
+"image"
+],
+"Deutsch": [
+"Voreinstellungen wiederhergestellt.",
+"image"
+],
+"Italiano": [
+"Impost. di fabbrica ripristinate",
+"image"
+],
+"Español": [
+"Valores de fábrica restablecidos",
+"donor 0204"
+],
+"Português": [
+"Predefinições restauradas",
+"donor 0204"
+]
+}
+},
+{
+"id": 175,
+"texts": {
+"English": [
+"Data erased",
+"image"
+],
+"Français": [
+"Suppression des données réussie",
+"image"
+],
+"Deutsch": [
+"Daten gelöscht.",
+"image"
+],
+"Italiano": [
+"Dati cancellati",
+"image"
+],
+"Español": [
+"Datos borrados",
+"donor 0204"
+],
+"Português": [
+"Dados eliminados",
+"donor 0204"
+]
+}
+},
+{
+"id": 176,
+"texts": {
+"English": [
+"Targets learned, press OK to continue",
+"image"
+],
+"Français": [
+"Mesure cible réussie, appuyez sur OK pour continuer",
+"image"
+],
+"Deutsch": [
+"Zielwerte erfasst. Auf OK drücken, um fortzufahren.",
+"image"
+],
+"Italiano": [
+"Target rilevati, premere OK per continuare",
+"image"
+],
+"Español": [
+"Objetivos reconocidos: pulse Aceptar para continuar",
+"donor 0204"
+],
+"Português": [
+"Alvos reconhecidos; prima OK para continuar",
+"donor 0204"
+]
+}
+},
+{
+"id": 177,
+"texts": {
+"English": [
+"Erase all data?",
+"image"
+],
+"Français": [
+"Effacer toutes les données ?",
+"image"
+],
+"Deutsch": [
+"Alle Daten löschen?",
+"image"
+],
+"Italiano": [
+"Vuoi cancellare tutti i dati?",
+"image"
+],
+"Español": [
+"¿Borrar todos los datos?",
+"donor 0204"
+],
+"Português": [
+"Eliminar todos os dados?",
+"donor 0204"
+]
+}
+},
+{
+"id": 178,
+"texts": {
+"English": [
+"Restore factory defaults?",
+"image"
+],
+"Français": [
+"Restaurer les réglages par défaut ?",
+"image"
+],
+"Deutsch": [
+"Voreinstellungen wiederherstellen?",
+"image"
+],
+"Italiano": [
+"Vuoi ripristinare i default di fabbrica?",
+"image"
+],
+"Español": [
+"¿Restablecer valores de fábrica?",
+"donor 0204"
+],
+"Português": [
+"Restabelecer predefinições?",
+"donor 0204"
+]
+}
+},
+{
+"id": 179,
+"texts": {
+"English": [
+"Cancel Learn Targets?",
+"image"
+],
+"Français": [
+"Annuler iVAPS mesure ?",
+"image"
+],
+"Deutsch": [
+"Diagnosemodus abbrechen?",
+"image"
+],
+"Italiano": [
+"Cancellare i target di rilevamento?",
+"image"
+],
+"Español": [
+"¿Anular reconocimiento de objetivos?",
+"donor 0204"
+],
+"Português": [
+"Cancelar reconhecimento de alvos?",
+"donor 0204"
+]
+}
+},
+{
+"id": 180,
+"texts": {
+"English": [
+"Stop therapy?",
+"image"
+],
+"Français": [
+"Arrêter traitement ?",
+"image"
+],
+"Deutsch": [
+"Therapie stoppen?",
+"image"
+],
+"Italiano": [
+"Interrompi terapia?",
+"image"
+],
+"Español": [
+"¿Detener tratamiento?",
+"donor 0204"
+],
+"Português": [
+"Parar terapia?",
+"donor 0204"
+]
+}
+},
+{
+"id": 181,
+"texts": {
+"English": [
+"Airplane Mode is currently On, do you wish to turn it Off?",
+"image"
+],
+"Français": [
+"Le mode Avion est activé, souhaitez-vous le désactiver ?",
+"image"
+],
+"Deutsch": [
+"Flugmodus deaktivieren?",
+"image"
+],
+"Italiano": [
+"Modalità aereo attiva. La si vuole disattivare?",
+"image"
+],
+"Español": [
+"El modo avión está activado: ¿quiere desactivarlo?",
+"donor 0204"
+],
+"Português": [
+"Modo Avião actualmente Ligado; pretende Desligar?",
+"donor 0204"
+]
+}
+},
+{
+"id": 182,
+"texts": {
+"English": [
+"SD card for another device detected, continue using SD card?",
+"image"
+],
+"Français": [
+"Carte SD d'un autre appareil détectée, voulez-vous continuer avec cette carte ?",
+"image"
+],
+"Deutsch": [
+"SD-Karte für anderes Gerät erkannt. SD-Karte weiterhin verwenden?",
+"image"
+],
+"Italiano": [
+"Scheda SD per un altro apparecchio rilevata. Continuare usando la scheda SD?",
+"image"
+],
+"Español": [
+"Se ha detectado la tarjeta SD de otro equipo: ¿seguir usando la tarjeta SD?",
+"donor 0204"
+],
+"Português": [
+"Detectado cartão SD de outro dispositivo; continuar a usar cartão SD?",
+"donor 0204"
+]
+}
+},
+{
+"id": 183,
+"texts": {
+"English": [
+"Target RH (%)",
+"image"
+],
+"Français": [
+"HR cible (%)",
+"this project"
+],
+"Deutsch": [
+"Ziel-rF (%)",
+"this project"
+],
+"Italiano": [
+"UR target (%)",
+"this project"
+],
+"Español": [
+"HR deseada (%)",
+"this project"
+],
+"Português": [
+"HR alvo (%)",
+"this project"
+]
+}
+},
+{
+"id": 184,
+"texts": {
+"English": [
+"Roof 12cmH₂O",
+"image"
+],
+"Français": [
+"Toit 12cmH₂O",
+"image"
+],
+"Deutsch": [
+"Dach 12cmH₂O",
+"image"
+],
+"Italiano": [
+"Tetto 12cmH₂O",
+"image"
+],
+"Español": [
+"Techo 12cmH₂O",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Teto 12cmH₂O",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 185,
+"texts": {
+"English": [
+"Roof 12hPa",
+"image"
+],
+"Français": [
+"Toit 12hPa",
+"image"
+],
+"Deutsch": [
+"Dach 12hPa",
+"image"
+],
+"Italiano": [
+"Tetto 12hPa",
+"image"
+],
+"Español": [
+"Techo 12hPa",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Teto 12hPa",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 186,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Français": [
+"On",
+"image"
+],
+"Deutsch": [
+"Ein",
+"image"
+],
+"Italiano": [
+"On",
+"image"
+],
+"Español": [
+"Ence",
+"donor 0204"
+],
+"Português": [
+"Lig",
+"donor 0204"
+]
+}
+},
+{
+"id": 187,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Français": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Italiano": [
+"Off",
+"image"
+],
+"Español": [
+"Apag",
+"donor 0204"
+],
+"Português": [
+"Desl",
+"donor 0204"
+]
+}
+},
+{
+"id": 188,
+"texts": {
+"English": [
+"It's time to service your device, contact care provider",
+"image"
+],
+"Français": [
+"Entretien de l'appareil échu, contactez un prestataire de santé",
+"image"
+],
+"Deutsch": [
+"Gerät muss gewartet werden. Leistungserbringer verständigen.",
+"image"
+],
+"Italiano": [
+"È ora di restituire l'apparecchio al fornitore di servizi per manutenzione",
+"image"
+],
+"Español": [
+"Es hora de hacer mantenim del equipo, contacte con prov de atención médica",
+"donor 0204"
+],
+"Português": [
+"Está na altura da manutenção do dispositivo; contacte prestador de cuidados",
+"donor 0204"
+]
+}
+},
+{
+"id": 189,
+"texts": {
+"English": [
+"No SD card detected, press OK to continue",
+"image"
+],
+"Français": [
+"Aucune carte SD détectée, appuyez sur OK pour continuer",
+"image"
+],
+"Deutsch": [
+"Keine SD-Karte. Bitte OK drücken!",
+"image"
+],
+"Italiano": [
+"Scheda SD non rilevata, premere OK per continuare",
+"image"
+],
+"Español": [
+"No se detecta tarjeta SD, pulse Aceptar para continuar",
+"donor 0204"
+],
+"Português": [
+"Nenhum cartão SD foi detectado; prima OK para continuar",
+"donor 0204"
+]
+}
+},
+{
+"id": 190,
+"texts": {
+"English": [
+"SD card is nearly full, contact care provider to order new card",
+"image"
+],
+"Français": [
+"Carte SD presque pleine, commandez une carte auprès du prestataire",
+"image"
+],
+"Deutsch": [
+"SD-Karte ist fast voll. Neue Karte von Leistungserbringer anfordern.",
+"image"
+],
+"Italiano": [
+"Scheda SD quasi piena, ordinare una nuova scheda presso il fornitore di servizi",
+"image"
+],
+"Español": [
+"Tarjeta SD casi llena, contacte con prov atención médica para pedir una nueva",
+"donor 0204"
+],
+"Português": [
+"Cartão SD quase cheio; contacte prest. cuidados para pedir um novo cartão",
+"donor 0204"
+]
+}
+},
+{
+"id": 191,
+"texts": {
+"English": [
+"SD card is now full, contact care provider to order new card",
+"image"
+],
+"Français": [
+"Carte SD pleine, commandez une autre carte auprès du prestataire",
+"image"
+],
+"Deutsch": [
+"SD-Karte ist voll. Neue Karte von Leistungserbringer anfordern.",
+"image"
+],
+"Italiano": [
+"Scheda SD piena, ordinare una nuova scheda presso il fornitore di servizi",
+"image"
+],
+"Español": [
+"Tarjeta SD llena, contacte con prov atención médica para pedir una nueva",
+"donor 0204"
+],
+"Português": [
+"Cartão SD cheio; contacte prest. cuidados para pedir um novo cartão",
+"donor 0204"
+]
+}
+},
+{
+"id": 192,
+"texts": {
+"English": [
+"Insert your original SD card or press OK to continue",
+"image"
+],
+"Français": [
+"Insérez la carte SD originale ou appuyez sur OK pour continuer",
+"image"
+],
+"Deutsch": [
+"Original SD-Karte einführen oder OK drücken.",
+"image"
+],
+"Italiano": [
+"Inserire la scheda SD originale o premere OK per continuare",
+"image"
+],
+"Español": [
+"Introduzca tarjeta SD original o pulse Aceptar para continuar",
+"donor 0204"
+],
+"Português": [
+"Insira cartão SD original ou prima OK para continuar",
+"donor 0204"
+]
+}
+},
+{
+"id": 193,
+"texts": {
+"English": [
+"Remove SD card to continue therapy",
+"image"
+],
+"Français": [
+"Retirez la carte SD pour continuer le traitement",
+"image"
+],
+"Deutsch": [
+"SD-Karte entfernen, um Therapie fortzusetzen.",
+"image"
+],
+"Italiano": [
+"Rimuovere la scheda SD per continuare la terapia",
+"image"
+],
+"Español": [
+"Retire tarjeta SD para continuar tratamiento",
+"donor 0204"
+],
+"Português": [
+"Retire o cartão SD para continuar a terapia",
+"donor 0204"
+]
+}
+},
+{
+"id": 194,
+"texts": {
+"English": [
+"Read only card, please remove, unlock and re-insert SD card",
+"image"
+],
+"Français": [
+"Carte lecture seule, veuillez enlever, déverr. et réinsérer carte SD",
+"image"
+],
+"Deutsch": [
+"Schreibschutz. SD- Karte entnehmen, entsperren und erneut einführen",
+"image"
+],
+"Italiano": [
+"Scheda in sola lettura. Togli, sblocca e rein- serisci scheda SD",
+"image"
+],
+"Español": [
+"Tarj de sólo lectura, retírela, desbloquee y vuelva a introd SD",
+"donor 0204"
+],
+"Português": [
+"Cartão apenas de leitura. Remova, destrave e reinsira o cartão SD.",
+"donor 0204"
+]
+}
+},
+{
+"id": 195,
+"texts": {
+"English": [
+"SD card error, remove your card and press Start to begin therapy",
+"image"
+],
+"Français": [
+"Erreur carte SD. Retirez-la, puis appuyez sur Marche pour lancer le traitement",
+"image"
+],
+"Deutsch": [
+"SD-Kartenfehler. Karte entf. und START drücken für Therapiestart.",
+"image"
+],
+"Italiano": [
+"Errore scheda SD, rimuovere scheda e premere Avvio per avviare terapia",
+"image"
+],
+"Español": [
+"Error tarjeta SD, retírela y pulse Inicio para iniciar tratamiento",
+"donor 0204"
+],
+"Português": [
+"Erro no cartão SD; retire o cartão e prima Início para começar a terapia",
+"donor 0204"
+]
+}
+},
+{
+"id": 196,
+"texts": {
+"English": [
+"Settings not applied, remove SD card and contact care provider",
+"image"
+],
+"Français": [
+"Réglages non appliqués. Retirez la carte SD et contactez le prestataire",
+"image"
+],
+"Deutsch": [
+"Einstellungen nicht übernommen. SD-Karte entfernen.",
+"image"
+],
+"Italiano": [
+"Impostazioni non applicate. Rimuovere scheda SD e contattare fornitore di servizi",
+"image"
+],
+"Español": [
+"No se ha aplicado la config, retire tarj SD y contacte con proveedor de atención médica",
+"donor 0204"
+],
+"Português": [
+"Configs não aplicadas; retire o cartão e contacte o prestador de cuidados",
+"donor 0204"
+]
+}
+},
+{
+"id": 197,
+"texts": {
+"English": [
+"Insert SD card or press OK to accept no oximetry data logging",
+"image"
+],
+"Français": [
+"Insérez une carte SD ou appuyez sur OK pour refuser enregist. données oxymétrie",
+"image"
+],
+"Deutsch": [
+"SD-Karte einführen oder auf OK drücken, um keine Oximetriedaten aufzuzeichnen.",
+"image"
+],
+"Italiano": [
+"Ins. scheda SD o premere OK per accettare non reg. dati ossimetria",
+"image"
+],
+"Español": [
+"Introduzca tarjeta SD o pulse Aceptar para aceptar no registrar datos oxímetro",
+"donor 0204"
+],
+"Português": [
+"Insira cartão SD ou prima OK para não registar dados de oximetria",
+"donor 0204"
+]
+}
+},
+{
+"id": 198,
+"texts": {
+"English": [
+"Connect a 90W Power Supply Unit to experience full Climate Control",
+"image"
+],
+"Français": [
+"Branchez alim. 90 W pour fonction complète Climate Control",
+"image"
+],
+"Deutsch": [
+"90W-Netzteil für Climate Control anschließen.",
+"image"
+],
+"Italiano": [
+"Collegare un alim. da 90 W per massimo rendimento Climate Control",
+"image"
+],
+"Español": [
+"Conecte fuente de aliment de 90 W para aprovechar Climate Control al máximo",
+"donor 0204"
+],
+"Português": [
+"Ligue uma unidade de alimentação de 90 W para ter todo o Climate Control",
+"donor 0204"
+]
+}
+},
+{
+"id": 199,
+"texts": {
+"English": [
+"ClimateLineAir fault, replace your tubing",
+"image"
+],
+"Français": [
+"Erreur ClimateLineAir, remplacez votre circuit",
+"image"
+],
+"Deutsch": [
+"ClimateLineAir-Fehler. Atemschlauch auswechseln.",
+"image"
+],
+"Italiano": [
+"ClimateLineAir difettoso, sostituire il circuito",
+"image"
+],
+"Español": [
+"Fallo en ClimateLineAir: cambie el tubo",
+"donor 0204"
+],
+"Português": [
+"Falha ClimateLineAir; substitua tubagem",
+"donor 0204"
+]
+}
+},
+{
+"id": 200,
+"texts": {
+"English": [
+"Heating system fault, therapy will run without heating",
+"image"
+],
+"Français": [
+"Erreur système chauffant, le traitement peut fonctionner sans chauffage",
+"image"
+],
+"Deutsch": [
+"Heizsystemfehler: Therapie erfolgt ohne Heizung.",
+"image"
+],
+"Italiano": [
+"Riscaldamento difettoso, la terapia sarà erogata senza riscaldamento",
+"image"
+],
+"Español": [
+"Fallo en sistema calefactor: el tratamiento se aplicará sin calentamiento",
+"donor 0204"
+],
+"Português": [
+"Falha do sistema de aquecimento; a terapia funcionará sem aquecimento",
+"donor 0204"
+]
+}
+},
+{
+"id": 201,
+"texts": {
+"English": [
+"Motor life exceeded, contact care provider",
+"image"
+],
+"Français": [
+"Fin durée de vie turbine. Contactez le prestataire de santé",
+"image"
+],
+"Deutsch": [
+"Motorlebensdauer abgelaufen. Leistungserbringer verständigen.",
+"image"
+],
+"Italiano": [
+"Durata vita motore superata, rivolgersi al fornitore di servizi",
+"image"
+],
+"Español": [
+"Vida útil del motor sobrepasada: contacte prov de atención médica",
+"donor 0204"
+],
+"Português": [
+"Vida útil do motor excedida; contacte o prestador de cuidados",
+"donor 0204"
+]
+}
+},
+{
+"id": 202,
+"texts": {
+"English": [
+"Limited Power Fail Alarm,  contact care provider",
+"image"
+],
+"Français": [
+"Alarme limitée d'alimentation, contactez prestataire de santé",
+"image"
+],
+"Deutsch": [
+"Batteriestatus zu niedrig für Stromausfallalarm.",
+"image"
+],
+"Italiano": [
+"Allarme interruz. corrente limitato, rivolgersi al fornitore di servizi",
+"image"
+],
+"Español": [
+"Alarma de fallo alimentac limitada: contacte con prov de atención médica",
+"donor 0204"
+],
+"Português": [
+"Alarme Falha Eléctrica Limitada; contacte o prestador de cuidados",
+"donor 0204"
+]
+}
+},
+{
+"id": 203,
+"texts": {
+"English": [
+"Preparing device, press OK and try again",
+"image"
+],
+"Français": [
+"Préparation de l'appareil, appuyez sur OK. Réessayez",
+"image"
+],
+"Deutsch": [
+"Gerät wird initialisiert. OK drücken und erneut versuchen.",
+"image"
+],
+"Italiano": [
+"Preparazione apparecchio, premere OK e riprovare",
+"image"
+],
+"Español": [
+"Preparando equipo: pulse Aceptar e inténtelo de nuevo",
+"donor 0204"
+],
+"Português": [
+"A preparar dispositivo; prima OK e tente novamente",
+"donor 0204"
+]
+}
+},
+{
+"id": 204,
+"texts": {
+"English": [
+"Date and time can not be set in the past",
+"image"
+],
+"Français": [
+"La date et l'heure ne peuvent pas être passées",
+"image"
+],
+"Deutsch": [
+"Datum und Uhrzeit dürfen nicht in Vergangenheit liegen.",
+"image"
+],
+"Italiano": [
+"Non e possible impostare data ed ora nel passato",
+"image"
+],
+"Español": [
+"La fecha y la hora no pueden haber pasado",
+"donor 0204"
+],
+"Português": [
+"Não é possível definir uma data e hora já passadas",
+"donor 0204"
+]
+}
+},
+{
+"id": 205,
+"texts": {
+"English": [
+"Power connector at rear of device not fully inserted",
+"image"
+],
+"Français": [
+"Le connecteur d'alimentation à l'arrière de l'appareil n'est pas  assez enfoncé",
+"image"
+],
+"Deutsch": [
+"Der Netzstecker hinten am Gerät ist nicht ganz eingesteckt.",
+"image"
+],
+"Italiano": [
+"Connettore di alimentazione sul retro non inserito fino in fondo",
+"image"
+],
+"Español": [
+"Conector eléctr. de la parte posterior del dispositivo no introducido del todo",
+"donor 0204"
+],
+"Português": [
+"Conector eléctrico na traseira do dispositivo não totalmente inserido",
+"donor 0204"
+]
+}
+},
+{
+"id": 206,
+"texts": {
+"English": [
+"Check your finger sensor or press OK to continue without oximetry",
+"image"
+],
+"Français": [
+"Vérif. capt. oxi. ou app. sur OK pour continuer sans oxymétrie",
+"image"
+],
+"Deutsch": [
+"Fingersensor prüfen oder auf OK drücken, um ohne Oximetrie fortzuf..",
+"image"
+],
+"Italiano": [
+"Verifica sens oss o premi OK per continuare senza ossimetria",
+"image"
+],
+"Español": [
+"Revise sensor digital o pulse Aceptar para continuar sin oximetría",
+"donor 0204"
+],
+"Português": [
+"Verifique o sensor de dedo ou prima OK para continuar sem oximetria",
+"donor 0204"
+]
+}
+},
+{
+"id": 207,
+"texts": {
+"English": [
+"Check oximeter connection or press OK to continue without oximetry",
+"image"
+],
+"Français": [
+"Vérifiez connexion oxi. ou app. sur OK pour continuer sans oxymétrie",
+"image"
+],
+"Deutsch": [
+"Oximeteranschluss prüfen oder auf OK drücken, um ohne Oximetrie fortzuf..",
+"image"
+],
+"Italiano": [
+"Verifica connettore sens oss o premi OK per continuare senza ossimetria",
+"image"
+],
+"Español": [
+"Revise conexión de oxímetro o pulse Aceptar para continuar sin oximetría",
+"donor 0204"
+],
+"Português": [
+"Verifique a ligação do oxímetro ou prima OK para continuar sem oximetria",
+"donor 0204"
+]
+}
+},
+{
+"id": 208,
+"texts": {
+"English": [
+"Learn Targets failed, press OK and try again",
+"image"
+],
+"Français": [
+"Échec mesure cible. Appuyez sur OK et réessayez.",
+"image"
+],
+"Deutsch": [
+"Erfassung Zielwerte fehlgeschlagen. OK drücken u. erneut versuchen.",
+"image"
+],
+"Italiano": [
+"Target non rilevati, premi OK e riprova",
+"image"
+],
+"Español": [
+"Error al reconocer objetivos: pulse Aceptar e inténtelo de nuevo",
+"donor 0204"
+],
+"Português": [
+"Alvos não reconhecidos; prima OK e tente novamente",
+"donor 0204"
+]
+}
+},
+{
+"id": 209,
+"texts": {
+"English": [
+"Settings memory error, contact care provider",
+"image"
+],
+"Français": [
+"Erreur mémoire paramètres, contactez le prestataire de santé",
+"image"
+],
+"Deutsch": [
+"Speicherfehler Einstellungen. Leistungserbringer kontaktieren.",
+"image"
+],
+"Italiano": [
+"Errore memoria impostazioni, contatta il fornitore di servizi",
+"image"
+],
+"Español": [
+"Error memoria config: contacte con prov de atención médica",
+"donor 0204"
+],
+"Português": [
+"Erro de memória das configurações; contacte prestador de cuidados",
+"donor 0204"
+]
+}
+},
+{
+"id": 210,
+"texts": {
+"English": [
+"Track your sleep health at\nResMed.com/myAir",
+"image"
+],
+"Français": [
+"Contrôlez la qualité de votre sommeil sur\nResMed.com/myAir",
+"image"
+],
+"Deutsch": [
+"Ihren Schlaf können Sie unter ResMed.com/myAir verfolgen.",
+"image"
+],
+"Italiano": [
+"Soffri di disturbi del sonno? Scoprilo presso\nResMed.com/myAir",
+"image"
+],
+"Español": [
+"Monitorice la calidad de su sueño en\nResMed.com/myAir",
+"donor 0204"
+],
+"Português": [
+"Controle a qualidade do seu sono em \nResMed.com/myAir",
+"donor 0204"
+]
+}
+},
+{
+"id": 211,
+"texts": {
+"English": [
+"System fault,\nrefer to user guide,\nError",
+"image"
+],
+"Français": [
+"Erreur système. Voir manuel utilisateur, section Erreur",
+"image"
+],
+"Deutsch": [
+"Systemfehler. Anweisung lesen. Fehler",
+"image"
+],
+"Italiano": [
+"Guasto di sistema,\nvedere guida per l'utente.\nErrore",
+"image"
+],
+"Español": [
+"Error de sistema, consulte manual del usuario,     Error",
+"donor 0204"
+],
+"Português": [
+"Falha do sistema; consulte o manual do utilizador,\nErro",
+"donor 0204"
+]
+}
+},
+{
+"id": 212,
+"texts": {
+"English": [
+"High leak detected, check your water tub, tub seal or side cover",
+"image"
+],
+"Français": [
+"Fuite importante détectée, vérifiez réservoir, son joint ou capot latéral",
+"image"
+],
+"Deutsch": [
+"Starke Leckage. Befeuchter, Dichtung o. Seitenabdeckung prüfen.",
+"image"
+],
+"Italiano": [
+"Alte perdite, verifica camera umidificatore, guarnizione o coperchio laterale",
+"image"
+],
+"Español": [
+"Fuga elevada detectada: conecte cubeta de agua, su sellado, o tapa lateral",
+"donor 0204"
+],
+"Português": [
+"Fuga alta detectada; verif. cuba de água, vedação da cuba ou cobertura lat.",
+"donor 0204"
+]
+}
+},
+{
+"id": 213,
+"texts": {
+"English": [
+"Tubing blocked, check your tubing",
+"image"
+],
+"Français": [
+"Circuit respiratoire bouché, veuillez le vérifier",
+"image"
+],
+"Deutsch": [
+"Schlauch blockiert. Schlauch prüfen",
+"image"
+],
+"Italiano": [
+"Circuito ostruito, verificare il circuito",
+"image"
+],
+"Español": [
+"Tubo obstruido: revíselo",
+"donor 0204"
+],
+"Português": [
+"Tubagem obstruída; verifique a tubagem",
+"donor 0204"
+]
+}
+},
+{
+"id": 214,
+"texts": {
+"English": [
+"High leak detected, connect your tubing",
+"image"
+],
+"Français": [
+"Fuite importante détectée, branchez votre circuit",
+"image"
+],
+"Deutsch": [
+"Starke Leckage. Schlauch anschließen.",
+"image"
+],
+"Italiano": [
+"Alte perdite rilevate, collegare il circuito",
+"image"
+],
+"Español": [
+"Fuga elevada detectada: conecte el tubo",
+"donor 0204"
+],
+"Português": [
+"Fuga alta detectada; ligue a tubagem",
+"donor 0204"
+]
+}
+},
+{
+"id": 215,
+"texts": {
+"English": [
+"Leak detected, check your system setup and all connections",
+"image"
+],
+"Français": [
+"Fuite détectée, vérifiez le montage système et toutes les connexions",
+"image"
+],
+"Deutsch": [
+"Leckage. Systemaufbau und alle Verbindungen prüfen",
+"image"
+],
+"Italiano": [
+"Perdite rilevate, verificare configurazione e tutte le connessioni",
+"image"
+],
+"Español": [
+"Fuga detectada: revise instalación del sistema y todas las conexiones",
+"donor 0204"
+],
+"Português": [
+"Fuga detectada; verifique a montagem do sistema e todas as ligações",
+"donor 0204"
+]
+}
+},
+{
+"id": 216,
+"texts": {
+"English": [
+"Low SpO2 detected",
+"image"
+],
+"Français": [
+"SpO2 basse détectée",
+"image"
+],
+"Deutsch": [
+"SpO2 niedrig",
+"image"
+],
+"Italiano": [
+"Bassa SpO2 rilevata",
+"image"
+],
+"Español": [
+"SpO2 baja detectada",
+"donor 0204"
+],
+"Português": [
+"SpO2 Baixo detectado",
+"donor 0204"
+]
+}
+},
+{
+"id": 217,
+"texts": {
+"English": [
+"No SpO2 data, check your oxi sensor attachment to module/finger",
+"image"
+],
+"Français": [
+"Pas de SpO2, vérifiez connexion de votre capteur oxi. au module/doigt",
+"image"
+],
+"Deutsch": [
+"Keine SpO2-Daten. Oximeter-Sensor-Verbindungen zum Modul/Finger prüfen.",
+"image"
+],
+"Italiano": [
+"Nessun dato SpO2, verificare conness. sensore a modulo/dito",
+"image"
+],
+"Español": [
+"Sin datos de SpO2: revise ajuste/conexión del sensor",
+"donor 0204 (matched by the English text only)"
+],
+"Português": [
+"Sem dados SpO2; verifique ligação de sensor oxi ao módulo/dedo",
+"donor 0204 (matched by the English text only)"
+]
+}
+},
+{
+"id": 218,
+"texts": {
+"English": [
+"Check oximeter connection or press OK to continue without oximetry",
+"image"
+],
+"Français": [
+"Vérifiez connexion oxi. ou app. sur OK pour continuer sans oxymétrie",
+"image"
+],
+"Deutsch": [
+"Oximeteranschluss prüfen oder auf OK drücken, um ohne Oximetrie fortzuf..",
+"image"
+],
+"Italiano": [
+"Verifica connettore sens oss o premi OK per continuare senza ossimetria",
+"image"
+],
+"Español": [
+"Revise conexión de oxímetro o pulse Aceptar para continuar sin oximetría",
+"donor 0204"
+],
+"Português": [
+"Verifique a ligação do oxímetro ou prima OK para continuar sem oximetria",
+"donor 0204"
+]
+}
+},
+{
+"id": 219,
+"texts": {
+"English": [
+"Low MV detected",
+"image"
+],
+"Français": [
+"VM basse détectée",
+"image"
+],
+"Deutsch": [
+"MV niedrig",
+"image"
+],
+"Italiano": [
+"Basso VM rilevato",
+"image"
+],
+"Español": [
+"VM baja detectada",
+"donor 0204"
+],
+"Português": [
+"VM Baixo detectado",
+"donor 0204"
+]
+}
+},
+{
+"id": 220,
+"texts": {
+"English": [
+"Non-vented mask detected, use vented mask or unblock your mask vents",
+"image"
+],
+"Français": [
+"Masque sans fuite détecté, utilisez masque à fuites ou débloquez orifices ventilation",
+"image"
+],
+"Deutsch": [
+"NV-Maske erkannt: Verwenden Sie eine Maske mit Luftauslass",
+"image"
+],
+"Italiano": [
+"Maschera non-vented rilevata, usare masch. vented o liberare fori aerazione",
+"image"
+],
+"Español": [
+"Mascarilla sin ventil detectada, use masc con ventil o limpie orificios",
+"donor 0204 (matched by the English text only)"
+],
+"Português": [
+"Másc. não vent, detectada; use másc. ventilada ou desobstrua a ventilação",
+"donor 0204 (matched by the English text only)"
+]
+}
+},
+{
+"id": 221,
+"texts": {
+"English": [
+"Apnea detected",
+"image"
+],
+"Français": [
+"Apnée détectée",
+"image"
+],
+"Deutsch": [
+"Apnoe",
+"image"
+],
+"Italiano": [
+"Apnea rilevata",
+"image"
+],
+"Español": [
+"Apnea detectada",
+"donor 0204"
+],
+"Português": [
+"Apneia detectada",
+"donor 0204"
+]
+}
+},
+{
+"id": 222,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 223,
+"texts": {
+"English": [
+"L",
+"image"
+],
+"Français": [
+"L",
+"image"
+],
+"Deutsch": [
+"L",
+"image"
+],
+"Italiano": [
+"L",
+"image"
+],
+"Español": [
+"L",
+"donor 0204"
+],
+"Português": [
+"L",
+"donor 0204"
+]
+}
+},
+{
+"id": 224,
+"texts": {
+"English": [
+"Run Warmup",
+"image"
+],
+"Français": [
+"Lancer préchauffage",
+"image"
+],
+"Deutsch": [
+"Vorwärmen",
+"image"
+],
+"Italiano": [
+"Avvia riscald.",
+"image"
+],
+"Español": [
+"Ejec. Calentam.",
+"donor 0204"
+],
+"Português": [
+"Iniciar Aquecimento",
+"donor 0204"
+]
+}
+},
+{
+"id": 225,
+"texts": {
+"English": [
+"Stop Warmup",
+"image"
+],
+"Français": [
+"Arrêter préchauffage",
+"image"
+],
+"Deutsch": [
+"Stopp Vorwärmen",
+"image"
+],
+"Italiano": [
+"Stop riscaldamento",
+"image"
+],
+"Español": [
+"Detener calentam",
+"donor 0204"
+],
+"Português": [
+"Parar Aquecimento",
+"donor 0204"
+]
+}
+},
+{
+"id": 226,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 227,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 228,
+"texts": {
+"English": [
+"Warming",
+"image"
+],
+"Français": [
+"Préchauffage",
+"image"
+],
+"Deutsch": [
+"wird vorgewärmt",
+"image"
+],
+"Italiano": [
+"Riscaldamento...",
+"image"
+],
+"Español": [
+"Calentando",
+"donor 0204"
+],
+"Português": [
+"A Aquecer",
+"donor 0204"
+]
+}
+},
+{
+"id": 229,
+"texts": {
+"English": [
+"Ready",
+"image"
+],
+"Français": [
+"Prêt",
+"image"
+],
+"Deutsch": [
+"Bereit",
+"image"
+],
+"Italiano": [
+"Pronto",
+"image"
+],
+"Español": [
+"Listo",
+"donor 0204"
+],
+"Português": [
+"Pronto",
+"donor 0204"
+]
+}
+},
+{
+"id": 230,
+"texts": {
+"English": [
+"Cooling",
+"image"
+],
+"Français": [
+"Refroid. en cours",
+"image"
+],
+"Deutsch": [
+"kühlt ab",
+"image"
+],
+"Italiano": [
+"Raffreddamento...",
+"image"
+],
+"Español": [
+"Enfriando",
+"donor 0204"
+],
+"Português": [
+"A Arrefecer",
+"donor 0204"
+]
+}
+},
+{
+"id": 231,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 232,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 233,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 234,
+"texts": {
+"English": [
+"Low SpO2",
+"image"
+],
+"Français": [
+"SpO2 bas",
+"image"
+],
+"Deutsch": [
+"SpO2 niedr.",
+"image"
+],
+"Italiano": [
+"Bas SpO2",
+"image"
+],
+"Español": [
+"SpO2 baja",
+"donor 0204 (matched by the English text only)"
+],
+"Português": [
+"SpO2 Baixa",
+"donor 0204 (matched by the English text only) (one of 2)"
+]
+}
+},
+{
+"id": 235,
+"texts": {
+"English": [
+"High Leak",
+"image"
+],
+"Français": [
+"Fuite élev",
+"image"
+],
+"Deutsch": [
+"Hohe Leck.",
+"image"
+],
+"Italiano": [
+"Alte perdite",
+"image"
+],
+"Español": [
+"Fuga grave",
+"donor 0204"
+],
+"Português": [
+"Fuga Alta",
+"donor 0204"
+]
+}
+},
+{
+"id": 236,
+"texts": {
+"English": [
+"Low MV",
+"image"
+],
+"Français": [
+"VM basse",
+"image"
+],
+"Deutsch": [
+"MV niedr.",
+"image"
+],
+"Italiano": [
+"Basso VM",
+"image"
+],
+"Español": [
+"VM bajo",
+"donor 0204"
+],
+"Português": [
+"VM Baixo",
+"donor 0204"
+]
+}
+},
+{
+"id": 237,
+"texts": {
+"English": [
+"No SpO2",
+"image"
+],
+"Français": [
+"Pas de SpO2",
+"image"
+],
+"Deutsch": [
+"Kein SpO2",
+"image"
+],
+"Italiano": [
+"No SpO2",
+"image"
+],
+"Español": [
+"Sin SpO2",
+"donor 0204"
+],
+"Português": [
+"Sem SpO2",
+"donor 0204"
+]
+}
+},
+{
+"id": 238,
+"texts": {
+"English": [
+"Apnea",
+"image"
+],
+"Français": [
+"Apnée",
+"image"
+],
+"Deutsch": [
+"Apnoe",
+"image"
+],
+"Italiano": [
+"Apnea",
+"image"
+],
+"Español": [
+"Apnea",
+"donor 0204"
+],
+"Português": [
+"Apneia",
+"donor 0204"
+]
+}
+},
+{
+"id": 239,
+"texts": {
+"English": [
+"Non-Vent",
+"image"
+],
+"Français": [
+"Sans fuite",
+"image"
+],
+"Deutsch": [
+"Non-Vent",
+"image"
+],
+"Italiano": [
+"Non-Vent",
+"image"
+],
+"Español": [
+"Sin ventil",
+"donor 0204"
+],
+"Português": [
+"Não Vent",
+"donor 0204"
+]
+}
+},
+{
+"id": 240,
+"texts": {
+"English": [
+"No Oxi",
+"image"
+],
+"Français": [
+"Pas d'oxy.",
+"image"
+],
+"Deutsch": [
+"Kein Oxi",
+"image"
+],
+"Italiano": [
+"No Ossim.",
+"image"
+],
+"Español": [
+"Sin oxím",
+"donor 0204"
+],
+"Português": [
+"Sem Oxi",
+"donor 0204"
+]
+}
+},
+{
+"id": 241,
+"texts": {
+"English": [
+"CPAP",
+"image"
+],
+"Français": [
+"CPAP",
+"image"
+],
+"Deutsch": [
+"CPAP",
+"image"
+],
+"Italiano": [
+"CPAP",
+"image"
+],
+"Español": [
+"CPAP",
+"donor 0204"
+],
+"Português": [
+"CPAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 242,
+"texts": {
+"English": [
+"AutoSet",
+"image"
+],
+"Français": [
+"AutoSet",
+"image"
+],
+"Deutsch": [
+"AutoSet",
+"image"
+],
+"Italiano": [
+"AutoSet",
+"image"
+],
+"Español": [
+"AutoSet",
+"donor 0204"
+],
+"Português": [
+"AutoSet",
+"donor 0204"
+]
+}
+},
+{
+"id": 243,
+"texts": {
+"English": [
+"APAP",
+"image"
+],
+"Français": [
+"APAP",
+"image"
+],
+"Deutsch": [
+"APAP",
+"image"
+],
+"Italiano": [
+"APAP",
+"image"
+],
+"Español": [
+"APAP",
+"donor 0204"
+],
+"Português": [
+"APAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 244,
+"texts": {
+"English": [
+"S",
+"image"
+],
+"Français": [
+"S",
+"image"
+],
+"Deutsch": [
+"S",
+"image"
+],
+"Italiano": [
+"S",
+"image"
+],
+"Español": [
+"S",
+"donor 0204"
+],
+"Português": [
+"S",
+"donor 0204"
+]
+}
+},
+{
+"id": 245,
+"texts": {
+"English": [
+"ST",
+"image"
+],
+"Français": [
+"ST",
+"image"
+],
+"Deutsch": [
+"ST",
+"image"
+],
+"Italiano": [
+"ST",
+"image"
+],
+"Español": [
+"ST",
+"donor 0204"
+],
+"Português": [
+"ST",
+"donor 0204"
+]
+}
+},
+{
+"id": 246,
+"texts": {
+"English": [
+"T",
+"image"
+],
+"Français": [
+"T",
+"image"
+],
+"Deutsch": [
+"T",
+"image"
+],
+"Italiano": [
+"T",
+"image"
+],
+"Español": [
+"T",
+"donor 0204"
+],
+"Português": [
+"T",
+"donor 0204"
+]
+}
+},
+{
+"id": 247,
+"texts": {
+"English": [
+"VAuto",
+"image"
+],
+"Français": [
+"VAuto",
+"image"
+],
+"Deutsch": [
+"VAuto",
+"image"
+],
+"Italiano": [
+"VAuto",
+"image"
+],
+"Español": [
+"VAuto",
+"donor 0204"
+],
+"Português": [
+"VAuto",
+"donor 0204"
+]
+}
+},
+{
+"id": 248,
+"texts": {
+"English": [
+"ASV",
+"image"
+],
+"Français": [
+"ASV",
+"image"
+],
+"Deutsch": [
+"ASV",
+"image"
+],
+"Italiano": [
+"ASV",
+"image"
+],
+"Español": [
+"ASV",
+"donor 0204"
+],
+"Português": [
+"ASV",
+"donor 0204"
+]
+}
+},
+{
+"id": 249,
+"texts": {
+"English": [
+"ASVAuto",
+"image"
+],
+"Français": [
+"ASVAuto",
+"image"
+],
+"Deutsch": [
+"ASVAuto",
+"image"
+],
+"Italiano": [
+"ASVAuto",
+"image"
+],
+"Español": [
+"ASVAuto",
+"donor 0204"
+],
+"Português": [
+"ASVAuto",
+"donor 0204"
+]
+}
+},
+{
+"id": 250,
+"texts": {
+"English": [
+"iVAPS",
+"image"
+],
+"Français": [
+"IVAPS",
+"image"
+],
+"Deutsch": [
+"iVAPS",
+"image"
+],
+"Italiano": [
+"iVAPS",
+"image"
+],
+"Español": [
+"iVAPS",
+"donor 0204"
+],
+"Português": [
+"iVAPS",
+"donor 0204"
+]
+}
+},
+{
+"id": 251,
+"texts": {
+"English": [
+"PAC",
+"image"
+],
+"Français": [
+"PAC",
+"image"
+],
+"Deutsch": [
+"APCV",
+"image"
+],
+"Italiano": [
+"APC",
+"image"
+],
+"Español": [
+"PAC",
+"donor 0204"
+],
+"Português": [
+"PAC",
+"donor 0204"
+]
+}
+},
+{
+"id": 252,
+"texts": {
+"English": [
+"AutoSet for Her",
+"image"
+],
+"Français": [
+"AutoSet for Her",
+"image"
+],
+"Deutsch": [
+"AutoSet for Her",
+"image"
+],
+"Italiano": [
+"AutoSet for Her",
+"image"
+],
+"Español": [
+"AutoSet for Her",
+"donor 0204"
+],
+"Português": [
+"AutoSet for Her",
+"donor 0204"
+]
+}
+},
+{
+"id": 253,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Français": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Italiano": [
+"Off",
+"image"
+],
+"Español": [
+"Apag",
+"donor 0204"
+],
+"Português": [
+"Desl",
+"donor 0204"
+]
+}
+},
+{
+"id": 254,
+"texts": {
+"English": [
+"10",
+"image"
+],
+"Français": [
+"10",
+"image"
+],
+"Deutsch": [
+"10",
+"image"
+],
+"Italiano": [
+"10",
+"image"
+],
+"Español": [
+"10",
+"donor 0204"
+],
+"Português": [
+"10",
+"donor 0204"
+]
+}
+},
+{
+"id": 255,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Français": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Italiano": [
+"Off",
+"image"
+],
+"Español": [
+"Apag",
+"donor 0204"
+],
+"Português": [
+"Desl",
+"donor 0204"
+]
+}
+},
+{
+"id": 256,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Français": [
+"On",
+"image"
+],
+"Deutsch": [
+"Ein",
+"image"
+],
+"Italiano": [
+"On",
+"image"
+],
+"Español": [
+"Ence",
+"donor 0204"
+],
+"Português": [
+"Lig",
+"donor 0204"
+]
+}
+},
+{
+"id": 257,
+"texts": {
+"English": [
+"Auto",
+"image"
+],
+"Français": [
+"Auto",
+"image"
+],
+"Deutsch": [
+"Auto",
+"image"
+],
+"Italiano": [
+"Auto",
+"image"
+],
+"Español": [
+"Auto",
+"donor 0204"
+],
+"Português": [
+"Auto",
+"donor 0204"
+]
+}
+},
+{
+"id": 258,
+"texts": {
+"English": [
+"Ramp Only",
+"image"
+],
+"Français": [
+"Rampe uniq.",
+"image"
+],
+"Deutsch": [
+"Nur Rampe",
+"image"
+],
+"Italiano": [
+"Solo rampa",
+"image"
+],
+"Español": [
+"Solo rampa",
+"donor 0204"
+],
+"Português": [
+"Só Rampa",
+"donor 0204"
+]
+}
+},
+{
+"id": 259,
+"texts": {
+"English": [
+"Full Time",
+"image"
+],
+"Français": [
+"Plein temps",
+"image"
+],
+"Deutsch": [
+"Vollzeit",
+"image"
+],
+"Italiano": [
+"Sempre",
+"image"
+],
+"Español": [
+"Siempre",
+"donor 0204"
+],
+"Português": [
+"Sempre",
+"donor 0204"
+]
+}
+},
+{
+"id": 260,
+"texts": {
+"English": [
+"Standard",
+"image"
+],
+"Français": [
+"Standard",
+"image"
+],
+"Deutsch": [
+"Standard",
+"image"
+],
+"Italiano": [
+"Standard",
+"image"
+],
+"Español": [
+"Estándar",
+"donor 0204"
+],
+"Português": [
+"Standard",
+"donor 0204"
+]
+}
+},
+{
+"id": 261,
+"texts": {
+"English": [
+"Soft",
+"image"
+],
+"Français": [
+"Soft",
+"image"
+],
+"Deutsch": [
+"Sanft",
+"image"
+],
+"Italiano": [
+"Graduale",
+"image"
+],
+"Español": [
+"Suave",
+"donor 0204"
+],
+"Português": [
+"Suave",
+"donor 0204"
+]
+}
+},
+{
+"id": 262,
+"texts": {
+"English": [
+"Pillows",
+"image"
+],
+"Français": [
+"Narinaire",
+"image"
+],
+"Deutsch": [
+"Nasenpolster",
+"image"
+],
+"Italiano": [
+"Cuscinetti",
+"image"
+],
+"Español": [
+"Almohadillas",
+"donor 0204"
+],
+"Português": [
+"Almofadas",
+"donor 0204"
+]
+}
+},
+{
+"id": 263,
+"texts": {
+"English": [
+"Full Face",
+"image"
+],
+"Français": [
+"Facial",
+"image"
+],
+"Deutsch": [
+"Full Face",
+"image"
+],
+"Italiano": [
+"Oro-nasale",
+"image"
+],
+"Español": [
+"Facial",
+"donor 0204"
+],
+"Português": [
+"Facial",
+"donor 0204"
+]
+}
+},
+{
+"id": 264,
+"texts": {
+"English": [
+"Nasal",
+"image"
+],
+"Français": [
+"Nasal",
+"image"
+],
+"Deutsch": [
+"Nasal",
+"image"
+],
+"Italiano": [
+"Nasale",
+"image"
+],
+"Español": [
+"Nasal",
+"donor 0204"
+],
+"Português": [
+"Nasal",
+"donor 0204"
+]
+}
+},
+{
+"id": 265,
+"texts": {
+"English": [
+"Pediatric",
+"image"
+],
+"Français": [
+"Pédiatrique",
+"image"
+],
+"Deutsch": [
+"Pädiatrisch",
+"image"
+],
+"Italiano": [
+"Pediatrica",
+"image"
+],
+"Español": [
+"Infantil",
+"donor 0204"
+],
+"Português": [
+"Pediátrica",
+"donor 0204"
+]
+}
+},
+{
+"id": 266,
+"texts": {
+"English": [
+"SlimLine",
+"image"
+],
+"Français": [
+"SlimLine",
+"image"
+],
+"Deutsch": [
+"SlimLine",
+"image"
+],
+"Italiano": [
+"SlimLine",
+"image"
+],
+"Español": [
+"SlimLine",
+"donor 0204"
+],
+"Português": [
+"SlimLine",
+"donor 0204"
+]
+}
+},
+{
+"id": 267,
+"texts": {
+"English": [
+"Standard",
+"image"
+],
+"Français": [
+"Standard",
+"image"
+],
+"Deutsch": [
+"Standard",
+"image"
+],
+"Italiano": [
+"Standard",
+"image"
+],
+"Español": [
+"Estándar",
+"donor 0204"
+],
+"Português": [
+"Standard",
+"donor 0204"
+]
+}
+},
+{
+"id": 268,
+"texts": {
+"English": [
+"3m",
+"image"
+],
+"Français": [
+"3 m",
+"image"
+],
+"Deutsch": [
+"3 m",
+"image"
+],
+"Italiano": [
+"3m",
+"image"
+],
+"Español": [
+"3 m",
+"donor 0204"
+],
+"Português": [
+"3 m",
+"donor 0204"
+]
+}
+},
+{
+"id": 269,
+"texts": {
+"English": [
+"Low",
+"image"
+],
+"Français": [
+"Faible",
+"image"
+],
+"Deutsch": [
+"Nied.",
+"image"
+],
+"Italiano": [
+"Basso",
+"image"
+],
+"Español": [
+"Baja",
+"donor 0204"
+],
+"Português": [
+"Baixo",
+"donor 0204"
+]
+}
+},
+{
+"id": 270,
+"texts": {
+"English": [
+"Med",
+"image"
+],
+"Français": [
+"Moy",
+"image"
+],
+"Deutsch": [
+"Mittel",
+"image"
+],
+"Italiano": [
+"Media",
+"image"
+],
+"Español": [
+"Med",
+"donor 0204"
+],
+"Português": [
+"Méd",
+"donor 0204"
+]
+}
+},
+{
+"id": 271,
+"texts": {
+"English": [
+"High",
+"image"
+],
+"Français": [
+"Hte",
+"image"
+],
+"Deutsch": [
+"Hoch",
+"image"
+],
+"Italiano": [
+"Alto",
+"image"
+],
+"Español": [
+"Alta",
+"donor 0204"
+],
+"Português": [
+"Alto",
+"donor 0204"
+]
+}
+},
+{
+"id": 272,
+"texts": {
+"English": [
+"Plus",
+"image"
+],
+"Français": [
+"Maximal",
+"image"
+],
+"Deutsch": [
+"Plus",
+"image"
+],
+"Italiano": [
+"Avanzato",
+"image"
+],
+"Español": [
+"Extra",
+"donor 0204"
+],
+"Português": [
+"Total",
+"donor 0204"
+]
+}
+},
+{
+"id": 273,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Français": [
+"On",
+"image"
+],
+"Deutsch": [
+"Std.",
+"image"
+],
+"Italiano": [
+"On",
+"image"
+],
+"Español": [
+"Activas",
+"donor 0204"
+],
+"Português": [
+"Lig",
+"donor 0204"
+]
+}
+},
+{
+"id": 274,
+"texts": {
+"English": [
+"English",
+"image"
+],
+"Français": [
+"English",
+"image"
+],
+"Deutsch": [
+"English",
+"image"
+],
+"Italiano": [
+"English",
+"image"
+],
+"Español": [
+"English",
+"donor 0204"
+],
+"Português": [
+"English",
+"donor 0204"
+]
+}
+},
+{
+"id": 275,
+"texts": {
+"English": [
+"Français",
+"image"
+],
+"Français": [
+"Français",
+"image"
+],
+"Deutsch": [
+"Français",
+"image"
+],
+"Italiano": [
+"Français",
+"image"
+],
+"Español": [
+"Français",
+"donor 0204"
+],
+"Português": [
+"Français",
+"donor 0204"
+]
+}
+},
+{
+"id": 276,
+"texts": {
+"English": [
+"Deutsch",
+"image"
+],
+"Français": [
+"Deutsch",
+"image"
+],
+"Deutsch": [
+"Deutsch",
+"image"
+],
+"Italiano": [
+"Deutsch",
+"image"
+],
+"Español": [
+"Deutsch",
+"donor 0204"
+],
+"Português": [
+"Deutsch",
+"donor 0204"
+]
+}
+},
+{
+"id": 277,
+"texts": {
+"English": [
+"Italiano",
+"image"
+],
+"Français": [
+"Italiano",
+"image"
+],
+"Deutsch": [
+"Italiano",
+"image"
+],
+"Italiano": [
+"Italiano",
+"image"
+],
+"Español": [
+"Italiano",
+"donor 0204"
+],
+"Português": [
+"Italiano",
+"donor 0204"
+]
+}
+},
+{
+"id": 278,
+"texts": {
+"English": [
+"Español",
+"image"
+],
+"Français": [
+"Español",
+"image"
+],
+"Deutsch": [
+"Español",
+"image"
+],
+"Italiano": [
+"Español",
+"image"
+],
+"Español": [
+"Español",
+"donor 0204"
+],
+"Português": [
+"Español",
+"donor 0204"
+]
+}
+},
+{
+"id": 279,
+"texts": {
+"English": [
+"Español",
+"image"
+],
+"Français": [
+"Español",
+"image"
+],
+"Deutsch": [
+"Español",
+"image"
+],
+"Italiano": [
+"Español",
+"image"
+],
+"Español": [
+"Español",
+"donor 0204"
+],
+"Português": [
+"Español",
+"donor 0204"
+]
+}
+},
+{
+"id": 280,
+"texts": {
+"English": [
+"Português",
+"image"
+],
+"Français": [
+"Português",
+"image"
+],
+"Deutsch": [
+"Português",
+"image"
+],
+"Italiano": [
+"Português",
+"image"
+],
+"Español": [
+"Português",
+"donor 0204"
+],
+"Português": [
+"Português",
+"donor 0204"
+]
+}
+},
+{
+"id": 281,
+"texts": {
+"English": [
+"Português",
+"image"
+],
+"Français": [
+"Português",
+"image"
+],
+"Deutsch": [
+"Português",
+"image"
+],
+"Italiano": [
+"Português",
+"image"
+],
+"Español": [
+"Português",
+"donor 0204"
+],
+"Português": [
+"Português",
+"donor 0204"
+]
+}
+},
+{
+"id": 282,
+"texts": {
+"English": [
+"Nederlands",
+"image"
+],
+"Français": [
+"Nederlands",
+"image"
+],
+"Deutsch": [
+"Nederlands",
+"image"
+],
+"Italiano": [
+"Nederlands",
+"image"
+],
+"Español": [
+"Nederlands",
+"donor 0204"
+],
+"Português": [
+"Nederlands",
+"donor 0204"
+]
+}
+},
+{
+"id": 283,
+"texts": {
+"English": [
+"Svenska",
+"image"
+],
+"Français": [
+"Svenska",
+"image"
+],
+"Deutsch": [
+"Svenska",
+"image"
+],
+"Italiano": [
+"Svenska",
+"image"
+],
+"Español": [
+"Svenska",
+"donor 0204"
+],
+"Português": [
+"Svenska",
+"donor 0204"
+]
+}
+},
+{
+"id": 284,
+"texts": {
+"English": [
+"Dansk",
+"image"
+],
+"Français": [
+"Dansk",
+"image"
+],
+"Deutsch": [
+"Dansk",
+"image"
+],
+"Italiano": [
+"Dansk",
+"image"
+],
+"Español": [
+"Dansk",
+"donor 0204"
+],
+"Português": [
+"Dansk",
+"donor 0204"
+]
+}
+},
+{
+"id": 285,
+"texts": {
+"English": [
+"Norsk",
+"image"
+],
+"Français": [
+"Norsk",
+"image"
+],
+"Deutsch": [
+"Norsk",
+"image"
+],
+"Italiano": [
+"Norsk",
+"image"
+],
+"Español": [
+"Norsk",
+"donor 0204"
+],
+"Português": [
+"Norsk",
+"donor 0204"
+]
+}
+},
+{
+"id": 286,
+"texts": {
+"English": [
+"Suomi",
+"image"
+],
+"Français": [
+"Suomi",
+"image"
+],
+"Deutsch": [
+"Suomi",
+"image"
+],
+"Italiano": [
+"Suomi",
+"image"
+],
+"Español": [
+"Suomi",
+"donor 0204"
+],
+"Português": [
+"Suomi",
+"donor 0204"
+]
+}
+},
+{
+"id": 287,
+"texts": {
+"English": [
+"ニホンゴ",
+"image"
+],
+"Français": [
+"ニホンゴ",
+"image"
+],
+"Deutsch": [
+"ニホンゴ",
+"image"
+],
+"Italiano": [
+"ニホンゴ",
+"image"
+],
+"Español": [
+"ニホンゴ",
+"donor 0204"
+],
+"Português": [
+"ニホンゴ",
+"donor 0204"
+]
+}
+},
+{
+"id": 288,
+"texts": {
+"English": [
+"Русский",
+"image"
+],
+"Français": [
+"Русский",
+"image"
+],
+"Deutsch": [
+"Русский",
+"image"
+],
+"Italiano": [
+"Русский",
+"image"
+],
+"Español": [
+"Русский",
+"donor 0204"
+],
+"Português": [
+"Русский",
+"donor 0204"
+]
+}
+},
+{
+"id": 289,
+"texts": {
+"English": [
+"Türkçe",
+"image"
+],
+"Français": [
+"Türkçe",
+"image"
+],
+"Deutsch": [
+"Türkçe",
+"image"
+],
+"Italiano": [
+"Türkçe",
+"image"
+],
+"Español": [
+"Türkçe",
+"donor 0204"
+],
+"Português": [
+"Türkçe",
+"donor 0204"
+]
+}
+},
+{
+"id": 290,
+"texts": {
+"English": [
+"繁體中文",
+"image"
+],
+"Français": [
+"繁體中文",
+"image"
+],
+"Deutsch": [
+"繁體中文",
+"image"
+],
+"Italiano": [
+"繁體中文",
+"image"
+],
+"Español": [
+"繁體中文",
+"donor 0204"
+],
+"Português": [
+"繁體中文",
+"donor 0204"
+]
+}
+},
+{
+"id": 291,
+"texts": {
+"English": [
+"简体中文",
+"image"
+],
+"Français": [
+"简体中文",
+"image"
+],
+"Deutsch": [
+"简体中文",
+"image"
+],
+"Italiano": [
+"简体中文",
+"image"
+],
+"Español": [
+"简体中文",
+"donor 0204"
+],
+"Português": [
+"简体中文",
+"donor 0204"
+]
+}
+},
+{
+"id": 292,
+"texts": {
+"English": [
+"Polski",
+"image"
+],
+"Français": [
+"Polski",
+"image"
+],
+"Deutsch": [
+"Polski",
+"image"
+],
+"Italiano": [
+"Polski",
+"image"
+],
+"Español": [
+"Polski",
+"donor 0204"
+],
+"Português": [
+"Polski",
+"donor 0204"
+]
+}
+},
+{
+"id": 293,
+"texts": {
+"English": [
+"日本語",
+"image"
+],
+"Français": [
+"日本語",
+"image"
+],
+"Deutsch": [
+"日本語",
+"image"
+],
+"Italiano": [
+"日本語",
+"image"
+],
+"Español": [
+"日本語",
+"donor 0204"
+],
+"Português": [
+"日本語",
+"donor 0204"
+]
+}
+},
+{
+"id": 294,
+"texts": {
+"English": [
+"Česky",
+"image"
+],
+"Français": [
+"Česky",
+"image"
+],
+"Deutsch": [
+"Česky",
+"image"
+],
+"Italiano": [
+"Česky",
+"image"
+],
+"Español": [
+"Česky",
+"donor 0204"
+],
+"Português": [
+"Česky",
+"donor 0204"
+]
+}
+},
+{
+"id": 295,
+"texts": {
+"English": [
+"Jan",
+"image"
+],
+"Français": [
+"Jan",
+"image"
+],
+"Deutsch": [
+"Jan",
+"image"
+],
+"Italiano": [
+"Gen",
+"image"
+],
+"Español": [
+"Ene",
+"donor 0204"
+],
+"Português": [
+"Jan",
+"donor 0204"
+]
+}
+},
+{
+"id": 296,
+"texts": {
+"English": [
+"Feb",
+"image"
+],
+"Français": [
+"Fév",
+"image"
+],
+"Deutsch": [
+"Feb",
+"image"
+],
+"Italiano": [
+"Feb",
+"image"
+],
+"Español": [
+"Feb",
+"donor 0204"
+],
+"Português": [
+"Fev",
+"donor 0204"
+]
+}
+},
+{
+"id": 297,
+"texts": {
+"English": [
+"Mar",
+"image"
+],
+"Français": [
+"Mar",
+"image"
+],
+"Deutsch": [
+"Mrz",
+"image"
+],
+"Italiano": [
+"Mar",
+"image"
+],
+"Español": [
+"Mar",
+"donor 0204"
+],
+"Português": [
+"Mar",
+"donor 0204"
+]
+}
+},
+{
+"id": 298,
+"texts": {
+"English": [
+"Apr",
+"image"
+],
+"Français": [
+"Avr",
+"image"
+],
+"Deutsch": [
+"Apr",
+"image"
+],
+"Italiano": [
+"Apr",
+"image"
+],
+"Español": [
+"Abr",
+"donor 0204"
+],
+"Português": [
+"Abr",
+"donor 0204"
+]
+}
+},
+{
+"id": 299,
+"texts": {
+"English": [
+"May",
+"image"
+],
+"Français": [
+"Mai",
+"image"
+],
+"Deutsch": [
+"Mai",
+"image"
+],
+"Italiano": [
+"Mag",
+"image"
+],
+"Español": [
+"May",
+"donor 0204"
+],
+"Português": [
+"Mai",
+"donor 0204"
+]
+}
+},
+{
+"id": 300,
+"texts": {
+"English": [
+"Jun",
+"image"
+],
+"Français": [
+"Jun",
+"image"
+],
+"Deutsch": [
+"Jun",
+"image"
+],
+"Italiano": [
+"Giu",
+"image"
+],
+"Español": [
+"Jun",
+"donor 0204"
+],
+"Português": [
+"Jun",
+"donor 0204"
+]
+}
+},
+{
+"id": 301,
+"texts": {
+"English": [
+"Jul",
+"image"
+],
+"Français": [
+"Jul",
+"image"
+],
+"Deutsch": [
+"Jul",
+"image"
+],
+"Italiano": [
+"Lug",
+"image"
+],
+"Español": [
+"Jul",
+"donor 0204"
+],
+"Português": [
+"Jul",
+"donor 0204"
+]
+}
+},
+{
+"id": 302,
+"texts": {
+"English": [
+"Aug",
+"image"
+],
+"Français": [
+"Aou",
+"image"
+],
+"Deutsch": [
+"Aug",
+"image"
+],
+"Italiano": [
+"Ago",
+"image"
+],
+"Español": [
+"Ago",
+"donor 0204"
+],
+"Português": [
+"Ago",
+"donor 0204"
+]
+}
+},
+{
+"id": 303,
+"texts": {
+"English": [
+"Sep",
+"image"
+],
+"Français": [
+"Sep",
+"image"
+],
+"Deutsch": [
+"Sep",
+"image"
+],
+"Italiano": [
+"Set",
+"image"
+],
+"Español": [
+"Sep",
+"donor 0204"
+],
+"Português": [
+"Set",
+"donor 0204"
+]
+}
+},
+{
+"id": 304,
+"texts": {
+"English": [
+"Oct",
+"image"
+],
+"Français": [
+"Oct",
+"image"
+],
+"Deutsch": [
+"Okt",
+"image"
+],
+"Italiano": [
+"Ott",
+"image"
+],
+"Español": [
+"Oct",
+"donor 0204"
+],
+"Português": [
+"Out",
+"donor 0204"
+]
+}
+},
+{
+"id": 305,
+"texts": {
+"English": [
+"Nov",
+"image"
+],
+"Français": [
+"Nov",
+"image"
+],
+"Deutsch": [
+"Nov",
+"image"
+],
+"Italiano": [
+"Nov",
+"image"
+],
+"Español": [
+"Nov",
+"donor 0204"
+],
+"Português": [
+"Nov",
+"donor 0204"
+]
+}
+},
+{
+"id": 306,
+"texts": {
+"English": [
+"Dec",
+"image"
+],
+"Français": [
+"Déc",
+"image"
+],
+"Deutsch": [
+"Dez",
+"image"
+],
+"Italiano": [
+"Dic",
+"image"
+],
+"Español": [
+"Dic",
+"donor 0204"
+],
+"Português": [
+"Dez",
+"donor 0204"
+]
+}
+},
+{
+"id": 307,
+"texts": {
+"English": [
+"1 Day",
+"image"
+],
+"Français": [
+"1 jour",
+"image"
+],
+"Deutsch": [
+"1 Tag",
+"image"
+],
+"Italiano": [
+"1 giorno",
+"image"
+],
+"Español": [
+"1 día",
+"donor 0204"
+],
+"Português": [
+"1 Dia",
+"donor 0204"
+]
+}
+},
+{
+"id": 308,
+"texts": {
+"English": [
+"1 Week",
+"image"
+],
+"Français": [
+"1 semaine",
+"image"
+],
+"Deutsch": [
+"1 Woche",
+"image"
+],
+"Italiano": [
+"1 settimana",
+"image"
+],
+"Español": [
+"1 sem",
+"donor 0204"
+],
+"Português": [
+"1 Semana",
+"donor 0204"
+]
+}
+},
+{
+"id": 309,
+"texts": {
+"English": [
+"1 Month",
+"image"
+],
+"Français": [
+"1 mois",
+"image"
+],
+"Deutsch": [
+"1 Monat",
+"image"
+],
+"Italiano": [
+"1 mese",
+"image"
+],
+"Español": [
+"1 mes",
+"donor 0204"
+],
+"Português": [
+"1 Mês",
+"donor 0204"
+]
+}
+},
+{
+"id": 310,
+"texts": {
+"English": [
+"3 Months",
+"image"
+],
+"Français": [
+"3 mois",
+"image"
+],
+"Deutsch": [
+"3 Monate",
+"image"
+],
+"Italiano": [
+"3 mesi",
+"image"
+],
+"Español": [
+"3 meses",
+"donor 0204"
+],
+"Português": [
+"3 Meses",
+"donor 0204"
+]
+}
+},
+{
+"id": 311,
+"texts": {
+"English": [
+"6 Months",
+"image"
+],
+"Français": [
+"6 mois",
+"image"
+],
+"Deutsch": [
+"6 Monate",
+"image"
+],
+"Italiano": [
+"6 mesi",
+"image"
+],
+"Español": [
+"6 meses",
+"donor 0204"
+],
+"Português": [
+"6 Meses",
+"donor 0204"
+]
+}
+},
+{
+"id": 312,
+"texts": {
+"English": [
+"1 Year",
+"image"
+],
+"Français": [
+"1 an",
+"image"
+],
+"Deutsch": [
+"1 Jahr",
+"image"
+],
+"Italiano": [
+"1 anno",
+"image"
+],
+"Español": [
+"1 año",
+"donor 0204"
+],
+"Português": [
+"1 Ano",
+"donor 0204"
+]
+}
+},
+{
+"id": 313,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 314,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 315,
+"texts": {
+"English": [
+"Ti Min",
+"image"
+],
+"Français": [
+"Ti Min",
+"image"
+],
+"Deutsch": [
+"Ti Min",
+"image"
+],
+"Italiano": [
+"Ti Min",
+"image"
+],
+"Español": [
+"Ti Mín",
+"donor 0204"
+],
+"Português": [
+"Ti Mín",
+"donor 0204"
+]
+}
+},
+{
+"id": 316,
+"texts": {
+"English": [
+"Ti Max",
+"image"
+],
+"Français": [
+"Ti Max",
+"image"
+],
+"Deutsch": [
+"Ti Max",
+"image"
+],
+"Italiano": [
+"Ti Max",
+"image"
+],
+"Español": [
+"Ti Máx",
+"donor 0204"
+],
+"Português": [
+"Ti Máx",
+"donor 0204"
+]
+}
+},
+{
+"id": 317,
+"texts": {
+"English": [
+"Timed",
+"image"
+],
+"Français": [
+"Temp.",
+"image"
+],
+"Deutsch": [
+"Timed",
+"image"
+],
+"Italiano": [
+"Timed",
+"image"
+],
+"Español": [
+"Prgmd",
+"donor 0204"
+],
+"Português": [
+"Temp",
+"donor 0204"
+]
+}
+},
+{
+"id": 318,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Français": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Italiano": [
+"Off",
+"image"
+],
+"Español": [
+"Apag",
+"donor 0204"
+],
+"Português": [
+"Desl",
+"donor 0204"
+]
+}
+},
+{
+"id": 319,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Français": [
+"On",
+"image"
+],
+"Deutsch": [
+"Ein",
+"image"
+],
+"Italiano": [
+"On",
+"image"
+],
+"Español": [
+"Ence",
+"donor 0204"
+],
+"Português": [
+"Lig",
+"donor 0204"
+]
+}
+},
+{
+"id": 320,
+"texts": {
+"English": [
+"Auto",
+"image"
+],
+"Français": [
+"Auto",
+"image"
+],
+"Deutsch": [
+"Auto",
+"image"
+],
+"Italiano": [
+"Auto",
+"image"
+],
+"Español": [
+"Auto",
+"donor 0204"
+],
+"Português": [
+"Auto",
+"donor 0204"
+]
+}
+},
+{
+"id": 321,
+"texts": {
+"English": [
+"Manual",
+"image"
+],
+"Français": [
+"Manuel",
+"image"
+],
+"Deutsch": [
+"Manuell",
+"image"
+],
+"Italiano": [
+"Manuale",
+"image"
+],
+"Español": [
+"Manual",
+"donor 0204"
+],
+"Português": [
+"Manual",
+"donor 0204"
+]
+}
+},
+{
+"id": 322,
+"texts": {
+"English": [
+"Very Low",
+"image"
+],
+"Français": [
+"T.faible",
+"image"
+],
+"Deutsch": [
+"Unempf-5",
+"image"
+],
+"Italiano": [
+"M. basso",
+"image"
+],
+"Español": [
+"Muy baja",
+"donor 0204"
+],
+"Português": [
+"Mto Baixo",
+"donor 0204"
+]
+}
+},
+{
+"id": 323,
+"texts": {
+"English": [
+"Low",
+"image"
+],
+"Français": [
+"Faible",
+"image"
+],
+"Deutsch": [
+"Mäßg empf-4",
+"image"
+],
+"Italiano": [
+"Basso",
+"image"
+],
+"Español": [
+"Baja",
+"donor 0204"
+],
+"Português": [
+"Baixo",
+"donor 0204"
+]
+}
+},
+{
+"id": 324,
+"texts": {
+"English": [
+"Med",
+"image"
+],
+"Français": [
+"Moy",
+"image"
+],
+"Deutsch": [
+"Mittel-3",
+"image"
+],
+"Italiano": [
+"Media",
+"image"
+],
+"Español": [
+"Med",
+"donor 0204"
+],
+"Português": [
+"Méd",
+"donor 0204"
+]
+}
+},
+{
+"id": 325,
+"texts": {
+"English": [
+"High",
+"image"
+],
+"Français": [
+"Hte",
+"image"
+],
+"Deutsch": [
+"Empf-2",
+"image"
+],
+"Italiano": [
+"Alto",
+"image"
+],
+"Español": [
+"Alta",
+"donor 0204"
+],
+"Português": [
+"Alto",
+"donor 0204"
+]
+}
+},
+{
+"id": 326,
+"texts": {
+"English": [
+"Very High",
+"image"
+],
+"Français": [
+"T.hte",
+"image"
+],
+"Deutsch": [
+"Hochempf-1",
+"image"
+],
+"Italiano": [
+"M. alto",
+"image"
+],
+"Español": [
+"Muy alta",
+"donor 0204"
+],
+"Português": [
+"Mto Alto",
+"donor 0204"
+]
+}
+},
+{
+"id": 327,
+"texts": {
+"English": [
+"No",
+"image"
+],
+"Français": [
+"Non",
+"image"
+],
+"Deutsch": [
+"Nein",
+"image"
+],
+"Italiano": [
+"No",
+"image"
+],
+"Español": [
+"No",
+"donor 0204"
+],
+"Português": [
+"Não",
+"donor 0204"
+]
+}
+},
+{
+"id": 328,
+"texts": {
+"English": [
+"Yes",
+"image"
+],
+"Français": [
+"Oui",
+"image"
+],
+"Deutsch": [
+"Ja",
+"image"
+],
+"Italiano": [
+"Sì",
+"image"
+],
+"Español": [
+"Sí",
+"donor 0204"
+],
+"Português": [
+"Sim",
+"donor 0204"
+]
+}
+},
+{
+"id": 329,
+"texts": {
+"English": [
+"cmH2O",
+"image"
+],
+"Français": [
+"cm H2O",
+"image"
+],
+"Deutsch": [
+"cmH2O",
+"image"
+],
+"Italiano": [
+"cmH2O",
+"image"
+],
+"Español": [
+"cmH2O",
+"donor 0204"
+],
+"Português": [
+"cmH2O",
+"donor 0204"
+]
+}
+},
+{
+"id": 330,
+"texts": {
+"English": [
+"hPa",
+"image"
+],
+"Français": [
+"hPa",
+"image"
+],
+"Deutsch": [
+"hPa",
+"image"
+],
+"Italiano": [
+"hPa",
+"image"
+],
+"Español": [
+"hPa",
+"donor 0204"
+],
+"Português": [
+"hPa",
+"donor 0204"
+]
+}
+},
+{
+"id": 331,
+"texts": {
+"English": [
+"cm",
+"image"
+],
+"Français": [
+"cm",
+"image"
+],
+"Deutsch": [
+"cm",
+"image"
+],
+"Italiano": [
+"cm",
+"image"
+],
+"Español": [
+"cm",
+"donor 0204"
+],
+"Português": [
+"cm",
+"donor 0204"
+]
+}
+},
+{
+"id": 332,
+"texts": {
+"English": [
+"inches",
+"image"
+],
+"Français": [
+"pouces",
+"image"
+],
+"Deutsch": [
+"Zoll",
+"image"
+],
+"Italiano": [
+"pollici",
+"image"
+],
+"Español": [
+"pulgad",
+"donor 0204"
+],
+"Português": [
+"pol.",
+"donor 0204"
+]
+}
+},
+{
+"id": 333,
+"texts": {
+"English": [
+"°C",
+"image"
+],
+"Français": [
+"°C",
+"image"
+],
+"Deutsch": [
+"°C",
+"image"
+],
+"Italiano": [
+"°C",
+"image"
+],
+"Español": [
+"°C",
+"donor 0204"
+],
+"Português": [
+"°C",
+"donor 0204"
+]
+}
+},
+{
+"id": 334,
+"texts": {
+"English": [
+"°F",
+"image"
+],
+"Français": [
+"°F",
+"image"
+],
+"Deutsch": [
+"°F",
+"image"
+],
+"Italiano": [
+"°F",
+"image"
+],
+"Español": [
+"°F",
+"donor 0204"
+],
+"Português": [
+"°F",
+"donor 0204"
+]
+}
+},
+{
+"id": 335,
+"texts": {
+"English": [
+"Min",
+"image"
+],
+"Français": [
+"Min",
+"image"
+],
+"Deutsch": [
+"Min.",
+"image"
+],
+"Italiano": [
+"Min",
+"image"
+],
+"Español": [
+"Min",
+"donor 0204"
+],
+"Português": [
+"Min",
+"donor 0204"
+]
+}
+},
+{
+"id": 336,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 337,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Français": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Italiano": [
+"",
+"image"
+],
+"Español": [
+"",
+"donor 0204"
+],
+"Português": [
+"",
+"donor 0204"
+]
+}
+},
+{
+"id": 338,
+"texts": {
+"English": [
+"Hypopnea",
+"image"
+],
+"Français": [
+"Hypopnea",
+"image"
+],
+"Deutsch": [
+"Hypopnea",
+"image"
+],
+"Italiano": [
+"Hypopnea",
+"image"
+],
+"Español": [
+"Hypopnea",
+"donor 0204"
+],
+"Português": [
+"Hypopnea",
+"donor 0204"
+]
+}
+},
+{
+"id": 339,
+"texts": {
+"English": [
+"Central Apnea",
+"image"
+],
+"Français": [
+"Central Apnea",
+"image"
+],
+"Deutsch": [
+"Central Apnea",
+"image"
+],
+"Italiano": [
+"Central Apnea",
+"image"
+],
+"Español": [
+"Central Apnea",
+"donor 0204"
+],
+"Português": [
+"Central Apnea",
+"donor 0204"
+]
+}
+},
+{
+"id": 340,
+"texts": {
+"English": [
+"Obstructive Apnea",
+"image"
+],
+"Français": [
+"Obstructive Apnea",
+"image"
+],
+"Deutsch": [
+"Obstructive Apnea",
+"image"
+],
+"Italiano": [
+"Obstructive Apnea",
+"image"
+],
+"Español": [
+"Obstructive Apnea",
+"donor 0204"
+],
+"Português": [
+"Obstructive Apnea",
+"donor 0204"
+]
+}
+},
+{
+"id": 341,
+"texts": {
+"English": [
+"Apnea",
+"image"
+],
+"Français": [
+"Apnea",
+"image"
+],
+"Deutsch": [
+"Apnea",
+"image"
+],
+"Italiano": [
+"Apnea",
+"image"
+],
+"Español": [
+"Apnea",
+"donor 0204"
+],
+"Português": [
+"Apnea",
+"donor 0204"
+]
+}
+},
+{
+"id": 342,
+"texts": {
+"English": [
+"Arousal",
+"image"
+],
+"Français": [
+"Arousal",
+"image"
+],
+"Deutsch": [
+"Arousal",
+"image"
+],
+"Italiano": [
+"Arousal",
+"image"
+],
+"Español": [
+"Arousal",
+"donor 0204"
+],
+"Português": [
+"Arousal",
+"donor 0204"
+]
+}
+},
+{
+"id": 343,
+"texts": {
+"English": [
+"No CSR Event",
+"image"
+],
+"Français": [
+"No CSR Event",
+"image"
+],
+"Deutsch": [
+"No CSR Event",
+"image"
+],
+"Italiano": [
+"No CSR Event",
+"image"
+],
+"Español": [
+"No CSR Event",
+"donor 0204"
+],
+"Português": [
+"No CSR Event",
+"donor 0204"
+]
+}
+},
+{
+"id": 344,
+"texts": {
+"English": [
+"CSR Start",
+"image"
+],
+"Français": [
+"CSR Start",
+"image"
+],
+"Deutsch": [
+"CSR Start",
+"image"
+],
+"Italiano": [
+"CSR Start",
+"image"
+],
+"Español": [
+"CSR Start",
+"donor 0204"
+],
+"Português": [
+"CSR Start",
+"donor 0204"
+]
+}
+},
+{
+"id": 345,
+"texts": {
+"English": [
+"CSR End",
+"image"
+],
+"Français": [
+"CSR End",
+"image"
+],
+"Deutsch": [
+"CSR End",
+"image"
+],
+"Italiano": [
+"CSR End",
+"image"
+],
+"Español": [
+"CSR End",
+"donor 0204"
+],
+"Português": [
+"CSR End",
+"donor 0204"
+]
+}
+},
+{
+"id": 346,
+"texts": {
+"English": [
+"Motor fault",
+"image"
+],
+"Français": [
+"Motor fault",
+"image"
+],
+"Deutsch": [
+"Motor fault",
+"image"
+],
+"Italiano": [
+"Motor fault",
+"image"
+],
+"Español": [
+"Motor fault",
+"donor 0204"
+],
+"Português": [
+"Motor fault",
+"donor 0204"
+]
+}
+},
+{
+"id": 347,
+"texts": {
+"English": [
+"High pressure fault",
+"image"
+],
+"Français": [
+"High pressure fault",
+"image"
+],
+"Deutsch": [
+"High pressure fault",
+"image"
+],
+"Italiano": [
+"High pressure fault",
+"image"
+],
+"Español": [
+"High pressure fault",
+"donor 0204"
+],
+"Português": [
+"High pressure fault",
+"donor 0204"
+]
+}
+},
+{
+"id": 348,
+"texts": {
+"English": [
+"High Temperature fault",
+"image"
+],
+"Français": [
+"High Temperature fault",
+"image"
+],
+"Deutsch": [
+"High Temperature fault",
+"image"
+],
+"Italiano": [
+"High Temperature fault",
+"image"
+],
+"Español": [
+"High Temperature fault",
+"donor 0204"
+],
+"Português": [
+"High Temperature fault",
+"donor 0204"
+]
+}
+},
+{
+"id": 349,
+"texts": {
+"English": [
+"Sensor fault",
+"image"
+],
+"Français": [
+"Sensor fault",
+"image"
+],
+"Deutsch": [
+"Sensor fault",
+"image"
+],
+"Italiano": [
+"Sensor fault",
+"image"
+],
+"Español": [
+"Sensor fault",
+"donor 0204"
+],
+"Português": [
+"Sensor fault",
+"donor 0204"
+]
+}
+},
+{
+"id": 350,
+"texts": {
+"English": [
+"System error",
+"image"
+],
+"Français": [
+"System error",
+"image"
+],
+"Deutsch": [
+"System error",
+"image"
+],
+"Italiano": [
+"System error",
+"image"
+],
+"Español": [
+"System error",
+"donor 0204"
+],
+"Português": [
+"System error",
+"donor 0204"
+]
+}
+},
+{
+"id": 351,
+"texts": {
+"English": [
+"Calibration Reset to default",
+"image"
+],
+"Français": [
+"Calibration Reset to default",
+"image"
+],
+"Deutsch": [
+"Calibration Reset to default",
+"image"
+],
+"Italiano": [
+"Calibration Reset to default",
+"image"
+],
+"Español": [
+"Calibration Reset to default",
+"donor 0204"
+],
+"Português": [
+"Calibration Reset to default",
+"donor 0204"
+]
+}
+},
+{
+"id": 352,
+"texts": {
+"English": [
+"Settings Reset to default",
+"image"
+],
+"Français": [
+"Settings Reset to default",
+"image"
+],
+"Deutsch": [
+"Settings Reset to default",
+"image"
+],
+"Italiano": [
+"Settings Reset to default",
+"image"
+],
+"Español": [
+"Settings Reset to default",
+"donor 0204"
+],
+"Português": [
+"Settings Reset to default",
+"donor 0204"
+]
+}
+},
+{
+"id": 353,
+"texts": {
+"English": [
+"Over voltage fault",
+"image"
+],
+"Français": [
+"Over voltage fault",
+"image"
+],
+"Deutsch": [
+"Over voltage fault",
+"image"
+],
+"Italiano": [
+"Over voltage fault",
+"image"
+],
+"Español": [
+"Over voltage fault",
+"donor 0204"
+],
+"Português": [
+"Over voltage fault",
+"donor 0204"
+]
+}
+},
+{
+"id": 354,
+"texts": {
+"English": [
+"Alarm Unit fault",
+"image"
+],
+"Français": [
+"Alarm Unit fault",
+"image"
+],
+"Deutsch": [
+"Alarm Unit fault",
+"image"
+],
+"Italiano": [
+"Alarm Unit fault",
+"image"
+],
+"Español": [
+"Alarm Unit fault",
+"donor 0204"
+],
+"Português": [
+"Alarm Unit fault",
+"donor 0204"
+]
+}
+},
+{
+"id": 355,
+"texts": {
+"English": [
+"Humidifier tub/endcap Open",
+"image"
+],
+"Français": [
+"Humidifier tub/endcap Open",
+"image"
+],
+"Deutsch": [
+"Humidifier tub/endcap Open",
+"image"
+],
+"Italiano": [
+"Humidifier tub/endcap Open",
+"image"
+],
+"Español": [
+"Humidifier tub/endcap Open",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Humidifier tub/endcap Open",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 356,
+"texts": {
+"English": [
+"Tube Blocked",
+"image"
+],
+"Français": [
+"Tube Blocked",
+"image"
+],
+"Deutsch": [
+"Tube Blocked",
+"image"
+],
+"Italiano": [
+"Tube Blocked",
+"image"
+],
+"Español": [
+"Tube Blocked",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Tube Blocked",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 357,
+"texts": {
+"English": [
+"Tube Disconnected",
+"image"
+],
+"Français": [
+"Tube Disconnected",
+"image"
+],
+"Deutsch": [
+"Tube Disconnected",
+"image"
+],
+"Italiano": [
+"Tube Disconnected",
+"image"
+],
+"Español": [
+"Tube Disconnected",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Tube Disconnected",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 358,
+"texts": {
+"English": [
+"High Leak",
+"image"
+],
+"Français": [
+"High Leak",
+"image"
+],
+"Deutsch": [
+"High Leak",
+"image"
+],
+"Italiano": [
+"High Leak",
+"image"
+],
+"Español": [
+"Fuga grave",
+"donor 0204 (matched by the English text only)"
+],
+"Português": [
+"Fuga Alta",
+"donor 0204 (matched by the English text only)"
+]
+}
+},
+{
+"id": 359,
+"texts": {
+"English": [
+"Non Vented Mask",
+"image"
+],
+"Français": [
+"Non Vented Mask",
+"image"
+],
+"Deutsch": [
+"Non Vented Mask",
+"image"
+],
+"Italiano": [
+"Non Vented Mask",
+"image"
+],
+"Español": [
+"Non Vented Mask",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Non Vented Mask",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 360,
+"texts": {
+"English": [
+"Low Min Ventilation",
+"image"
+],
+"Français": [
+"Low Min Ventilation",
+"image"
+],
+"Deutsch": [
+"Low Min Ventilation",
+"image"
+],
+"Italiano": [
+"Low Min Ventilation",
+"image"
+],
+"Español": [
+"Low Min Ventilation",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Low Min Ventilation",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 361,
+"texts": {
+"English": [
+"Apnoea Alarm",
+"image"
+],
+"Français": [
+"Apnoea Alarm",
+"image"
+],
+"Deutsch": [
+"Apnoea Alarm",
+"image"
+],
+"Italiano": [
+"Apnoea Alarm",
+"image"
+],
+"Español": [
+"Apnoea Alarm",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Apnoea Alarm",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 362,
+"texts": {
+"English": [
+"Low SpO2",
+"image"
+],
+"Français": [
+"Low SpO2",
+"image"
+],
+"Deutsch": [
+"Low SpO2",
+"image"
+],
+"Italiano": [
+"Low SpO2",
+"image"
+],
+"Español": [
+"SpO2 baja",
+"donor 0204 (matched by the English text only)"
+],
+"Português": [
+"SpO2 Baixa",
+"donor 0204 (matched by the English text only) (one of 2)"
+]
+}
+},
+{
+"id": 363,
+"texts": {
+"English": [
+"SpO2 Disconnected",
+"image"
+],
+"Français": [
+"SpO2 Disconnected",
+"image"
+],
+"Deutsch": [
+"SpO2 Disconnected",
+"image"
+],
+"Italiano": [
+"SpO2 Disconnected",
+"image"
+],
+"Español": [
+"SpO2 Disconnected",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"SpO2 Disconnected",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 364,
+"texts": {
+"English": [
+"Invalid SpO2 Data",
+"image"
+],
+"Français": [
+"Invalid SpO2 Data",
+"image"
+],
+"Deutsch": [
+"Invalid SpO2 Data",
+"image"
+],
+"Italiano": [
+"Invalid SpO2 Data",
+"image"
+],
+"Español": [
+"Invalid SpO2 Data",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Invalid SpO2 Data",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28084,
+"texts": {
+"English": [
+"Flow",
+"image"
+],
+"Français": [
+"Débit",
+"image"
+],
+"Deutsch": [
+"Durchfluss",
+"image"
+],
+"Italiano": [
+"Flusso",
+"image"
+],
+"Español": [
+"Flujo",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Fluxo",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28104,
+"texts": {
+"English": [
+"CPAP",
+"image"
+],
+"Français": [
+"CPAP",
+"image"
+],
+"Deutsch": [
+"CPAP",
+"image"
+],
+"Italiano": [
+"CPAP",
+"image"
+],
+"Español": [
+"CPAP",
+"donor 0204"
+],
+"Português": [
+"CPAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 28105,
+"texts": {
+"English": [
+"AutoSet",
+"image"
+],
+"Français": [
+"AutoSet",
+"image"
+],
+"Deutsch": [
+"AutoSet",
+"image"
+],
+"Italiano": [
+"AutoSet",
+"image"
+],
+"Español": [
+"AutoSet",
+"donor 0204"
+],
+"Português": [
+"AutoSet",
+"donor 0204"
+]
+}
+},
+{
+"id": 28106,
+"texts": {
+"English": [
+"APAP Löw",
+"image"
+],
+"Français": [
+"APAP Löw",
+"image"
+],
+"Deutsch": [
+"APAP Löw",
+"image"
+],
+"Italiano": [
+"APAP Löw",
+"image"
+],
+"Español": [
+"APAP Löw",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"APAP Löw",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28107,
+"texts": {
+"English": [
+"S",
+"image"
+],
+"Français": [
+"S",
+"image"
+],
+"Deutsch": [
+"S",
+"image"
+],
+"Italiano": [
+"S",
+"image"
+],
+"Español": [
+"S",
+"donor 0204"
+],
+"Português": [
+"S",
+"donor 0204"
+]
+}
+},
+{
+"id": 28108,
+"texts": {
+"English": [
+"ST",
+"image"
+],
+"Français": [
+"ST",
+"image"
+],
+"Deutsch": [
+"ST",
+"image"
+],
+"Italiano": [
+"ST",
+"image"
+],
+"Español": [
+"ST",
+"donor 0204"
+],
+"Português": [
+"ST",
+"donor 0204"
+]
+}
+},
+{
+"id": 28109,
+"texts": {
+"English": [
+"T",
+"image"
+],
+"Français": [
+"T",
+"image"
+],
+"Deutsch": [
+"T",
+"image"
+],
+"Italiano": [
+"T",
+"image"
+],
+"Español": [
+"T",
+"donor 0204"
+],
+"Português": [
+"T",
+"donor 0204"
+]
+}
+},
+{
+"id": 28110,
+"texts": {
+"English": [
+"VAuto",
+"image"
+],
+"Français": [
+"VAuto",
+"image"
+],
+"Deutsch": [
+"VAuto",
+"image"
+],
+"Italiano": [
+"VAuto",
+"image"
+],
+"Español": [
+"VAuto",
+"donor 0204"
+],
+"Português": [
+"VAuto",
+"donor 0204"
+]
+}
+},
+{
+"id": 28111,
+"texts": {
+"English": [
+"ASV",
+"image"
+],
+"Français": [
+"ASV",
+"image"
+],
+"Deutsch": [
+"ASV",
+"image"
+],
+"Italiano": [
+"ASV",
+"image"
+],
+"Español": [
+"ASV",
+"donor 0204"
+],
+"Português": [
+"ASV",
+"donor 0204"
+]
+}
+},
+{
+"id": 28112,
+"texts": {
+"English": [
+"ASVAuto",
+"image"
+],
+"Français": [
+"ASVAuto",
+"image"
+],
+"Deutsch": [
+"ASVAuto",
+"image"
+],
+"Italiano": [
+"ASVAuto",
+"image"
+],
+"Español": [
+"ASVAuto",
+"donor 0204"
+],
+"Português": [
+"ASVAuto",
+"donor 0204"
+]
+}
+},
+{
+"id": 28113,
+"texts": {
+"English": [
+"iVAPS",
+"image"
+],
+"Français": [
+"IVAPS",
+"image"
+],
+"Deutsch": [
+"iVAPS",
+"image"
+],
+"Italiano": [
+"iVAPS",
+"image"
+],
+"Español": [
+"iVAPS",
+"donor 0204"
+],
+"Português": [
+"iVAPS",
+"donor 0204"
+]
+}
+},
+{
+"id": 28114,
+"texts": {
+"English": [
+"PAC",
+"image"
+],
+"Français": [
+"PAC",
+"image"
+],
+"Deutsch": [
+"APCV",
+"image"
+],
+"Italiano": [
+"APC",
+"image"
+],
+"Español": [
+"PAC",
+"donor 0204"
+],
+"Português": [
+"PAC",
+"donor 0204"
+]
+}
+},
+{
+"id": 28115,
+"texts": {
+"English": [
+"AutoSet for Her",
+"image"
+],
+"Français": [
+"AutoSet for Her",
+"image"
+],
+"Deutsch": [
+"AutoSet for Her",
+"image"
+],
+"Italiano": [
+"AutoSet for Her",
+"image"
+],
+"Español": [
+"AutoSet for Her",
+"donor 0204"
+],
+"Português": [
+"AutoSet for Her",
+"donor 0204"
+]
+}
+},
+{
+"id": 28116,
+"texts": {
+"English": [
+"PCV",
+"image"
+],
+"Français": [
+"PCV",
+"image"
+],
+"Deutsch": [
+"PCV",
+"image"
+],
+"Italiano": [
+"PCV",
+"image"
+],
+"Español": [
+"PCV",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"PCV",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28117,
+"texts": {
+"English": [
+"APAP F&P",
+"image"
+],
+"Français": [
+"APAP F&P",
+"image"
+],
+"Deutsch": [
+"APAP F&P",
+"image"
+],
+"Italiano": [
+"APAP F&P",
+"image"
+],
+"Español": [
+"APAP F&P",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"APAP F&P",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28118,
+"texts": {
+"English": [
+"HFT",
+"image"
+],
+"Français": [
+"HFT",
+"image"
+],
+"Deutsch": [
+"HFT",
+"image"
+],
+"Italiano": [
+"HFT",
+"image"
+],
+"Español": [
+"HFT",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"HFT",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28532,
+"texts": {
+"English": [
+"SensAwake",
+"image"
+],
+"Français": [
+"SensAwake",
+"image"
+],
+"Deutsch": [
+"SensAwake",
+"image"
+],
+"Italiano": [
+"SensAwake",
+"image"
+],
+"Español": [
+"SensAwake",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"SensAwake",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28564,
+"texts": {
+"English": [
+"CPAP",
+"image"
+],
+"Français": [
+"CPAP",
+"image"
+],
+"Deutsch": [
+"CPAP",
+"image"
+],
+"Italiano": [
+"CPAP",
+"image"
+],
+"Español": [
+"CPAP",
+"donor 0204"
+],
+"Português": [
+"CPAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 28565,
+"texts": {
+"English": [
+"AutoSet",
+"image"
+],
+"Français": [
+"AutoSet",
+"image"
+],
+"Deutsch": [
+"AutoSet",
+"image"
+],
+"Italiano": [
+"AutoSet",
+"image"
+],
+"Español": [
+"AutoSet",
+"donor 0204"
+],
+"Português": [
+"AutoSet",
+"donor 0204"
+]
+}
+},
+{
+"id": 28566,
+"texts": {
+"English": [
+"APAP Löw",
+"image"
+],
+"Français": [
+"APAP Löw",
+"image"
+],
+"Deutsch": [
+"APAP Löw",
+"image"
+],
+"Italiano": [
+"APAP Löw",
+"image"
+],
+"Español": [
+"APAP Löw",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"APAP Löw",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28567,
+"texts": {
+"English": [
+"S",
+"image"
+],
+"Français": [
+"S",
+"image"
+],
+"Deutsch": [
+"S",
+"image"
+],
+"Italiano": [
+"S",
+"image"
+],
+"Español": [
+"S",
+"donor 0204"
+],
+"Português": [
+"S",
+"donor 0204"
+]
+}
+},
+{
+"id": 28568,
+"texts": {
+"English": [
+"ST",
+"image"
+],
+"Français": [
+"ST",
+"image"
+],
+"Deutsch": [
+"ST",
+"image"
+],
+"Italiano": [
+"ST",
+"image"
+],
+"Español": [
+"ST",
+"donor 0204"
+],
+"Português": [
+"ST",
+"donor 0204"
+]
+}
+},
+{
+"id": 28569,
+"texts": {
+"English": [
+"T",
+"image"
+],
+"Français": [
+"T",
+"image"
+],
+"Deutsch": [
+"T",
+"image"
+],
+"Italiano": [
+"T",
+"image"
+],
+"Español": [
+"T",
+"donor 0204"
+],
+"Português": [
+"T",
+"donor 0204"
+]
+}
+},
+{
+"id": 28570,
+"texts": {
+"English": [
+"VAuto",
+"image"
+],
+"Français": [
+"VAuto",
+"image"
+],
+"Deutsch": [
+"VAuto",
+"image"
+],
+"Italiano": [
+"VAuto",
+"image"
+],
+"Español": [
+"VAuto",
+"donor 0204"
+],
+"Português": [
+"VAuto",
+"donor 0204"
+]
+}
+},
+{
+"id": 28571,
+"texts": {
+"English": [
+"ASV",
+"image"
+],
+"Français": [
+"ASV",
+"image"
+],
+"Deutsch": [
+"ASV",
+"image"
+],
+"Italiano": [
+"ASV",
+"image"
+],
+"Español": [
+"ASV",
+"donor 0204"
+],
+"Português": [
+"ASV",
+"donor 0204"
+]
+}
+},
+{
+"id": 28572,
+"texts": {
+"English": [
+"ASVAuto",
+"image"
+],
+"Français": [
+"ASVAuto",
+"image"
+],
+"Deutsch": [
+"ASVAuto",
+"image"
+],
+"Italiano": [
+"ASVAuto",
+"image"
+],
+"Español": [
+"ASVAuto",
+"donor 0204"
+],
+"Português": [
+"ASVAuto",
+"donor 0204"
+]
+}
+},
+{
+"id": 28573,
+"texts": {
+"English": [
+"iVAPS",
+"image"
+],
+"Français": [
+"IVAPS",
+"image"
+],
+"Deutsch": [
+"iVAPS",
+"image"
+],
+"Italiano": [
+"iVAPS",
+"image"
+],
+"Español": [
+"iVAPS",
+"donor 0204"
+],
+"Português": [
+"iVAPS",
+"donor 0204"
+]
+}
+},
+{
+"id": 28574,
+"texts": {
+"English": [
+"PAC",
+"image"
+],
+"Français": [
+"PAC",
+"image"
+],
+"Deutsch": [
+"APCV",
+"image"
+],
+"Italiano": [
+"APC",
+"image"
+],
+"Español": [
+"PAC",
+"donor 0204"
+],
+"Português": [
+"PAC",
+"donor 0204"
+]
+}
+},
+{
+"id": 28575,
+"texts": {
+"English": [
+"AutoSet for Her",
+"image"
+],
+"Français": [
+"AutoSet for Her",
+"image"
+],
+"Deutsch": [
+"AutoSet for Her",
+"image"
+],
+"Italiano": [
+"AutoSet for Her",
+"image"
+],
+"Español": [
+"AutoSet for Her",
+"donor 0204"
+],
+"Português": [
+"AutoSet for Her",
+"donor 0204"
+]
+}
+},
+{
+"id": 28576,
+"texts": {
+"English": [
+"PCV",
+"image"
+],
+"Français": [
+"PCV",
+"image"
+],
+"Deutsch": [
+"PCV",
+"image"
+],
+"Italiano": [
+"PCV",
+"image"
+],
+"Español": [
+"PCV",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"PCV",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 28577,
+"texts": {
+"English": [
+"APAP F&P",
+"image"
+],
+"Français": [
+"APAP F&P",
+"image"
+],
+"Deutsch": [
+"APAP F&P",
+"image"
+],
+"Italiano": [
+"APAP F&P",
+"image"
+],
+"Español": [
+"APAP F&P",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"APAP F&P",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 29300,
+"texts": {
+"English": [
+"Run Hours Reseted",
+"image"
+],
+"Français": [
+"Heures de fonctionnement réinitialisées",
+"image"
+],
+"Deutsch": [
+"Betriebsstunden zurückgesetzt.",
+"image"
+],
+"Italiano": [
+"Ore di accensione azzerate",
+"image"
+],
+"Español": [
+"Horas de funcionamiento restablecidas",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Horas de funcionamento a zero",
+"this project"
+]
+}
+},
+{
+"id": 29364,
+"texts": {
+"English": [
+"APAP",
+"image"
+],
+"Français": [
+"APAP",
+"image"
+],
+"Deutsch": [
+"APAP",
+"image"
+],
+"Italiano": [
+"APAP",
+"image"
+],
+"Español": [
+"APAP",
+"donor 0204"
+],
+"Português": [
+"APAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 29365,
+"texts": {
+"English": [
+"dyn",
+"image"
+],
+"Français": [
+"dyn",
+"image"
+],
+"Deutsch": [
+"dyn",
+"image"
+],
+"Italiano": [
+"dyn",
+"image"
+],
+"Español": [
+"dyn",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"dyn",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 29366,
+"texts": {
+"English": [
+"std",
+"image"
+],
+"Français": [
+"std",
+"image"
+],
+"Deutsch": [
+"std",
+"image"
+],
+"Italiano": [
+"std",
+"image"
+],
+"Español": [
+"std",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"std",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 29367,
+"texts": {
+"English": [
+"softPAP",
+"image"
+],
+"Français": [
+"softPAP",
+"image"
+],
+"Deutsch": [
+"softPAP",
+"image"
+],
+"Italiano": [
+"softPAP",
+"image"
+],
+"Español": [
+"softPAP",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"softPAP",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 29368,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Français": [
+"On",
+"image"
+],
+"Deutsch": [
+"Ein",
+"image"
+],
+"Italiano": [
+"On",
+"image"
+],
+"Español": [
+"Ence",
+"donor 0204"
+],
+"Português": [
+"Lig",
+"donor 0204"
+]
+}
+},
+{
+"id": 29369,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Français": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Italiano": [
+"Off",
+"image"
+],
+"Español": [
+"Apag",
+"donor 0204"
+],
+"Português": [
+"Desl",
+"donor 0204"
+]
+}
+},
+{
+"id": 29370,
+"texts": {
+"English": [
+"softPAP Level",
+"image"
+],
+"Français": [
+"Niveau softPAP",
+"image"
+],
+"Deutsch": [
+"softPAP-Stufe",
+"image"
+],
+"Italiano": [
+"Livello softPAP",
+"image"
+],
+"Español": [
+"Nivel softPAP",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Nível softPAP",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 29371,
+"texts": {
+"English": [
+"1",
+"image"
+],
+"Français": [
+"1",
+"image"
+],
+"Deutsch": [
+"1",
+"image"
+],
+"Italiano": [
+"1",
+"image"
+],
+"Español": [
+"1",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"1",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 29372,
+"texts": {
+"English": [
+"2",
+"image"
+],
+"Français": [
+"2",
+"image"
+],
+"Deutsch": [
+"2",
+"image"
+],
+"Italiano": [
+"2",
+"image"
+],
+"Español": [
+"2",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"2",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 29373,
+"texts": {
+"English": [
+"3",
+"image"
+],
+"Français": [
+"3",
+"image"
+],
+"Deutsch": [
+"3",
+"image"
+],
+"Italiano": [
+"3",
+"image"
+],
+"Español": [
+"3",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"3",
+"no counterpart: the Portuguese text of the image"
+]
+}
+},
+{
+"id": 29430,
+"texts": {
+"English": [
+"Target Vt",
+"image"
+],
+"Français": [
+"VC cible",
+"image"
+],
+"Deutsch": [
+"Ziel-Vt",
+"image"
+],
+"Italiano": [
+"Target Vt",
+"image"
+],
+"Español": [
+"Vc deseado",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"Vc Alvo",
+"this project"
+]
+}
+},
+{
+"id": 29460,
+"texts": {
+"English": [
+"CPAP",
+"image"
+],
+"Français": [
+"CPAP",
+"image"
+],
+"Deutsch": [
+"CPAP",
+"image"
+],
+"Italiano": [
+"CPAP",
+"image"
+],
+"Español": [
+"CPAP",
+"donor 0204"
+],
+"Português": [
+"CPAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 29461,
+"texts": {
+"English": [
+"AutoSet",
+"image"
+],
+"Français": [
+"AutoSet",
+"image"
+],
+"Deutsch": [
+"AutoSet",
+"image"
+],
+"Italiano": [
+"AutoSet",
+"image"
+],
+"Español": [
+"AutoSet",
+"donor 0204"
+],
+"Português": [
+"AutoSet",
+"donor 0204"
+]
+}
+},
+{
+"id": 29462,
+"texts": {
+"English": [
+"APAP",
+"image"
+],
+"Français": [
+"APAP",
+"image"
+],
+"Deutsch": [
+"APAP",
+"image"
+],
+"Italiano": [
+"APAP",
+"image"
+],
+"Español": [
+"APAP",
+"donor 0204"
+],
+"Português": [
+"APAP",
+"donor 0204"
+]
+}
+},
+{
+"id": 29463,
+"texts": {
+"English": [
+"S",
+"image"
+],
+"Français": [
+"S",
+"image"
+],
+"Deutsch": [
+"S",
+"image"
+],
+"Italiano": [
+"S",
+"image"
+],
+"Español": [
+"S",
+"donor 0204"
+],
+"Português": [
+"S",
+"donor 0204"
+]
+}
+},
+{
+"id": 29464,
+"texts": {
+"English": [
+"ST",
+"image"
+],
+"Français": [
+"ST",
+"image"
+],
+"Deutsch": [
+"ST",
+"image"
+],
+"Italiano": [
+"ST",
+"image"
+],
+"Español": [
+"ST",
+"donor 0204"
+],
+"Português": [
+"ST",
+"donor 0204"
+]
+}
+},
+{
+"id": 29465,
+"texts": {
+"English": [
+"T",
+"image"
+],
+"Français": [
+"T",
+"image"
+],
+"Deutsch": [
+"T",
+"image"
+],
+"Italiano": [
+"T",
+"image"
+],
+"Español": [
+"T",
+"donor 0204"
+],
+"Português": [
+"T",
+"donor 0204"
+]
+}
+},
+{
+"id": 29466,
+"texts": {
+"English": [
+"VAuto",
+"image"
+],
+"Français": [
+"VAuto",
+"image"
+],
+"Deutsch": [
+"VAuto",
+"image"
+],
+"Italiano": [
+"VAuto",
+"image"
+],
+"Español": [
+"VAuto",
+"donor 0204"
+],
+"Português": [
+"VAuto",
+"donor 0204"
+]
+}
+},
+{
+"id": 29467,
+"texts": {
+"English": [
+"ASV",
+"image"
+],
+"Français": [
+"ASV",
+"image"
+],
+"Deutsch": [
+"ASV",
+"image"
+],
+"Italiano": [
+"ASV",
+"image"
+],
+"Español": [
+"ASV",
+"donor 0204"
+],
+"Português": [
+"ASV",
+"donor 0204"
+]
+}
+},
+{
+"id": 29468,
+"texts": {
+"English": [
+"ASVAuto",
+"image"
+],
+"Français": [
+"ASVAuto",
+"image"
+],
+"Deutsch": [
+"ASVAuto",
+"image"
+],
+"Italiano": [
+"ASVAuto",
+"image"
+],
+"Español": [
+"ASVAuto",
+"donor 0204"
+],
+"Português": [
+"ASVAuto",
+"donor 0204"
+]
+}
+},
+{
+"id": 29469,
+"texts": {
+"English": [
+"iVAPS",
+"image"
+],
+"Français": [
+"IVAPS",
+"image"
+],
+"Deutsch": [
+"iVAPS",
+"image"
+],
+"Italiano": [
+"iVAPS",
+"image"
+],
+"Español": [
+"iVAPS",
+"donor 0204"
+],
+"Português": [
+"iVAPS",
+"donor 0204"
+]
+}
+},
+{
+"id": 29470,
+"texts": {
+"English": [
+"PAC",
+"image"
+],
+"Français": [
+"PAC",
+"image"
+],
+"Deutsch": [
+"APCV",
+"image"
+],
+"Italiano": [
+"APC",
+"image"
+],
+"Español": [
+"PAC",
+"donor 0204"
+],
+"Português": [
+"PAC",
+"donor 0204"
+]
+}
+},
+{
+"id": 29471,
+"texts": {
+"English": [
+"AutoSet for Her",
+"image"
+],
+"Français": [
+"AutoSet for Her",
+"image"
+],
+"Deutsch": [
+"AutoSet for Her",
+"image"
+],
+"Italiano": [
+"AutoSet for Her",
+"image"
+],
+"Español": [
+"AutoSet for Her",
+"donor 0204"
+],
+"Português": [
+"AutoSet for Her",
+"donor 0204"
+]
+}
+},
+{
+"id": 29472,
+"texts": {
+"English": [
+"PCV",
+"image"
+],
+"Français": [
+"PCV",
+"image"
+],
+"Deutsch": [
+"PCV",
+"image"
+],
+"Italiano": [
+"PCV",
+"image"
+],
+"Español": [
+"PCV",
+"no counterpart: the Spanish text of the image"
+],
+"Português": [
+"PCV",
+"no counterpart: the Portuguese text of the image"
+]
+}
+}
+]
+}

@@ -1,0 +1,4 @@
+08066fc7 A pm_chain
+080fcd88 T permode_tss
+080fcd8c T permode_page
+080fce18 T permode_page_hook

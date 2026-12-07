@@ -1,0 +1,54 @@
+{
+ "format": "s10-patch-1",
+ "name": "Relief on the SD card for SX567-0401 ASV (v27 of 2026-11-21 -> v28), stand-alone form, superseded",
+ "description": "Stand-alone form of the 'relief on the SD card' fix, as built on 2026-11-21 on top of the v27 image of that day. With softPAP (APAP Lowenstein package) or KPAP (KairosPAP package) giving relief, the detail file of the SD card showed the same value on its two pressure lines. One injected routine on the pass pointer of the factory expiratory relief module lowers the recorded expiratory pressure (float variable 0x91) to the lowest pressure the relief in use reaches in a breath. The pressure delivered is not changed. SUPERSEDED: since 2026-11-22 the same record is written inside the KairosPAP, APAP Lowenstein and APAP F&P packages and this package must NOT be applied on images built from them. Input: the v27 image of 2026-11-21 (SHA-1 9baeb308...), kept as '..._v27a_...'. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE).",
+ "base_address": "0x08000000",
+ "image_size": 1048576,
+ "crc_blocks": [
+  [
+   "0x00000",
+   "0x04000"
+  ],
+  [
+   "0x04000",
+   "0x3C000"
+  ],
+  [
+   "0x40000",
+   "0xC0000"
+  ]
+ ],
+ "models": {
+  "ASV": {
+   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v27a_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
+   "input_sha1": "9baeb30874b9b67d806dba351792f78234f6a83d",
+   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v28_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
+   "output_sha1": "7c9b251b347f5f8f16ce0082cc738bc1e56bf5c2"
+  }
+ },
+ "regions": [
+  {
+   "id": "payload_code",
+   "address": "0x0803BE00",
+   "length": 384,
+   "kind": "payload",
+   "title": "Injected code (sdrelief.c): sr_epr_step and its helpers, in factory-erased flash of the configuration block",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/sdrelief_code.bin",
+    "sha1": "3214d1f0be2b4fe6d826bd5e973caef7b8eb8009"
+   }
+  },
+  {
+   "id": "epr_step_pointer",
+   "address": "0x080F886C",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the expiratory relief (EPR) module: pass routine 0x0803E549 (lw_epr_step of the APAP Lowenstein package) -> sr_epr_step 0x0803BE01, which calls it first",
+   "old": "49e50308",
+   "new": "01be0308"
+  }
+ ]
+}

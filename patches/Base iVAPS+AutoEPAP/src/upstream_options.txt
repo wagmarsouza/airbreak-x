@@ -1,0 +1,17 @@
+--patch-autoepap y
+--patch-blx-dump n
+--patch-extra-modes n
+--patch-unlock-options n
+--patch-integrity-check n
+--patch-bypass-psuid n
+--patch-unlock-languages n
+--patch-therapy-screen n
+--patch-defaults n
+--patch-fw-backlight n
+--patch-keep-backlight n
+--patch-header-clock n
+--patch-custom-palette n
+--patch-past-date n
+--patch-motor-nagscreen n
+--patch-uart-stream-schema n
+--patch-edf-merge n

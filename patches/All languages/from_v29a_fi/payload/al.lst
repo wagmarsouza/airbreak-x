@@ -1,0 +1,18 @@
+
+lp_v29fi.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0803af00 <al_lang_allowed>:
+ 803af00:	b508      	push	{r3, lr}
+ 803af02:	f02c f84c 	bl	8066f9e <al_lang_mask+0x2c094>
+ 803af06:	204b      	movs	r0, #75	@ 0x4b
+ 803af08:	bd08      	pop	{r3, pc}
+
+0803af0a <al_lang_mask>:
+ 803af0a:	b508      	push	{r3, lr}
+ 803af0c:	6c0b      	ldr	r3, [r1, #64]	@ 0x40
+ 803af0e:	4798      	blx	r3
+ 803af10:	204b      	movs	r0, #75	@ 0x4b
+ 803af12:	bd08      	pop	{r3, pc}

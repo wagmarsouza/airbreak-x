@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.edf
+*.EDF
+*.zip
+*.log
+local-transition-report.json
+stock.bin
+base.bin
+menu.bin
+learn_targets.bin
+reverted_menu.bin

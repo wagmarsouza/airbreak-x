@@ -1,0 +1,96 @@
+{
+ "format": "s10-patch-1",
+ "name": "Permode on the fly for SX567-0401 (v19 -> v20)",
+ "description": "Makes the therapy screen follow the therapy mode without a restart: round-dial page in CPAP, AutoSet, APAP and AutoSet For Her, bar page plus data page in the other modes. The input images already choose the layout by mode, but only when the device starts (per-boot hook). This patch makes the page builder always create the three pages and, on every pass of the user-interface loop, links into the list of therapy pages the ones that belong to the current mode and corrects the page on display if it belongs to the other layout. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the two v19 images (v17 + Roof 12cmH2O + Col. Palette).",
+ "base_address": "0x08000000",
+ "image_size": 1048576,
+ "crc_blocks": [
+  [
+   "0x00000",
+   "0x04000"
+  ],
+  [
+   "0x04000",
+   "0x3C000"
+  ],
+  [
+   "0x40000",
+   "0xC0000"
+  ]
+ ],
+ "models": {
+  "ASV": {
+   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v19_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette.bin",
+   "input_sha1": "44e2e4e7392fcfb60bac800ca88d87516c5ea2ed",
+   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v20_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive.bin",
+   "output_sha1": "1cdcb7c3753609e55917ceb52e63b579bcc685b7"
+  },
+  "ForHer": {
+   "input_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v19_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette.bin",
+   "input_sha1": "a6a55d1639d692be48a6a18d7b22366f38a89dcc",
+   "output_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v20_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive.bin",
+   "output_sha1": "900b9febff62cd45739c293c20443e10c8e0e574"
+  }
+ },
+ "regions": [
+  {
+   "id": "hook_style_round",
+   "address": "0x08062C64",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page builder, style read before the round-dial page (bit 0): bl per-boot hook -> bl permode_tss",
+   "old": "9af098f9",
+   "new": "9af090f8"
+  },
+  {
+   "id": "hook_style_bar",
+   "address": "0x08062ED4",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page builder, style read before the bar page (bit 1): bl per-boot hook -> bl permode_tss",
+   "old": "9af060f8",
+   "new": "99f058ff"
+  },
+  {
+   "id": "hook_style_data",
+   "address": "0x0806317E",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page builder, style read before the data page (bit 2): bl per-boot hook -> bl permode_tss",
+   "old": "99f00bff",
+   "new": "99f003fe"
+  },
+  {
+   "id": "hook_style_ti_ie",
+   "address": "0x08063318",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page builder, style read before the Ti / I:E page (bit 3): bl per-boot hook -> bl permode_tss",
+   "old": "99f03efe",
+   "new": "99f036fd"
+  },
+  {
+   "id": "hook_page_read",
+   "address": "0x0806E2F6",
+   "length": 4,
+   "kind": "hook",
+   "title": "Menu controller update, read of the page variable: the bl now goes to permode_page_hook (which calls the previous target first)",
+   "old": "e9f78dfc",
+   "new": "8ef08ffd"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x080FCD88",
+   "length": 160,
+   "kind": "payload",
+   "title": "Injected code (permode.c): permode_tss, permode_page and permode_page_hook, in factory-erased flash below the airbreak-plus payload area",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/permode_code.bin",
+    "sha1": "18d24353aa0bc5fac2414c0165b3e19d31af3925"
+   }
+  }
+ ]
+}

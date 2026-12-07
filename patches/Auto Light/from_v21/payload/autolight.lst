@@ -1,0 +1,41 @@
+
+al_080FCD32.elf:     file format elf32-littlearm
+
+Contents of section .text:
+ 803fc00 38b50446 0d4640f2 3f200021 26f0a2f8  8..F.F@.? .!&...
+ 803fc10 014640b1 2046bdf0 8cf82946 2046bde8  .F@. F....)F F..
+ 803fc20 384025f0 33b92946 2046bde8 3840bdf0  8@%.3.)F F..8@..
+ 803fc30 80b808b5 27f0c7f9 012805d0 bde80840  ....'....(.....@
+ 803fc40 40f23f20 27f0bfb9 08bd               @.? '.....      
+
+Disassembly of section .text:
+
+0803fc00 <al_menu_hook>:
+ 803fc00:	b538      	push	{r3, r4, r5, lr}
+ 803fc02:	4604      	mov	r4, r0
+ 803fc04:	460d      	mov	r5, r1
+ 803fc06:	f240 203f 	movw	r0, #575	@ 0x23f
+ 803fc0a:	2100      	movs	r1, #0
+ 803fc0c:	f026 f8a2 	bl	8065d54 <fw_add_item+0xec7>
+ 803fc10:	4601      	mov	r1, r0
+ 803fc12:	b140      	cbz	r0, 803fc26 <al_menu_hook+0x26>
+ 803fc14:	4620      	mov	r0, r4
+ 803fc16:	f0bd f88c 	bl	80fcd32 <fw_variable_get+0x95d6b>
+ 803fc1a:	4629      	mov	r1, r5
+ 803fc1c:	4620      	mov	r0, r4
+ 803fc1e:	e8bd 4038 	ldmia.w	sp!, {r3, r4, r5, lr}
+ 803fc22:	f025 b933 	b.w	8064e8c <al_timeout_gate+0x2525a>
+ 803fc26:	4629      	mov	r1, r5
+ 803fc28:	4620      	mov	r0, r4
+ 803fc2a:	e8bd 4038 	ldmia.w	sp!, {r3, r4, r5, lr}
+ 803fc2e:	f0bd b880 	b.w	80fcd32 <fw_variable_get+0x95d6b>
+
+0803fc32 <al_timeout_gate>:
+ 803fc32:	b508      	push	{r3, lr}
+ 803fc34:	f027 f9c7 	bl	8066fc6 <fw_text_or_float+0x1271>
+ 803fc38:	2801      	cmp	r0, #1
+ 803fc3a:	d005      	beq.n	803fc48 <al_timeout_gate+0x16>
+ 803fc3c:	e8bd 4008 	ldmia.w	sp!, {r3, lr}
+ 803fc40:	f240 203f 	movw	r0, #575	@ 0x23f
+ 803fc44:	f027 b9bf 	b.w	8066fc6 <fw_text_or_float+0x1271>
+ 803fc48:	bd08      	pop	{r3, pc}

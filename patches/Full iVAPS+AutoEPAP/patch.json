@@ -1,0 +1,300 @@
+{
+ "format": "s10-patch-1",
+ "name": "Full iVAPS + AutoEPAP menu patch (SX567-0401): base images -> menu images",
+ "description": "Turns the two 'safev2 ... iVAPS-Id-AutoEPAP' base images into the menu images: iVAPS therapy menu in the order of the SX584 firmware 0202/0204, Height second, Height Units after Temp. Units, the block Target Va / MV / Vt / Vt/kg drawn and selected as one unit, value formats, and live preview of MV / Vt / Vt/kg while Target Va is edited.",
+ "base_address": "0x08000000",
+ "image_size": 1048576,
+ "crc_blocks": [
+  [
+   "0x00000",
+   "0x04000"
+  ],
+  [
+   "0x04000",
+   "0x3C000"
+  ],
+  [
+   "0x40000",
+   "0xC0000"
+  ]
+ ],
+ "models": {
+  "ASV": {
+   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
+   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo.bin",
+   "output_sha1": "d219d3672f55cd3adb11b3bc166d2a9705339a8f"
+  },
+  "ForHer": {
+   "input_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "input_sha1": "9b102de94cf89526c13b378a76b1572d61f1d0f7",
+   "output_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo.bin",
+   "output_sha1": "7d1261b40196cbfda373687267a78cfae97406db"
+  }
+ },
+ "regions": [
+  {
+   "id": "fmt_target_pt_rate_decimals",
+   "address": "0x08008190",
+   "length": 1,
+   "kind": "data",
+   "title": "Target Pt Rate descriptor: decimals 1 -> 0 (shows 15 instead of 15.0)",
+   "old": "01",
+   "new": "00"
+  },
+  {
+   "id": "fmt_auto_epap_label",
+   "address": "0x08018934",
+   "length": 12,
+   "kind": "data",
+   "title": "Label string 'AutoEPAP' -> 'Auto EPAP' (same 12-byte slot)",
+   "old": "4175746f4550415000000000",
+   "new": "4175746f2045504150000000"
+  },
+  {
+   "id": "blocksel_stubs",
+   "address": "0x0805F770",
+   "length": 260,
+   "kind": "payload",
+   "title": "Block-selection stubs stub1/stub2/stub3 and helpers (260 bytes)",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/block_selection.bin",
+    "sha1": "896e7e9c67bc97165088b29d0a38621b440995a0"
+   }
+  },
+  {
+   "id": "preview_stubs",
+   "address": "0x0805F874",
+   "length": 316,
+   "kind": "payload",
+   "title": "Live-preview stubs stub_get/stub_step/stub_state and helpers (316 bytes)",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/live_preview.bin",
+    "sha1": "0b4f3f4adab31399ff89cce507e534c1a882bc63"
+   }
+  },
+  {
+   "id": "preview_copy_vt",
+   "address": "0x0805F9B2",
+   "length": 140,
+   "kind": "payload",
+   "title": "Relocated copy of the stock Vt calculation 0x080771FA with Target Va taken from r11",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/copy_vt.bin",
+    "sha1": "13b03757ba14eea52ba9d75e836bfe07ff1605ea"
+   }
+  },
+  {
+   "id": "preview_copy_vtkg",
+   "address": "0x0805FA40",
+   "length": 276,
+   "kind": "payload",
+   "title": "Relocated copy of the stock Vt/kg calculation 0x080774A4 with Target Va taken from r11",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/copy_vtkg.bin",
+    "sha1": "8d2320b596d56483e63dbfbbe61912025bf4ba29"
+   }
+  },
+  {
+   "id": "height_hook_install",
+   "address": "0x0806207E",
+   "length": 4,
+   "kind": "hook",
+   "title": "Append of the hidden native Height item: bl scrollbar_add_item -> bl section-5 stub (custom Height lands second)",
+   "old": "02f005ff",
+   "new": "37f025fc"
+  },
+  {
+   "id": "fmt_target_va_units",
+   "address": "0x080620AC",
+   "length": 2,
+   "kind": "code",
+   "title": "Target Va item constructor flags: movs r2,#0 -> movs r2,#1 (show the unit, 5.2L/min)",
+   "old": "0022",
+   "new": "0122"
+  },
+  {
+   "id": "order_therapy_hook_install",
+   "address": "0x080620BE",
+   "length": 4,
+   "kind": "hook",
+   "title": "Append of Target Va: bl scrollbar_add_item -> bl therapy section stub (custom therapy block follows Target Va)",
+   "old": "02f0e5fe",
+   "new": "9df0b3f8"
+  },
+  {
+   "id": "order_therapy_hook_restore",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "hook",
+   "title": "Append of Mask: bl therapy section stub -> bl scrollbar_add_item (stock call restored)",
+   "old": "9cf008ff",
+   "new": "02f03afd"
+  },
+  {
+   "id": "order_config_hook_install",
+   "address": "0x0806281A",
+   "length": 4,
+   "kind": "hook",
+   "title": "Append of Temp. Units: bl scrollbar_add_item -> bl configuration section stub (Height Units follows Temp. Units)",
+   "old": "02f037fb",
+   "new": "9cf00dfd"
+  },
+  {
+   "id": "order_config_hook_restore",
+   "address": "0x080628D2",
+   "length": 4,
+   "kind": "hook",
+   "title": "Last Configuration append: bl configuration section stub -> bl scrollbar_add_item (stock call restored)",
+   "old": "9cf0b1fc",
+   "new": "02f0dbfa"
+  },
+  {
+   "id": "height_registry_section",
+   "address": "0x0806377E",
+   "length": 1,
+   "kind": "data",
+   "title": "Custom-menu registry entry 0 (Height, var 0x030): section 0 -> 5",
+   "old": "00",
+   "new": "05"
+  },
+  {
+   "id": "blocksel_scan_hook",
+   "address": "0x08064F5A",
+   "length": 4,
+   "kind": "hook",
+   "title": "Cursor-move scan: ldr r1,[r1,#0x2c]; blx r1 -> bl stub1 (dial skips MV, Vt, Vt/kg)",
+   "old": "c96a8847",
+   "new": "faf709fc"
+  },
+  {
+   "id": "blocksel_select_hook",
+   "address": "0x08064F62",
+   "length": 4,
+   "kind": "hook",
+   "title": "Cursor-move selection: ldr r2,[r4]; mov r1,r6 -> b.w stub2 (step-by-step selection, whole block kept on screen)",
+   "old": "22683146",
+   "new": "faf735bc"
+  },
+  {
+   "id": "blocksel_bar_hook",
+   "address": "0x080651BC",
+   "length": 4,
+   "kind": "hook",
+   "title": "Selection bar height: bl item_height -> bl stub3 (bar covers the item plus its derived rows)",
+   "old": "08f05ef9",
+   "new": "faf73cfb"
+  },
+  {
+   "id": "preview_reload_hook",
+   "address": "0x08066490",
+   "length": 4,
+   "kind": "hook",
+   "title": "Numeric item reload: bl variable_get_by_id -> bl stub_get (derived rows show the preview while Target Va is edited)",
+   "old": "00f099fd",
+   "new": "f9f7f0f9"
+  },
+  {
+   "id": "preview_step_hook",
+   "address": "0x080664F8",
+   "length": 4,
+   "kind": "hook",
+   "title": "Numeric item edit step: bl accessor_release -> bl stub_step (derived rows reload after each dial step)",
+   "old": "00f0eafa",
+   "new": "f9f7e8f9"
+  },
+  {
+   "id": "preview_state_hook",
+   "address": "0x0806D524",
+   "length": 4,
+   "kind": "hook",
+   "title": "Item state setter tail: strb r5,[r4,#8]; pop -> b.w stub_state (derived rows reload when editing ends)",
+   "old": "257231bd",
+   "new": "f2f7ddb9"
+  },
+  {
+   "id": "group_top_line_hook",
+   "address": "0x0806D58A",
+   "length": 4,
+   "kind": "hook",
+   "title": "Row frame, top border: bl draw_line -> bl top gate (no top line on MV, Vt, Vt/kg)",
+   "old": "fcf797fe",
+   "new": "2cf0a3f9"
+  },
+  {
+   "id": "group_bottom_line_hook",
+   "address": "0x0806D5A8",
+   "length": 4,
+   "kind": "hook",
+   "title": "Row frame, bottom border: subs r2,r5,#1; pop.w (first half) -> bl bottom gate (no bottom line on Target Va, MV, Vt)",
+   "old": "6a1ebde8",
+   "new": "2cf09cf9"
+  },
+  {
+   "id": "preview_copy_mv",
+   "address": "0x080975A4",
+   "length": 126,
+   "kind": "payload",
+   "title": "Relocated copy of the stock MV calculation 0x080770B4 with Target Va taken from r11",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/copy_mv.bin",
+    "sha1": "205d90f3892acffce126a9766cd518cec4c3b21f"
+   }
+  },
+  {
+   "id": "height_section5_stub",
+   "address": "0x080998CC",
+   "length": 6,
+   "kind": "payload",
+   "title": "Section stub 5: movs r2,#5; b custom_menu_hook_common",
+   "old": "ffffffffffff",
+   "new": {
+    "file": "payload/height_section5_stub.bin",
+    "sha1": "8c4ccad23c8d0cd2b8182aade377044e6b09686c"
+   }
+  },
+  {
+   "id": "group_top_line_gate",
+   "address": "0x080998D4",
+   "length": 16,
+   "kind": "payload",
+   "title": "Top-border gate (16 bytes)",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/divider_top_gate.bin",
+    "sha1": "ef4e561f757edb3244be5890b7bf8baa110591fb"
+   }
+  },
+  {
+   "id": "group_bottom_line_gate",
+   "address": "0x080998E4",
+   "length": 42,
+   "kind": "payload",
+   "title": "Bottom-border gate (42 bytes)",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/divider_bottom_gate.bin",
+    "sha1": "4b0870865550626ad112a242609a6c4bcf279801"
+   }
+  }
+ ]
+}

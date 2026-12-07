@@ -1,0 +1,57 @@
+
+roof_v15.elf:     file format elf32-littlearm
+
+Contents of section .text:
+ 80fdb80 38b50446 0d464ff4 0e700021 68f7e2f8  8..F.FO..p.!h...
+ 80fdb90 014610b1 204667f7 79f92946 2046bde8  .F.. Fg.y.)F F..
+ 80fdba0 3840fff7 05bf0398 00680128 0cd110b5  8@.......h.(....
+ 80fdbb0 2ded020b 40f23820 69f705fa bdec020b  -...@.8 i.......
+ 80fdbc0 002818bf 012010bd 70470000 82208220  .(... ..pG... . 
+ 80fdbd0 d8db0f08 00000000 08080100 e0db0f08  ................
+ 80fdbe0 00000000 00000000 00000000 003c6606  .............<f.
+ 80fdbf0 0c18307e 7e00                        ..0~~.          
+
+Disassembly of section .text:
+
+080fdb80 <roof_menu_hook>:
+ 80fdb80:	b538      	push	{r3, r4, r5, lr}
+ 80fdb82:	4604      	mov	r4, r0
+ 80fdb84:	460d      	mov	r5, r1
+ 80fdb86:	f44f 700e 	mov.w	r0, #568	@ 0x238
+ 80fdb8a:	2100      	movs	r1, #0
+ 80fdb8c:	f768 f8e2 	bl	8065d54 <fw_add_item+0xec7>
+ 80fdb90:	4601      	mov	r1, r0
+ 80fdb92:	b110      	cbz	r0, 80fdb9a <roof_menu_hook+0x1a>
+ 80fdb94:	4620      	mov	r0, r4
+ 80fdb96:	f767 f979 	bl	8064e8c <fw_add_item-0x1>
+ 80fdb9a:	4629      	mov	r1, r5
+ 80fdb9c:	4620      	mov	r0, r4
+ 80fdb9e:	e8bd 4038 	ldmia.w	sp!, {r3, r4, r5, lr}
+ 80fdba2:	f7ff bf05 	b.w	80fd9b0 <fw_variable_get+0x969e9>
+
+080fdba6 <roof_ceiling_hook>:
+ 80fdba6:	9803      	ldr	r0, [sp, #12]
+ 80fdba8:	6800      	ldr	r0, [r0, #0]
+ 80fdbaa:	2801      	cmp	r0, #1
+ 80fdbac:	d10c      	bne.n	80fdbc8 <roof_ceiling_hook+0x22>
+ 80fdbae:	b510      	push	{r4, lr}
+ 80fdbb0:	ed2d 0b02 	vpush	{d0}
+ 80fdbb4:	f240 2038 	movw	r0, #568	@ 0x238
+ 80fdbb8:	f769 fa05 	bl	8066fc6 <fw_text_or_float+0x1271>
+ 80fdbbc:	ecbd 0b02 	vpop	{d0}
+ 80fdbc0:	2800      	cmp	r0, #0
+ 80fdbc2:	bf18      	it	ne
+ 80fdbc4:	2001      	movne	r0, #1
+ 80fdbc6:	bd10      	pop	{r4, pc}
+ 80fdbc8:	4770      	bx	lr
+	...
+
+080fdbcc <roof_sub2_node>:
+ 80fdbcc:	2082 2082 dbd8 080f 0000 0000               . . ........
+
+080fdbd8 <roof_sub2_char>:
+ 80fdbd8:	0808 0001 dbe0 080f                         ........
+
+080fdbe0 <roof_sub2_bits>:
+	...
+ 80fdbec:	3c00 0666 180c 7e30 007e                    .<f...0~~.

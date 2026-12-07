@@ -1,0 +1,184 @@
+{
+ ".": {
+  "code": 134459136,
+  "defs": {
+   "LANG_SET": "0x1AFu",
+   "LANG_CLEAR": "0x0u",
+   "LANG_ROW_IN_PLACE": 0
+  },
+  "syms": {
+   "al_chain_lang": 134639519
+  },
+  "hooks": [
+   [
+    "hook_language",
+    134654148,
+    "al_lang_allowed"
+   ],
+   [
+    "hook_language_check",
+    134702578,
+    "al_lang_mask"
+   ]
+  ]
+ },
+ "from_v29a": {
+  "code": 134459136,
+  "defs": {
+   "LANG_SET": "0x1AFu",
+   "LANG_CLEAR": "0x0u",
+   "LANG_ROW_IN_PLACE": 1
+  },
+  "syms": {
+   "al_chain_lang": 134639519,
+   "fw_malloc": 134626653,
+   "fw_inplace_ctor": 134636637
+  },
+  "hooks": [
+   [
+    "hook_language",
+    134654148,
+    "al_lang_allowed"
+   ],
+   [
+    "hook_language_check",
+    134702578,
+    "al_lang_mask"
+   ],
+   [
+    "hook_language_row",
+    134621106,
+    "al_lang_row"
+   ]
+  ]
+ },
+ "from_v29a_italiano": {
+  "code": 134459136,
+  "defs": {
+   "LANG_SET": "0x8u",
+   "LANG_CLEAR": "0x2u",
+   "LANG_ROW_IN_PLACE": 0
+  },
+  "syms": {
+   "al_chain_lang": 134639519
+  },
+  "hooks": [
+   [
+    "hook_language",
+    134654148,
+    "al_lang_allowed"
+   ],
+   [
+    "hook_language_check",
+    134702578,
+    "al_lang_mask"
+   ]
+  ]
+ },
+ "from_v29a_polski": {
+  "code": 134459136,
+  "defs": {
+   "LANG_SET": "0x48005u",
+   "LANG_CLEAR": "0xFFFB7FFAu",
+   "LANG_ROW_IN_PLACE": 0
+  },
+  "syms": {
+   "al_chain_lang": 134639519
+  },
+  "hooks": [
+   [
+    "hook_language",
+    134654148,
+    "al_lang_allowed"
+   ],
+   [
+    "hook_language_check",
+    134702578,
+    "al_lang_mask"
+   ]
+  ]
+ },
+ "from_v29a_fi": {
+  "code": 134459136,
+  "defs": {
+   "LANG_SET": "0x4Bu",
+   "LANG_CLEAR": "0xFFFFFFB4u",
+   "LANG_ROW_IN_PLACE": 0
+  },
+  "syms": {
+   "al_chain_lang": 134639519
+  },
+  "hooks": [
+   [
+    "hook_language",
+    134654148,
+    "al_lang_allowed"
+   ],
+   [
+    "hook_language_check",
+    134702578,
+    "al_lang_mask"
+   ]
+  ]
+ },
+ "from_v29a_turkce_polski": {
+  "code": 134459136,
+  "defs": {
+   "LANG_SET": "0x481AFu",
+   "LANG_CLEAR": "0xFFFB7E50u",
+   "LANG_ROW_IN_PLACE": 1
+  },
+  "syms": {
+   "al_chain_lang": 134639519,
+   "fw_malloc": 134626653,
+   "fw_inplace_ctor": 134636637
+  },
+  "hooks": [
+   [
+    "hook_language",
+    134654148,
+    "al_lang_allowed"
+   ],
+   [
+    "hook_language_check",
+    134702578,
+    "al_lang_mask"
+   ],
+   [
+    "hook_language_row",
+    134621106,
+    "al_lang_row"
+   ]
+  ]
+ },
+ "from_v29a_universal": {
+  "code": 134459136,
+  "defs": {
+   "LANG_SET": "0x4C1FFu",
+   "LANG_CLEAR": "0xFFFB3E00u",
+   "LANG_ROW_IN_PLACE": 1
+  },
+  "syms": {
+   "al_chain_lang": 134639519,
+   "fw_malloc": 134626653,
+   "fw_inplace_ctor": 134636637
+  },
+  "hooks": [
+   [
+    "hook_language",
+    134654148,
+    "al_lang_allowed"
+   ],
+   [
+    "hook_language_check",
+    134702578,
+    "al_lang_mask"
+   ],
+   [
+    "hook_language_row",
+    134621106,
+    "al_lang_row"
+   ]
+  ]
+ }
+}

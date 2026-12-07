@@ -1,0 +1,153 @@
+
+sr.elf:     file format elf32-littlearm
+
+Contents of section .text:
+ 803be00 f8b5544d 2ded028b 02f09efb d5f8bc71  ..TM-..........q
+ 803be10 7b1e012b 1bd840f2 0d202bf0 d4f805f2  {..+..@.. +.....
+ 803be20 3c460228 d5edab8a 96ed008a 044660d1  <F.(.........F`.
+ 803be30 022f0fd0 40f23d20 2bf0c5f8 d6ed007a  ./..@.= +......z
+ 803be40 f4eec87a f1ee10fa 01dd86ed 008abdec  ...z............
+ 803be50 028bf8bd d5f80441 40f23b20 2bf0b3f8  .......A@.; +...
+ 803be60 002c08db 40f23d20 2bf0adf8 0128e5d1  .,..@.= +....(..
+ 803be70 d5f89431 46e0a307 f4d0441c 002cf1dd  ...1F.....D..,..
+ 803be80 032cefdc 40f23a20 2bf09df8 0028e9d1  .,..@.: +....(..
+ 803be90 dfed317a f4eee78a f1ee10fa 08d4dfed  ..1z............
+ 803bea0 2f7af4ee e78af1ee 10fa4cbf 01200220  /z........L.. . 
+ 803beb0 012cd4bf 00240124 294b04eb 44040444  .,...$.$)K..D..D
+ 803bec0 03eb8403 b1ee008a d3ed007a 38eec88a  ...........z8...
+ 803bed0 f4eec87a f1ee10fa d8bfb0ee 678ab5ee  ...z........g...
+ 803bee0 c08af1ee 10fad8bf 9fed1e8a 38eec88a  ............8...
+ 803bef0 b8e740f2 3d202bf0 66f80128 9ed1012c  ..@.= +.f..(...,
+ 803bf00 22d82b6a 13f4c00f 98d0f1ee 047af4ee  ".+j.........z..
+ 803bf10 e78af1ee 10fa91dd b4eee78a f1ee10fa  ................
+ 803bf20 8cdd78ee e78af4ee 678af1ee 10fac8bf  ..x.....g.......
+ 803bf30 f0ee678a 38ee688a b4ee678a f1ee10fa  ..g.8.h...g.....
+ 803bf40 48bfb0ee 678a79e7 0b2c7ff4 77af022f  H...g.y..,..w../
+ 803bf50 8de700bf 50e70020 88850241 4cc84341  ....P.. ...AL.CA
+ 803bf60 68bf0308 00000000 8885823f 97ada93f  h..........?...?
+ 803bf70 a7d5d03f 88850240 ea262340 4cc84340  ...?...@.&#@L.C@
+
+Disassembly of section .text:
+
+0803be00 <sr_epr_step>:
+ 803be00:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+ 803be02:	4d54      	ldr	r5, [pc, #336]	@ (803bf54 <sr_epr_step+0x154>)
+ 803be04:	ed2d 8b02 	vpush	{d8}
+ 803be08:	f002 fb9e 	bl	803e548 <depth.0+0x25e0>
+ 803be0c:	f8d5 71bc 	ldr.w	r7, [r5, #444]	@ 0x1bc
+ 803be10:	1e7b      	subs	r3, r7, #1
+ 803be12:	2b01      	cmp	r3, #1
+ 803be14:	d81b      	bhi.n	803be4e <sr_epr_step+0x4e>
+ 803be16:	f240 200d 	movw	r0, #525	@ 0x20d
+ 803be1a:	f02b f8d4 	bl	8066fc6 <sr_chain_epr+0x28a7d>
+ 803be1e:	f205 463c 	addw	r6, r5, #1084	@ 0x43c
+ 803be22:	2802      	cmp	r0, #2
+ 803be24:	edd5 8aab 	vldr	s17, [r5, #684]	@ 0x2ac
+ 803be28:	ed96 8a00 	vldr	s16, [r6]
+ 803be2c:	4604      	mov	r4, r0
+ 803be2e:	d160      	bne.n	803bef2 <sr_epr_step+0xf2>
+ 803be30:	2f02      	cmp	r7, #2
+ 803be32:	d00f      	beq.n	803be54 <sr_epr_step+0x54>
+ 803be34:	f240 203d 	movw	r0, #573	@ 0x23d
+ 803be38:	f02b f8c5 	bl	8066fc6 <sr_chain_epr+0x28a7d>
+ 803be3c:	edd6 7a00 	vldr	s15, [r6]
+ 803be40:	eef4 7ac8 	vcmpe.f32	s15, s16
+ 803be44:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803be48:	dd01      	ble.n	803be4e <sr_epr_step+0x4e>
+ 803be4a:	ed86 8a00 	vstr	s16, [r6]
+ 803be4e:	ecbd 8b02 	vpop	{d8}
+ 803be52:	bdf8      	pop	{r3, r4, r5, r6, r7, pc}
+ 803be54:	f8d5 4104 	ldr.w	r4, [r5, #260]	@ 0x104
+ 803be58:	f240 203b 	movw	r0, #571	@ 0x23b
+ 803be5c:	f02b f8b3 	bl	8066fc6 <sr_chain_epr+0x28a7d>
+ 803be60:	2c00      	cmp	r4, #0
+ 803be62:	db08      	blt.n	803be76 <sr_epr_step+0x76>
+ 803be64:	f240 203d 	movw	r0, #573	@ 0x23d
+ 803be68:	f02b f8ad 	bl	8066fc6 <sr_chain_epr+0x28a7d>
+ 803be6c:	2801      	cmp	r0, #1
+ 803be6e:	d1e5      	bne.n	803be3c <sr_epr_step+0x3c>
+ 803be70:	f8d5 3194 	ldr.w	r3, [r5, #404]	@ 0x194
+ 803be74:	e046      	b.n	803bf04 <sr_epr_step+0x104>
+ 803be76:	07a3      	lsls	r3, r4, #30
+ 803be78:	d0f4      	beq.n	803be64 <sr_epr_step+0x64>
+ 803be7a:	1c44      	adds	r4, r0, #1
+ 803be7c:	2c00      	cmp	r4, #0
+ 803be7e:	ddf1      	ble.n	803be64 <sr_epr_step+0x64>
+ 803be80:	2c03      	cmp	r4, #3
+ 803be82:	dcef      	bgt.n	803be64 <sr_epr_step+0x64>
+ 803be84:	f240 203a 	movw	r0, #570	@ 0x23a
+ 803be88:	f02b f89d 	bl	8066fc6 <sr_chain_epr+0x28a7d>
+ 803be8c:	2800      	cmp	r0, #0
+ 803be8e:	d1e9      	bne.n	803be64 <sr_epr_step+0x64>
+ 803be90:	eddf 7a31 	vldr	s15, [pc, #196]	@ 803bf58 <sr_epr_step+0x158>
+ 803be94:	eef4 8ae7 	vcmpe.f32	s17, s15
+ 803be98:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803be9c:	d408      	bmi.n	803beb0 <sr_epr_step+0xb0>
+ 803be9e:	eddf 7a2f 	vldr	s15, [pc, #188]	@ 803bf5c <sr_epr_step+0x15c>
+ 803bea2:	eef4 8ae7 	vcmpe.f32	s17, s15
+ 803bea6:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803beaa:	bf4c      	ite	mi
+ 803beac:	2001      	movmi	r0, #1
+ 803beae:	2002      	movpl	r0, #2
+ 803beb0:	2c01      	cmp	r4, #1
+ 803beb2:	bfd4      	ite	le
+ 803beb4:	2400      	movle	r4, #0
+ 803beb6:	2401      	movgt	r4, #1
+ 803beb8:	4b29      	ldr	r3, [pc, #164]	@ (803bf60 <sr_epr_step+0x160>)
+ 803beba:	eb04 0444 	add.w	r4, r4, r4, lsl #1
+ 803bebe:	4404      	add	r4, r0
+ 803bec0:	eb03 0384 	add.w	r3, r3, r4, lsl #2
+ 803bec4:	eeb1 8a00 	vmov.f32	s16, #16	@ 0x40800000  4.0
+ 803bec8:	edd3 7a00 	vldr	s15, [r3]
+ 803becc:	ee38 8ac8 	vsub.f32	s16, s17, s16
+ 803bed0:	eef4 7ac8 	vcmpe.f32	s15, s16
+ 803bed4:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803bed8:	bfd8      	it	le
+ 803beda:	eeb0 8a67 	vmovle.f32	s16, s15
+ 803bede:	eeb5 8ac0 	vcmpe.f32	s16, #0.0
+ 803bee2:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803bee6:	bfd8      	it	le
+ 803bee8:	ed9f 8a1e 	vldrle	s16, [pc, #120]	@ 803bf64 <sr_epr_step+0x164>
+ 803beec:	ee38 8ac8 	vsub.f32	s16, s17, s16
+ 803bef0:	e7b8      	b.n	803be64 <sr_epr_step+0x64>
+ 803bef2:	f240 203d 	movw	r0, #573	@ 0x23d
+ 803bef6:	f02b f866 	bl	8066fc6 <sr_chain_epr+0x28a7d>
+ 803befa:	2801      	cmp	r0, #1
+ 803befc:	d19e      	bne.n	803be3c <sr_epr_step+0x3c>
+ 803befe:	2c01      	cmp	r4, #1
+ 803bf00:	d822      	bhi.n	803bf48 <sr_epr_step+0x148>
+ 803bf02:	6a2b      	ldr	r3, [r5, #32]
+ 803bf04:	f413 0fc0 	tst.w	r3, #6291456	@ 0x600000
+ 803bf08:	d098      	beq.n	803be3c <sr_epr_step+0x3c>
+ 803bf0a:	eef1 7a04 	vmov.f32	s15, #20	@ 0x40a00000  5.0
+ 803bf0e:	eef4 8ae7 	vcmpe.f32	s17, s15
+ 803bf12:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803bf16:	dd91      	ble.n	803be3c <sr_epr_step+0x3c>
+ 803bf18:	eeb4 8ae7 	vcmpe.f32	s16, s15
+ 803bf1c:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803bf20:	dd8c      	ble.n	803be3c <sr_epr_step+0x3c>
+ 803bf22:	ee78 8ae7 	vsub.f32	s17, s17, s15
+ 803bf26:	eef4 8a67 	vcmp.f32	s17, s15
+ 803bf2a:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803bf2e:	bfc8      	it	gt
+ 803bf30:	eef0 8a67 	vmovgt.f32	s17, s15
+ 803bf34:	ee38 8a68 	vsub.f32	s16, s16, s17
+ 803bf38:	eeb4 8a67 	vcmp.f32	s16, s15
+ 803bf3c:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803bf40:	bf48      	it	mi
+ 803bf42:	eeb0 8a67 	vmovmi.f32	s16, s15
+ 803bf46:	e779      	b.n	803be3c <sr_epr_step+0x3c>
+ 803bf48:	2c0b      	cmp	r4, #11
+ 803bf4a:	f47f af77 	bne.w	803be3c <sr_epr_step+0x3c>
+ 803bf4e:	2f02      	cmp	r7, #2
+ 803bf50:	e78d      	b.n	803be6e <sr_epr_step+0x6e>
+ 803bf52:	bf00      	nop
+ 803bf54:	2000e750 	.word	0x2000e750
+ 803bf58:	41028588 	.word	0x41028588
+ 803bf5c:	4143c84c 	.word	0x4143c84c
+ 803bf60:	0803bf68 	.word	0x0803bf68
+ 803bf64:	00000000 	.word	0x00000000
+
+0803bf68 <depth.0>:
+ 803bf68:	3f828588 3fa9ad97 3fd0d5a7 40028588     ...?...?...?...@
+ 803bf78:	402326ea 4043c84c                       .&#@L.C@

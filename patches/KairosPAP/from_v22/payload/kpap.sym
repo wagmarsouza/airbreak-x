@@ -1,0 +1,6 @@
+0803bd00 T kp_epr_step
+0803f400 t smoothstep
+0803f43c T kp_pressure_final
+0803fa68 T kp_menu_hook
+0803fa90 t table.0
+0805fb55 A kp_chain

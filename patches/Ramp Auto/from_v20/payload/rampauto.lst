@@ -1,0 +1,169 @@
+
+rampauto.elf:     file format elf32-littlearm
+
+Contents of section .text:
+ 80fce28 f8b5bdf7 13fc68bb 514bd3f8 bc61092e  ......h.QK...a..
+ 80fce38 02d0321f 022a25d8 d3eda37a 196a1f68  ..2..*%....z.j.h
+ 80fce48 d3f87c22 fdeee77a 17ee905a 002945d0  ..|"...z...Z.)E.
+ 80fce58 7c1a40f2 135c6445 15d90021 032dc3e9  |.@..\dE...!.-..
+ 80fce68 7911c3f8 041150dd 39464ff0 0042092e  y.....P.9FO..B..
+ 80fce78 d3f8e451 1962c3f8 7c2248d0 1e2dd4bf  ...Q.b..|"H..-..
+ 80fce88 00200120 f8bd002a 36db032d efddd3f8  . . ...*6..-....
+ 80fce98 04118db2 9208e5b1 b4eb050e 4cbf2c1b  ............L.,.
+ 80fcea8 7446b5eb c40f4fea 114ca2eb 11411adb  tF....O..L...A..
+ 80fceb8 0029b4bf aceb0202 0a46bceb 820f12db  .).......F......
+ 80fcec8 d3f8e421 0132c3f8 e42105eb ae040ceb  ...!.2...!......
+ 80fced8 a10244ea 0244c3f8 0441c5e7 002a0bdb  ..D..D...A...*..
+ 80fcee8 032dc1dc c3e7d3f8 e8210132 052ac3f8  .-.......!.2.*..
+ 80fcef8 e821eadd 0022e6e7 002d01dd 2a44b6e7  .!..."...-..*D..
+ 80fcf08 0335b4da 22f00042 b1e70a46 afe71949  .5.."..B...F...I
+ 80fcf18 d1f87842 022c02dc 0122da62 b2e7d3f8  ..xB.,...".b....
+ 80fcf28 e021012a aed093ed d57ad3ed 8f7a77ee  .!.*.....z...zw.
+ 80fcf38 c77a9fed 117a67ee 877a1e2d fdeee77a  .z...zg..z.-...z
+ 80fcf48 17ee902a 02dc0d68 954207dc 01259442  ...*...h.B...%.B
+ 80fcf58 c3f8e051 96ddc1f8 782293e7 d3f8f820  ...Q....x"..... 
+ 80fcf68 012a1cbf d3f84022 c3f85423 8ae700bf  .*....@"..T#....
+ 80fcf78 50e70020 80770120 0080bb45 4ff0ff31  P.. .w. ...EO..1
+ 80fcf88 01602c21 0903e039 704700bf           .`,!...9pG..    
+
+Disassembly of section .text:
+
+080fce28 <ra_onset_hook>:
+ 80fce28:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+ 80fce2a:	f7bd fc13 	bl	80ba654 <fw_stable_breathing-0x1>
+ 80fce2e:	bb68      	cbnz	r0, 80fce8c <ra_onset_hook+0x64>
+ 80fce30:	4b51      	ldr	r3, [pc, #324]	@ (80fcf78 <ra_onset_hook+0x150>)
+ 80fce32:	f8d3 61bc 	ldr.w	r6, [r3, #444]	@ 0x1bc
+ 80fce36:	2e09      	cmp	r6, #9
+ 80fce38:	d002      	beq.n	80fce40 <ra_onset_hook+0x18>
+ 80fce3a:	1f32      	subs	r2, r6, #4
+ 80fce3c:	2a02      	cmp	r2, #2
+ 80fce3e:	d825      	bhi.n	80fce8c <ra_onset_hook+0x64>
+ 80fce40:	edd3 7aa3 	vldr	s15, [r3, #652]	@ 0x28c
+ 80fce44:	6a19      	ldr	r1, [r3, #32]
+ 80fce46:	681f      	ldr	r7, [r3, #0]
+ 80fce48:	f8d3 227c 	ldr.w	r2, [r3, #636]	@ 0x27c
+ 80fce4c:	eefd 7ae7 	vcvt.s32.f32	s15, s15
+ 80fce50:	ee17 5a90 	vmov	r5, s15
+ 80fce54:	2900      	cmp	r1, #0
+ 80fce56:	d045      	beq.n	80fcee4 <ra_onset_hook+0xbc>
+ 80fce58:	1a7c      	subs	r4, r7, r1
+ 80fce5a:	f240 5c13 	movw	ip, #1299	@ 0x513
+ 80fce5e:	4564      	cmp	r4, ip
+ 80fce60:	d915      	bls.n	80fce8e <ra_onset_hook+0x66>
+ 80fce62:	2100      	movs	r1, #0
+ 80fce64:	2d03      	cmp	r5, #3
+ 80fce66:	e9c3 1179 	strd	r1, r1, [r3, #484]	@ 0x1e4
+ 80fce6a:	f8c3 1104 	str.w	r1, [r3, #260]	@ 0x104
+ 80fce6e:	dd50      	ble.n	80fcf12 <ra_onset_hook+0xea>
+ 80fce70:	4639      	mov	r1, r7
+ 80fce72:	f04f 4200 	mov.w	r2, #2147483648	@ 0x80000000
+ 80fce76:	2e09      	cmp	r6, #9
+ 80fce78:	f8d3 51e4 	ldr.w	r5, [r3, #484]	@ 0x1e4
+ 80fce7c:	6219      	str	r1, [r3, #32]
+ 80fce7e:	f8c3 227c 	str.w	r2, [r3, #636]	@ 0x27c
+ 80fce82:	d048      	beq.n	80fcf16 <ra_onset_hook+0xee>
+ 80fce84:	2d1e      	cmp	r5, #30
+ 80fce86:	bfd4      	ite	le
+ 80fce88:	2000      	movle	r0, #0
+ 80fce8a:	2001      	movgt	r0, #1
+ 80fce8c:	bdf8      	pop	{r3, r4, r5, r6, r7, pc}
+ 80fce8e:	2a00      	cmp	r2, #0
+ 80fce90:	db36      	blt.n	80fcf00 <ra_onset_hook+0xd8>
+ 80fce92:	2d03      	cmp	r5, #3
+ 80fce94:	ddef      	ble.n	80fce76 <ra_onset_hook+0x4e>
+ 80fce96:	f8d3 1104 	ldr.w	r1, [r3, #260]	@ 0x104
+ 80fce9a:	b28d      	uxth	r5, r1
+ 80fce9c:	0892      	lsrs	r2, r2, #2
+ 80fce9e:	b1e5      	cbz	r5, 80fceda <ra_onset_hook+0xb2>
+ 80fcea0:	ebb4 0e05 	subs.w	lr, r4, r5
+ 80fcea4:	bf4c      	ite	mi
+ 80fcea6:	1b2c      	submi	r4, r5, r4
+ 80fcea8:	4674      	movpl	r4, lr
+ 80fceaa:	ebb5 0fc4 	cmp.w	r5, r4, lsl #3
+ 80fceae:	ea4f 4c11 	mov.w	ip, r1, lsr #16
+ 80fceb2:	eba2 4111 	sub.w	r1, r2, r1, lsr #16
+ 80fceb6:	db1a      	blt.n	80fceee <ra_onset_hook+0xc6>
+ 80fceb8:	2900      	cmp	r1, #0
+ 80fceba:	bfb4      	ite	lt
+ 80fcebc:	ebac 0202 	sublt.w	r2, ip, r2
+ 80fcec0:	460a      	movge	r2, r1
+ 80fcec2:	ebbc 0f82 	cmp.w	ip, r2, lsl #2
+ 80fcec6:	db12      	blt.n	80fceee <ra_onset_hook+0xc6>
+ 80fcec8:	f8d3 21e4 	ldr.w	r2, [r3, #484]	@ 0x1e4
+ 80fcecc:	3201      	adds	r2, #1
+ 80fcece:	f8c3 21e4 	str.w	r2, [r3, #484]	@ 0x1e4
+ 80fced2:	eb05 04ae 	add.w	r4, r5, lr, asr #2
+ 80fced6:	eb0c 02a1 	add.w	r2, ip, r1, asr #2
+ 80fceda:	ea44 4402 	orr.w	r4, r4, r2, lsl #16
+ 80fcede:	f8c3 4104 	str.w	r4, [r3, #260]	@ 0x104
+ 80fcee2:	e7c5      	b.n	80fce70 <ra_onset_hook+0x48>
+ 80fcee4:	2a00      	cmp	r2, #0
+ 80fcee6:	db0b      	blt.n	80fcf00 <ra_onset_hook+0xd8>
+ 80fcee8:	2d03      	cmp	r5, #3
+ 80fceea:	dcc1      	bgt.n	80fce70 <ra_onset_hook+0x48>
+ 80fceec:	e7c3      	b.n	80fce76 <ra_onset_hook+0x4e>
+ 80fceee:	f8d3 21e8 	ldr.w	r2, [r3, #488]	@ 0x1e8
+ 80fcef2:	3201      	adds	r2, #1
+ 80fcef4:	2a05      	cmp	r2, #5
+ 80fcef6:	f8c3 21e8 	str.w	r2, [r3, #488]	@ 0x1e8
+ 80fcefa:	ddea      	ble.n	80fced2 <ra_onset_hook+0xaa>
+ 80fcefc:	2200      	movs	r2, #0
+ 80fcefe:	e7e6      	b.n	80fcece <ra_onset_hook+0xa6>
+ 80fcf00:	2d00      	cmp	r5, #0
+ 80fcf02:	dd01      	ble.n	80fcf08 <ra_onset_hook+0xe0>
+ 80fcf04:	442a      	add	r2, r5
+ 80fcf06:	e7b6      	b.n	80fce76 <ra_onset_hook+0x4e>
+ 80fcf08:	3503      	adds	r5, #3
+ 80fcf0a:	dab4      	bge.n	80fce76 <ra_onset_hook+0x4e>
+ 80fcf0c:	f022 4200 	bic.w	r2, r2, #2147483648	@ 0x80000000
+ 80fcf10:	e7b1      	b.n	80fce76 <ra_onset_hook+0x4e>
+ 80fcf12:	460a      	mov	r2, r1
+ 80fcf14:	e7af      	b.n	80fce76 <ra_onset_hook+0x4e>
+ 80fcf16:	4919      	ldr	r1, [pc, #100]	@ (80fcf7c <ra_onset_hook+0x154>)
+ 80fcf18:	f8d1 4278 	ldr.w	r4, [r1, #632]	@ 0x278
+ 80fcf1c:	2c02      	cmp	r4, #2
+ 80fcf1e:	dc02      	bgt.n	80fcf26 <ra_onset_hook+0xfe>
+ 80fcf20:	2201      	movs	r2, #1
+ 80fcf22:	62da      	str	r2, [r3, #44]	@ 0x2c
+ 80fcf24:	e7b2      	b.n	80fce8c <ra_onset_hook+0x64>
+ 80fcf26:	f8d3 21e0 	ldr.w	r2, [r3, #480]	@ 0x1e0
+ 80fcf2a:	2a01      	cmp	r2, #1
+ 80fcf2c:	d0ae      	beq.n	80fce8c <ra_onset_hook+0x64>
+ 80fcf2e:	ed93 7ad5 	vldr	s14, [r3, #852]	@ 0x354
+ 80fcf32:	edd3 7a8f 	vldr	s15, [r3, #572]	@ 0x23c
+ 80fcf36:	ee77 7ac7 	vsub.f32	s15, s15, s14
+ 80fcf3a:	ed9f 7a11 	vldr	s14, [pc, #68]	@ 80fcf80 <ra_onset_hook+0x158>
+ 80fcf3e:	ee67 7a87 	vmul.f32	s15, s15, s14
+ 80fcf42:	2d1e      	cmp	r5, #30
+ 80fcf44:	eefd 7ae7 	vcvt.s32.f32	s15, s15
+ 80fcf48:	ee17 2a90 	vmov	r2, s15
+ 80fcf4c:	dc02      	bgt.n	80fcf54 <ra_onset_hook+0x12c>
+ 80fcf4e:	680d      	ldr	r5, [r1, #0]
+ 80fcf50:	4295      	cmp	r5, r2
+ 80fcf52:	dc07      	bgt.n	80fcf64 <ra_onset_hook+0x13c>
+ 80fcf54:	2501      	movs	r5, #1
+ 80fcf56:	4294      	cmp	r4, r2
+ 80fcf58:	f8c3 51e0 	str.w	r5, [r3, #480]	@ 0x1e0
+ 80fcf5c:	dd96      	ble.n	80fce8c <ra_onset_hook+0x64>
+ 80fcf5e:	f8c1 2278 	str.w	r2, [r1, #632]	@ 0x278
+ 80fcf62:	e793      	b.n	80fce8c <ra_onset_hook+0x64>
+ 80fcf64:	f8d3 20f8 	ldr.w	r2, [r3, #248]	@ 0xf8
+ 80fcf68:	2a01      	cmp	r2, #1
+ 80fcf6a:	bf1c      	itt	ne
+ 80fcf6c:	f8d3 2240 	ldrne.w	r2, [r3, #576]	@ 0x240
+ 80fcf70:	f8c3 2354 	strne.w	r2, [r3, #852]	@ 0x354
+ 80fcf74:	e78a      	b.n	80fce8c <ra_onset_hook+0x64>
+ 80fcf76:	bf00      	nop
+ 80fcf78:	2000e750 	.word	0x2000e750
+ 80fcf7c:	20017780 	.word	0x20017780
+ 80fcf80:	45bb8000 	.word	0x45bb8000
+
+080fcf84 <ra_settings_auto>:
+ 80fcf84:	f04f 31ff 	mov.w	r1, #4294967295
+ 80fcf88:	6001      	str	r1, [r0, #0]
+ 80fcf8a:	212c      	movs	r1, #44	@ 0x2c
+ 80fcf8c:	0309      	lsls	r1, r1, #12
+ 80fcf8e:	39e0      	subs	r1, #224	@ 0xe0
+ 80fcf90:	4770      	bx	lr
+ 80fcf92:	bf00      	nop

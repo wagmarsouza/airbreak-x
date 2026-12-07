@@ -1,0 +1,20 @@
+
+al_base_ASV.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0803af00 <al_lang_allowed>:
+ 803af00:	b508      	push	{r3, lr}
+ 803af02:	f02c f84c 	bl	8066f9e <al_lang_mask+0x2c08e>
+ 803af06:	f440 70d7 	orr.w	r0, r0, #430	@ 0x1ae
+ 803af0a:	f040 0001 	orr.w	r0, r0, #1
+ 803af0e:	bd08      	pop	{r3, pc}
+
+0803af10 <al_lang_mask>:
+ 803af10:	b508      	push	{r3, lr}
+ 803af12:	6c0b      	ldr	r3, [r1, #64]	@ 0x40
+ 803af14:	4798      	blx	r3
+ 803af16:	f440 70d7 	orr.w	r0, r0, #430	@ 0x1ae
+ 803af1a:	f040 0001 	orr.w	r0, r0, #1
+ 803af1e:	bd08      	pop	{r3, pc}

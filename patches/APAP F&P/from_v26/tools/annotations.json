@@ -1,0 +1,146 @@
+{
+ "name": "Mode APAP F&P for SX567-0401 ASV (v26 -> v27)",
+ "description": "Adds Mode APAP F&P: one more entry on the page of the Mode setting; inside the machine it is Mode AutoSet plus a stored flag. In that mode the pressure response of the AutoSet is replaced by rules measured on recordings of a Fisher & Paykel SleepStyle+ Auto, and the row 'Response' of the Comfort block gives place to a row 'SensAwake' (On / Off): when breathing looks awake the pressure goes down to the Start Pressure and comes back with the next respiratory event. The Mode page is shown in a new order (AutoSet for Her after AutoSet, APAP F&P after APAP). Every other mode is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). On this input (which has the KairosPAP and APAP Lowenstein packages) the Mode option 'APAP' is named 'APAP Löw' and the KPAP comfort layer also works in Mode APAP and Mode AutoSet for Her. Input: the v26 ASV image (v25 + Mode PCV).",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v26_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v27_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "var_rcf_descriptor",
+   "address": "0x08005C4C",
+   "length": 28,
+   "kind": "data",
+   "title": "Numeric variable RCF (id 0x0098) descriptor: reclaimed Reminder variable -> the APAP F&P flag, 0 to 1, default 0, no name and no row"
+  },
+  {
+   "id": "var_rcm_descriptor",
+   "address": "0x08005C68",
+   "length": 28,
+   "kind": "data",
+   "title": "Numeric variable RCM (id 0x0099) descriptor: reclaimed Reminder variable -> \"SensAwake\", 0 (Off) to 1 (On), default 1"
+  },
+  {
+   "id": "mode_option_count",
+   "address": "0x0800858D",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable MOP (Mode, id 0x020D) descriptor: number of options 13 -> 14"
+  },
+  {
+   "id": "mode_option_strings",
+   "address": "0x08008594",
+   "length": 2,
+   "kind": "data",
+   "title": "MOP descriptor: string of the first option 29460 -> 28564 (14 consecutive new records)"
+  },
+  {
+   "id": "new_strings",
+   "address": "0x0803BE00",
+   "length": 125,
+   "kind": "data",
+   "title": "New string record in erased configuration-block flash: id 28532 \"SensAwake\"; index arrays, raw pointers and texts of the new strings (\"SensAwake\", \"APAP Löw\", \"APAP F&P\")"
+  },
+  {
+   "id": "mode_option_records",
+   "address": "0x0803BF00",
+   "length": 112,
+   "kind": "data",
+   "title": "String records 28564 to 28577, the options of Mode in the order of the stored values: copies of the 13 records in use (option 2 with the new text \"APAP Löw\") and \"APAP F&P\""
+  },
+  {
+   "id": "payload_code",
+   "address": "0x0803BF80",
+   "length": 5576,
+   "kind": "payload",
+   "title": "Injected code (apapfp.c, kpap_modes.c): Mode page option and order, SensAwake row, pressure response, KPAP in two more modes, in factory-erased flash of the configuration block",
+   "file": "payload/apapfp_code.bin"
+  },
+  {
+   "id": "list_capacity",
+   "address": "0x08061FBA",
+   "length": 1,
+   "kind": "code",
+   "title": "Clinical Settings list capacity 86 -> 87 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_mode",
+   "address": "0x08062058",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that creates the Mode row, bl 0x0803EC38 (the hook of the Mode PCV package) -> bl fp_hook_mode"
+  },
+  {
+   "id": "hook_response",
+   "address": "0x08062442",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the Response row, bl scrollbar_add_item -> bl fp_hook_response"
+  },
+  {
+   "id": "hook_start",
+   "address": "0x080624C4",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the Start Pressure row of the AutoSet, bl scrollbar_add_item -> bl fp_hook_start"
+  },
+  {
+   "id": "kpap_registry_mask",
+   "address": "0x080637D2",
+   "length": 4,
+   "kind": "data",
+   "title": "airbreak custom-menu registry, record of the KPAP row (variable 0x023D): mode mask 0x00000003 (CPAP, AutoSet) -> 0x00000807 (also APAP and AutoSet for Her)"
+  },
+  {
+   "id": "menu_registry_record",
+   "address": "0x080637F6",
+   "length": 8,
+   "kind": "data",
+   "title": "airbreak custom-menu registry: one record {container 0x7F, numeric, variable 0x0099, mode mask 0x00000002 = AutoSet} in place of the terminator"
+  },
+  {
+   "id": "step_epr_record",
+   "address": "0x080F886C",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the expiratory relief (EPR) module: pass routine 0x0803BA81 (lw_epr_record, APAP Lowenstein package) -> km_epr_step, which calls it first and then lowers the expiratory pressure the SD card records while KPAP gives relief in Mode APAP or AutoSet for Her"
+  },
+  {
+   "id": "step_sum",
+   "address": "0x080F88B4",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the AutoSet module that sums the components: step routine 0x080B9C55 -> fp_sum_step"
+  },
+  {
+   "id": "step_flat",
+   "address": "0x080F8B18",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the AutoSet flow-limitation (flattening) module: step routine 0x0803E001 (APAP Lowenstein package) -> fp_flat_step"
+  },
+  {
+   "id": "step_apnea",
+   "address": "0x080F8D58",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the AutoSet apnea module: step routine 0x0803BA65 (APAP Lowenstein package) -> fp_apnea_step"
+  },
+  {
+   "id": "step_snore",
+   "address": "0x080F92B0",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the AutoSet snore module: step routine 0x0803BA01 (APAP Lowenstein package) -> fp_snore_step"
+  },
+  {
+   "id": "step_final",
+   "address": "0x080F93D0",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the module that forms the final pressure command: step routine 0x0803F43D (kp_pressure_final, KairosPAP package) -> km_pressure_final"
+  }
+ ]
+}

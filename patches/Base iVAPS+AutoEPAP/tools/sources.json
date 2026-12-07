@@ -1,0 +1,59 @@
+{
+ "name": "Base iVAPS+AutoEPAP (SX567-0401): stock image -> base images",
+ "description": "Turns the stock SX567-0401 image used by this project into the two base images (ASV and AutoSet For Her variants) that the Full iVAPS+AutoEPAP patch takes as input. The base images are the product of the m-kozlowski/airbreak-plus patcher applied to an earlier hand-modified image; this patch reproduces them byte for byte.",
+ "stock": "C:/Users/USER/Projetos/S10-401-iVAPS/Binários Base/S10-ASV-SX567-0401_All.bin",
+ "models": {
+  "ASV": {
+   "base": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "parent": "C:/Users/USER/Projetos/Patch_S10/MOD-S10-ASV-safev2-permode-ramp-SX567-0401.bin",
+   "attribution": "C:/Users/USER/AppData/Local/Temp/claude/8cb54485e0ad9c08/4d04d43a-2fba-4d75-8024-fa06aa37f3de/scratchpad/p0/out/a_sel_asv.json"
+  },
+  "ForHer": {
+   "base": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "parent": "C:/Users/USER/Projetos/Patch_S10/MOD-S10-Autoset-ForHer-safev2-permode-SX567-0401.bin",
+   "attribution": "C:/Users/USER/AppData/Local/Temp/claude/8cb54485e0ad9c08/4d04d43a-2fba-4d75-8024-fa06aa37f3de/scratchpad/p0/out/a_sel_fh.json"
+  }
+ },
+ "option_descriptions": {
+  "patch-font-repack": "Reclaim flash space by sharing identical font bitmaps.",
+  "patch-extra-modes": "Add all modes.",
+  "patch-unlock-uilimits": "Unlock higher UI limits.",
+  "patch-unlock-options": "Unlock additional enum option masks.",
+  "patch-gui-config": "Enable all editable options in the settings menu.",
+  "patch-ivaps-settings": "Restore iVAPS clinical settings.",
+  "patch-asv-ps-range": "Unlock ASV/ASVAuto pressure constraints.",
+  "patch-ivaps-ps-range": "Unlock iVAPS AutoEPAP pressure support constraints.",
+  "patch-integrity-check": "Bypass firmware integrity checks.",
+  "patch-bypass-psuid": "Bypass Power Supply check at start-up.",
+  "patch-unlock-languages": "Unlock all built-in languages.",
+  "patch-language-fonts": "Select GUI fonts for the active language.",
+  "patch-font-ua": "Add Ukrainian glyphs to the standard GUI font.",
+  "patch-therapy-screen": "Enable additional therapy-screen information.",
+  "patch-defaults": "Change firmware defaults.",
+  "patch-fw-backlight": "Improve backlight adaptation to ambient light.",
+  "patch-keep-backlight": "Toggle screen keep-awake by holding the encoder.",
+  "patch-header-clock": "Add a clock to the Home and therapy-screen headers.",
+  "patch-target-rh": "Set target RH (default: 85%, y: 85%, n: disabled); custom settings adds a 70-100% menu control.",
+  "patch-custom-palette": "Patch the custom color palette.",
+  "patch-past-date": "Allow setting past date in the menu and over UART.",
+  "patch-motor-nagscreen": "Remove the \"Motor life exceeded\" nag screen.",
+  "patch-fw-common-code": "Inject the shared therapy payload library.",
+  "patch-fw-graph": "Add the therapy pressure graph.",
+  "patch-graph-keep-screen-on": "Keep the screen awake during therapy while Monitoring is enabled.",
+  "patch-fw-squarewave": "Add squarewave pressure shaping.",
+  "patch-fall-time": "Add adjustable stock S/ST/T/PAC/iVAPS fall time.",
+  "patch-st-ibr": "Add adaptive backup-rate control in ST.",
+  "patch-autoepap": "Add adaptive EPAP control in iVAPS.",
+  "patch-fw-asv-wrapper": "Add ASV backup-rate runtime control.",
+  "patch-fw-vauto-wrapper": "Add custom VAuto pressure shaping.",
+  "patch-custom-settings": "Add persistent controls to the clinical menu.",
+  "patch-uart-stream-schema": "Report live-stream layouts and custom-settings metadata over UART.",
+  "patch-fw-vidspoof": "Set VID from therapy mode, using a regional variant where known.",
+  "patch-edf-merge": "Merge the universal EDF signal superset into CCX.",
+  "patch-expand-heap": "Expand runtime heap by about 13.5 KiB on SX567 firmware.",
+  "patch-blx-dump": "Add bootloader support for firmware dumps over UART.",
+  "patch-fw-lcd": "Add the universal ILI9325/ILI9328 LCD driver.",
+  "patch-mop-callback-dispatcher": "Install the mode-change callback dispatcher and its handler table.",
+  "patch-variable-callbacks": "Extend the variable callback table for payload handlers."
+ }
+}

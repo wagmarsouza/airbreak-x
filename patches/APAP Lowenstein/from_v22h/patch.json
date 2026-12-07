@@ -1,0 +1,261 @@
+{
+ "format": "s10-patch-1",
+ "name": "APAP Löwenstein for SX567-0401 ASV (v22h -> v24)",
+ "description": "Gives Mode APAP (the copy of AutoSet in these images; it keeps its name) the behaviour of a Löwenstein APAP. Only in that mode: the pressure response to apneas, hypopneas, snoring and flow limitation follows the step tables read from the Löwenstein P28 firmware, with the two variants std and dyn (new row 'APAP'); EPR is replaced by the softPAP expiratory relief (new rows 'softPAP' On / Off and 'softPAP Level' 1 to 3, shown while softPAP is On; level 3 also raises the pressure during inspiration, as measured on a prisma 20A); the factory EPR rows are hidden. Every other mode, AutoSet included, is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the v22h ASV image (v22 + Res Run Hours).",
+ "base_address": "0x08000000",
+ "image_size": 1048576,
+ "crc_blocks": [
+  [
+   "0x00000",
+   "0x04000"
+  ],
+  [
+   "0x04000",
+   "0x3C000"
+  ],
+  [
+   "0x40000",
+   "0xC0000"
+  ]
+ ],
+ "models": {
+  "ASV": {
+   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v22h_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight.bin",
+   "input_sha1": "08131c45dc44e6ab4eb1b7a4f9b6507855ca8578",
+   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v24_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight.bin",
+   "output_sha1": "04714e20d4df5f52123cffa52c4f4acef035ad0b"
+  }
+ },
+ "regions": [
+  {
+   "id": "var_rpo_name",
+   "address": "0x080088FA",
+   "length": 2,
+   "kind": "data",
+   "title": "Option variable RPO (id 0x0239) descriptor: name string 222 (empty) -> 29364 (\"APAP\")",
+   "old": "de00",
+   "new": "b472"
+  },
+  {
+   "id": "var_rpo_options",
+   "address": "0x08008904",
+   "length": 2,
+   "kind": "data",
+   "title": "RPO descriptor: option strings base 222 -> 29365 (\"dyn\", \"std\")",
+   "old": "de00",
+   "new": "b572"
+  },
+  {
+   "id": "var_rph_name",
+   "address": "0x0800890E",
+   "length": 2,
+   "kind": "data",
+   "title": "Option variable RPH (id 0x023A) descriptor: name string 222 -> 29367 (\"softPAP\")",
+   "old": "de00",
+   "new": "b772"
+  },
+  {
+   "id": "var_rph_options",
+   "address": "0x08008918",
+   "length": 2,
+   "kind": "data",
+   "title": "RPH descriptor: option strings base 222 -> 29368 (On, Off)",
+   "old": "de00",
+   "new": "b872"
+  },
+  {
+   "id": "var_rpw_name",
+   "address": "0x08008922",
+   "length": 2,
+   "kind": "data",
+   "title": "Option variable RPW (id 0x023B) descriptor: name string 222 -> 29370 (\"softPAP Level\")",
+   "old": "de00",
+   "new": "ba72"
+  },
+  {
+   "id": "var_rpw_count",
+   "address": "0x08008925",
+   "length": 1,
+   "kind": "data",
+   "title": "RPW descriptor: number of options 2 -> 3",
+   "old": "02",
+   "new": "03"
+  },
+  {
+   "id": "var_rpw_mask",
+   "address": "0x08008928",
+   "length": 1,
+   "kind": "data",
+   "title": "RPW descriptor: mask of allowed options 0x03 -> 0x07",
+   "old": "03",
+   "new": "07"
+  },
+  {
+   "id": "var_rpw_options",
+   "address": "0x0800892C",
+   "length": 2,
+   "kind": "data",
+   "title": "RPW descriptor: option strings base 222 -> 29371 (\"1\", \"2\", \"3\")",
+   "old": "de00",
+   "new": "bb72"
+  },
+  {
+   "id": "mode_table_epa",
+   "address": "0x0800AC8E",
+   "length": 1,
+   "kind": "data",
+   "title": "Per-mode visibility table, row EPA (EPR): Mode APAP 1 -> 0",
+   "old": "01",
+   "new": "00"
+  },
+  {
+   "id": "mode_table_epx",
+   "address": "0x0800AC9C",
+   "length": 1,
+   "kind": "data",
+   "title": "Per-mode visibility table, row EPX (Pressure Relief, My Options): Mode APAP 1 -> 0",
+   "old": "01",
+   "new": "00"
+  },
+  {
+   "id": "mode_table_epr",
+   "address": "0x0800ACAA",
+   "length": 1,
+   "kind": "data",
+   "title": "Per-mode visibility table, row EPR (EPR Level): Mode APAP 1 -> 0",
+   "old": "01",
+   "new": "00"
+  },
+  {
+   "id": "mode_table_ept",
+   "address": "0x0800ACB8",
+   "length": 1,
+   "kind": "data",
+   "title": "Per-mode visibility table, row EPT (EPR Type): Mode APAP 1 -> 0",
+   "old": "01",
+   "new": "00"
+  },
+  {
+   "id": "payload_second_area",
+   "address": "0x0803BA00",
+   "length": 676,
+   "kind": "payload",
+   "title": "Injected code (apaplow.c), second area: lw_snore_step, lw_apnea_step and lw_epr_record (the expiratory pressure the SD card records with softPAP), in factory-erased flash of the configuration block",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/apaplow_second_area.bin",
+    "sha1": "e1dcc90a2988bd116a2ee1c3e48ce5bb568cfc7d"
+   }
+  },
+  {
+   "id": "new_strings",
+   "address": "0x0803D800",
+   "length": 514,
+   "kind": "data",
+   "title": "Ten new string records (ids 29364 to 29373), their index arrays, raw pointers and texts, in erased configuration-block flash",
+   "old": {
+    "fill": "ff"
+   },
+   "new": "0400000080d803080300000090d8030803000000a0d8030807000000b0d8030804000000a053010804000000905301080f000000c0d8030801000000d0d8030801000000e0d8030801000000f0d80308ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff94779477947794779477947794770000957795779577957795779577957700009677967796779677967796779677000097779777977797779777977797770000987799779a779b779c779d779e7700009f779f779f779f779f779f779f770000a077a077a077a077a077a077a0770000a177a177a177a177a177a177a1770000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff80d9030885d9030889d903088dd9030895d90308a3d90308b2d90308c0d90308d0d90308ded90308edd90308fcd90308fed9030800da0308ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff415041500064796e0073746400736f667450415000736f6674504150204c6576656c004e697665617520736f667450415000736f66745041502d5374756665004c6976656c6c6f20736f6674504150004e6976656c20736f6674504150004ec3ad76656c20736f667450415000736f66745041502d6e697665617500310032003300"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x0803E000",
+   "length": 2536,
+   "kind": "payload",
+   "title": "Injected code (apaplow.c): menu rows, pressure response and softPAP, in factory-erased flash of the configuration block",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/apaplow_code.bin",
+    "sha1": "d6f7dfbf534d6f516c3a8db2022f32eae510e6cd"
+   }
+  },
+  {
+   "id": "list_capacity",
+   "address": "0x08061FBA",
+   "length": 1,
+   "kind": "code",
+   "title": "Clinical Settings list capacity 81 -> 84 (immediate of movs r2, #n)",
+   "old": "51",
+   "new": "54"
+  },
+  {
+   "id": "hook_mask",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the Mask item, bl roof_menu_hook (Roof 12cmH2O) -> bl lw_hook_mask",
+   "old": "fdf79efb",
+   "new": "d9f7b6fb"
+  },
+  {
+   "id": "hook_epr",
+   "address": "0x08062576",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the EPR item, bl scrollbar_add_item -> bl lw_hook_epr",
+   "old": "02f089fc",
+   "new": "d9f713fb"
+  },
+  {
+   "id": "hook_eprlevel",
+   "address": "0x080625A6",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the EPR Level item, bl scrollbar_add_item -> bl lw_hook_eprlevel",
+   "old": "02f071fc",
+   "new": "d9f709fb"
+  },
+  {
+   "id": "menu_registry_records",
+   "address": "0x080637CE",
+   "length": 24,
+   "kind": "data",
+   "title": "airbreak custom-menu registry: three records {container 0x7F, option item, variable 0x0239 / 0x023A / 0x023B, mode mask 0x00000004 = APAP} in place of the terminator",
+   "old": {
+    "fill": "ff"
+   },
+   "new": "7f003902040000007f003a02040000007f003b0204000000"
+  },
+  {
+   "id": "step_epr",
+   "address": "0x080F886C",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the factory EPR module: step routine, the factory routine 0x080BC081 -> lw_epr_record (which calls lw_epr_step, which calls that routine)",
+   "old": "81c00b08",
+   "new": "81ba0308"
+  },
+  {
+   "id": "step_flat",
+   "address": "0x080F8B18",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the factory flow-limitation response: step routine 0x080B7231 -> lw_flat_step",
+   "old": "31720b08",
+   "new": "01e00308"
+  },
+  {
+   "id": "step_apnea",
+   "address": "0x080F8D58",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the factory apnea response: step routine 0x080B96F5 -> lw_apnea_step",
+   "old": "f5960b08",
+   "new": "65ba0308"
+  },
+  {
+   "id": "step_snore",
+   "address": "0x080F92B0",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the factory snore response: step routine 0x080B2F89 -> lw_snore_step",
+   "old": "892f0b08",
+   "new": "01ba0308"
+  }
+ ]
+}

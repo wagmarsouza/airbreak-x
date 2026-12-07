@@ -1,0 +1,4 @@
+0803fb00 t rh_leave_edit
+0803fb6c t rh_draw_value
+0803fb9c T rh_menu_hook
+08064e8d A rh_chain

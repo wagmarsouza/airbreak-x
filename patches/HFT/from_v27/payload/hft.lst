@@ -1,0 +1,540 @@
+
+hft_v27_ASV.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0803b120 <flow_of>:
+ 803b120:	2863      	cmp	r0, #99	@ 0x63
+ 803b122:	bfc8      	it	gt
+ 803b124:	3864      	subgt	r0, #100	@ 0x64
+ 803b126:	280e      	cmp	r0, #14
+ 803b128:	dc04      	bgt.n	803b134 <flow_of+0x14>
+ 803b12a:	2800      	cmp	r0, #0
+ 803b12c:	bfcc      	ite	gt
+ 803b12e:	200f      	movgt	r0, #15
+ 803b130:	2019      	movle	r0, #25
+ 803b132:	4770      	bx	lr
+ 803b134:	2828      	cmp	r0, #40	@ 0x28
+ 803b136:	bfa8      	it	ge
+ 803b138:	2028      	movge	r0, #40	@ 0x28
+ 803b13a:	4770      	bx	lr
+
+0803b13c <hft_set_commit>:
+ 803b13c:	e92d 41f0 	stmdb	sp!, {r4, r5, r6, r7, r8, lr}
+ 803b140:	4604      	mov	r4, r0
+ 803b142:	f890 8019 	ldrb.w	r8, [r0, #25]
+ 803b146:	209b      	movs	r0, #155	@ 0x9b
+ 803b148:	f02b ff3d 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b14c:	f1b8 0f0e 	cmp.w	r8, #14
+ 803b150:	4606      	mov	r6, r0
+ 803b152:	d130      	bne.n	803b1b6 <hft_set_commit+0x7a>
+ 803b154:	2700      	movs	r7, #0
+ 803b156:	7667      	strb	r7, [r4, #25]
+ 803b158:	4620      	mov	r0, r4
+ 803b15a:	f001 f87f 	bl	803c25c <hft_prev_mode_text+0x1eb>
+ 803b15e:	f884 8019 	strb.w	r8, [r4, #25]
+ 803b162:	4605      	mov	r5, r0
+ 803b164:	4630      	mov	r0, r6
+ 803b166:	f7ff ffdb 	bl	803b120 <flow_of>
+ 803b16a:	f100 0164 	add.w	r1, r0, #100	@ 0x64
+ 803b16e:	209b      	movs	r0, #155	@ 0x9b
+ 803b170:	f02b fe85 	bl	8066e7e <fw_item_text+0x97d>
+ 803b174:	f240 2032 	movw	r0, #562	@ 0x232
+ 803b178:	f02b ff25 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b17c:	b120      	cbz	r0, 803b188 <hft_set_commit+0x4c>
+ 803b17e:	4639      	mov	r1, r7
+ 803b180:	f240 2032 	movw	r0, #562	@ 0x232
+ 803b184:	f02b fe7b 	bl	8066e7e <fw_item_text+0x97d>
+ 803b188:	f44f 7010 	mov.w	r0, #576	@ 0x240
+ 803b18c:	f02b ff1b 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b190:	b120      	cbz	r0, 803b19c <hft_set_commit+0x60>
+ 803b192:	2100      	movs	r1, #0
+ 803b194:	f44f 7010 	mov.w	r0, #576	@ 0x240
+ 803b198:	f02b fe71 	bl	8066e7e <fw_item_text+0x97d>
+ 803b19c:	f240 203d 	movw	r0, #573	@ 0x23d
+ 803b1a0:	f02b ff11 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b1a4:	b120      	cbz	r0, 803b1b0 <hft_set_commit+0x74>
+ 803b1a6:	2100      	movs	r1, #0
+ 803b1a8:	f240 203d 	movw	r0, #573	@ 0x23d
+ 803b1ac:	f02b fe67 	bl	8066e7e <fw_item_text+0x97d>
+ 803b1b0:	4628      	mov	r0, r5
+ 803b1b2:	e8bd 81f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, pc}
+ 803b1b6:	4620      	mov	r0, r4
+ 803b1b8:	f001 f850 	bl	803c25c <hft_prev_mode_text+0x1eb>
+ 803b1bc:	2e63      	cmp	r6, #99	@ 0x63
+ 803b1be:	4605      	mov	r5, r0
+ 803b1c0:	ddf6      	ble.n	803b1b0 <hft_set_commit+0x74>
+ 803b1c2:	4630      	mov	r0, r6
+ 803b1c4:	f7ff ffac 	bl	803b120 <flow_of>
+ 803b1c8:	4601      	mov	r1, r0
+ 803b1ca:	209b      	movs	r0, #155	@ 0x9b
+ 803b1cc:	e7ee      	b.n	803b1ac <hft_set_commit+0x70>
+
+0803b1ce <hft_flow_text>:
+ 803b1ce:	b538      	push	{r3, r4, r5, lr}
+ 803b1d0:	6985      	ldr	r5, [r0, #24]
+ 803b1d2:	2d73      	cmp	r5, #115	@ 0x73
+ 803b1d4:	bfb8      	it	lt
+ 803b1d6:	2573      	movlt	r5, #115	@ 0x73
+ 803b1d8:	4604      	mov	r4, r0
+ 803b1da:	f1a5 0364 	sub.w	r3, r5, #100	@ 0x64
+ 803b1de:	6183      	str	r3, [r0, #24]
+ 803b1e0:	f02b f98e 	bl	8066500 <fw_inplace_ctor+0xa3>
+ 803b1e4:	61a5      	str	r5, [r4, #24]
+ 803b1e6:	bd38      	pop	{r3, r4, r5, pc}
+
+0803b1e8 <hft_set_load>:
+ 803b1e8:	b510      	push	{r4, lr}
+ 803b1ea:	4604      	mov	r4, r0
+ 803b1ec:	f000 fefe 	bl	803bfec <hft_flow_vtable+0x894>
+ 803b1f0:	7e63      	ldrb	r3, [r4, #25]
+ 803b1f2:	2b0e      	cmp	r3, #14
+ 803b1f4:	d110      	bne.n	803b218 <hft_set_load+0x30>
+ 803b1f6:	2100      	movs	r1, #0
+ 803b1f8:	f240 200d 	movw	r0, #525	@ 0x20d
+ 803b1fc:	f02b fe3f 	bl	8066e7e <fw_item_text+0x97d>
+ 803b200:	209b      	movs	r0, #155	@ 0x9b
+ 803b202:	f02b fee0 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b206:	f7ff ff8b 	bl	803b120 <flow_of>
+ 803b20a:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+ 803b20e:	f100 0164 	add.w	r1, r0, #100	@ 0x64
+ 803b212:	209b      	movs	r0, #155	@ 0x9b
+ 803b214:	f02b be33 	b.w	8066e7e <fw_item_text+0x97d>
+ 803b218:	b933      	cbnz	r3, 803b228 <hft_set_load+0x40>
+ 803b21a:	209b      	movs	r0, #155	@ 0x9b
+ 803b21c:	f02b fed3 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b220:	2863      	cmp	r0, #99	@ 0x63
+ 803b222:	bfc4      	itt	gt
+ 803b224:	230e      	movgt	r3, #14
+ 803b226:	7663      	strbgt	r3, [r4, #25]
+ 803b228:	bd10      	pop	{r4, pc}
+
+0803b22a <hft_on>:
+ 803b22a:	b508      	push	{r3, lr}
+ 803b22c:	209b      	movs	r0, #155	@ 0x9b
+ 803b22e:	f02b feca 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b232:	2863      	cmp	r0, #99	@ 0x63
+ 803b234:	dd07      	ble.n	803b246 <hft_on+0x1c>
+ 803b236:	f240 200d 	movw	r0, #525	@ 0x20d
+ 803b23a:	f02b fec4 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b23e:	fab0 f080 	clz	r0, r0
+ 803b242:	0940      	lsrs	r0, r0, #5
+ 803b244:	bd08      	pop	{r3, pc}
+ 803b246:	2000      	movs	r0, #0
+ 803b248:	e7fc      	b.n	803b244 <hft_on+0x1a>
+
+0803b24a <hft_header_update_visible>:
+ 803b24a:	b510      	push	{r4, lr}
+ 803b24c:	6804      	ldr	r4, [r0, #0]
+ 803b24e:	f7ff ffec 	bl	803b22a <hft_on>
+ 803b252:	f854 3c04 	ldr.w	r3, [r4, #-4]
+ 803b256:	fab0 f080 	clz	r0, r0
+ 803b25a:	0940      	lsrs	r0, r0, #5
+ 803b25c:	f844 0c04 	str.w	r0, [r4, #-4]
+ 803b260:	1a18      	subs	r0, r3, r0
+ 803b262:	bf18      	it	ne
+ 803b264:	2001      	movne	r0, #1
+ 803b266:	bd10      	pop	{r4, pc}
+
+0803b268 <hft_header_visible>:
+ 803b268:	b508      	push	{r3, lr}
+ 803b26a:	f7ff ffde 	bl	803b22a <hft_on>
+ 803b26e:	fab0 f080 	clz	r0, r0
+ 803b272:	0940      	lsrs	r0, r0, #5
+ 803b274:	bd08      	pop	{r3, pc}
+
+0803b276 <hft_mode_text>:
+ 803b276:	b573      	push	{r0, r1, r4, r5, r6, lr}
+ 803b278:	460c      	mov	r4, r1
+ 803b27a:	4615      	mov	r5, r2
+ 803b27c:	f000 fef8 	bl	803c070 <hft_prev_set_load+0x83>
+ 803b280:	4606      	mov	r6, r0
+ 803b282:	f7ff ffd2 	bl	803b22a <hft_on>
+ 803b286:	b180      	cbz	r0, 803b2aa <hft_mode_text+0x34>
+ 803b288:	f646 53d6 	movw	r3, #28118	@ 0x6dd6
+ 803b28c:	f10d 0006 	add.w	r0, sp, #6
+ 803b290:	f8ad 3006 	strh.w	r3, [sp, #6]
+ 803b294:	3d01      	subs	r5, #1
+ 803b296:	f031 ff02 	bl	806d09e <fw_alert_raise+0x2ca5>
+ 803b29a:	4621      	mov	r1, r4
+ 803b29c:	2300      	movs	r3, #0
+ 803b29e:	42ab      	cmp	r3, r5
+ 803b2a0:	da01      	bge.n	803b2a6 <hft_mode_text+0x30>
+ 803b2a2:	5cc2      	ldrb	r2, [r0, r3]
+ 803b2a4:	b922      	cbnz	r2, 803b2b0 <hft_mode_text+0x3a>
+ 803b2a6:	2300      	movs	r3, #0
+ 803b2a8:	700b      	strb	r3, [r1, #0]
+ 803b2aa:	4630      	mov	r0, r6
+ 803b2ac:	b002      	add	sp, #8
+ 803b2ae:	bd70      	pop	{r4, r5, r6, pc}
+ 803b2b0:	f801 2b01 	strb.w	r2, [r1], #1
+ 803b2b4:	3301      	adds	r3, #1
+ 803b2b6:	e7f2      	b.n	803b29e <hft_mode_text+0x28>
+
+0803b2b8 <hft_flow_update_visible>:
+ 803b2b8:	b570      	push	{r4, r5, r6, lr}
+ 803b2ba:	4604      	mov	r4, r0
+ 803b2bc:	7c05      	ldrb	r5, [r0, #16]
+ 803b2be:	209b      	movs	r0, #155	@ 0x9b
+ 803b2c0:	f02b fe81 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b2c4:	2863      	cmp	r0, #99	@ 0x63
+ 803b2c6:	ea4f 1515 	mov.w	r5, r5, lsr #4
+ 803b2ca:	4606      	mov	r6, r0
+ 803b2cc:	dd0b      	ble.n	803b2e6 <hft_flow_update_visible+0x2e>
+ 803b2ce:	f240 200d 	movw	r0, #525	@ 0x20d
+ 803b2d2:	f02b fe78 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b2d6:	b130      	cbz	r0, 803b2e6 <hft_flow_update_visible+0x2e>
+ 803b2d8:	4630      	mov	r0, r6
+ 803b2da:	f7ff ff21 	bl	803b120 <flow_of>
+ 803b2de:	4601      	mov	r1, r0
+ 803b2e0:	209b      	movs	r0, #155	@ 0x9b
+ 803b2e2:	f02b fdcc 	bl	8066e7e <fw_item_text+0x97d>
+ 803b2e6:	4620      	mov	r0, r4
+ 803b2e8:	f033 f8ee 	bl	806e4c8 <fw_item_set_flag+0x15>
+ 803b2ec:	f7ff ff9d 	bl	803b22a <hft_on>
+ 803b2f0:	4602      	mov	r2, r0
+ 803b2f2:	b918      	cbnz	r0, 803b2fc <hft_flow_update_visible+0x44>
+ 803b2f4:	2110      	movs	r1, #16
+ 803b2f6:	4620      	mov	r0, r4
+ 803b2f8:	f033 f8db 	bl	806e4b2 <fw_string+0x1413>
+ 803b2fc:	7c23      	ldrb	r3, [r4, #16]
+ 803b2fe:	ea85 1013 	eor.w	r0, r5, r3, lsr #4
+ 803b302:	f000 0001 	and.w	r0, r0, #1
+ 803b306:	bd70      	pop	{r4, r5, r6, pc}
+
+0803b308 <hft_row_update_visible>:
+ 803b308:	b538      	push	{r3, r4, r5, lr}
+ 803b30a:	6803      	ldr	r3, [r0, #0]
+ 803b30c:	7c05      	ldrb	r5, [r0, #16]
+ 803b30e:	f853 3c08 	ldr.w	r3, [r3, #-8]
+ 803b312:	4604      	mov	r4, r0
+ 803b314:	092d      	lsrs	r5, r5, #4
+ 803b316:	4798      	blx	r3
+ 803b318:	f7ff ff87 	bl	803b22a <hft_on>
+ 803b31c:	b120      	cbz	r0, 803b328 <hft_row_update_visible+0x20>
+ 803b31e:	2200      	movs	r2, #0
+ 803b320:	2110      	movs	r1, #16
+ 803b322:	4620      	mov	r0, r4
+ 803b324:	f033 f8c5 	bl	806e4b2 <fw_string+0x1413>
+ 803b328:	7c23      	ldrb	r3, [r4, #16]
+ 803b32a:	ea85 1013 	eor.w	r0, r5, r3, lsr #4
+ 803b32e:	f000 0001 	and.w	r0, r0, #1
+ 803b332:	bd38      	pop	{r3, r4, r5, pc}
+
+0803b334 <hft_hook_mode>:
+ 803b334:	b508      	push	{r3, lr}
+ 803b336:	f000 ffb5 	bl	803c2a4 <hft_prev_set_commit+0x47>
+ 803b33a:	b168      	cbz	r0, 803b358 <hft_hook_mode+0x24>
+ 803b33c:	6802      	ldr	r2, [r0, #0]
+ 803b33e:	4b07      	ldr	r3, [pc, #28]	@ (803b35c <hft_hook_mode+0x28>)
+ 803b340:	429a      	cmp	r2, r3
+ 803b342:	d109      	bne.n	803b358 <hft_hook_mode+0x24>
+ 803b344:	6943      	ldr	r3, [r0, #20]
+ 803b346:	68da      	ldr	r2, [r3, #12]
+ 803b348:	4b05      	ldr	r3, [pc, #20]	@ (803b360 <hft_hook_mode+0x2c>)
+ 803b34a:	6811      	ldr	r1, [r2, #0]
+ 803b34c:	4299      	cmp	r1, r3
+ 803b34e:	bf01      	itttt	eq
+ 803b350:	4b04      	ldreq	r3, [pc, #16]	@ (803b364 <hft_hook_mode+0x30>)
+ 803b352:	6013      	streq	r3, [r2, #0]
+ 803b354:	3340      	addeq	r3, #64	@ 0x40
+ 803b356:	6003      	streq	r3, [r0, #0]
+ 803b358:	bd08      	pop	{r3, pc}
+ 803b35a:	bf00      	nop
+ 803b35c:	0803d2c8 	.word	0x0803d2c8
+ 803b360:	0803d288 	.word	0x0803d288
+ 803b364:	0803b69c 	.word	0x0803b69c
+
+0803b368 <hft_hook_mask>:
+ 803b368:	b570      	push	{r4, r5, r6, lr}
+ 803b36a:	4605      	mov	r5, r0
+ 803b36c:	201c      	movs	r0, #28
+ 803b36e:	460e      	mov	r6, r1
+ 803b370:	f028 fcf4 	bl	8063d5c <hft_chain_mask+0x2515b>
+ 803b374:	4604      	mov	r4, r0
+ 803b376:	b148      	cbz	r0, 803b38c <hft_hook_mask+0x24>
+ 803b378:	219b      	movs	r1, #155	@ 0x9b
+ 803b37a:	2200      	movs	r2, #0
+ 803b37c:	f02b f86e 	bl	806645c <fw_add_item+0x15cf>
+ 803b380:	4b05      	ldr	r3, [pc, #20]	@ (803b398 <hft_hook_mask+0x30>)
+ 803b382:	6023      	str	r3, [r4, #0]
+ 803b384:	4621      	mov	r1, r4
+ 803b386:	4628      	mov	r0, r5
+ 803b388:	f029 fd80 	bl	8064e8c <fw_malloc+0x112f>
+ 803b38c:	4631      	mov	r1, r6
+ 803b38e:	4628      	mov	r0, r5
+ 803b390:	e8bd 4070 	ldmia.w	sp!, {r4, r5, r6, lr}
+ 803b394:	f003 bc34 	b.w	803ec00 <hft_prev_mode_vt+0x1938>
+ 803b398:	0803b760 	.word	0x0803b760
+
+0803b39c <hft_hook_accessories>:
+ 803b39c:	e92d 4ff0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, sl, fp, lr}
+ 803b3a0:	b09f      	sub	sp, #124	@ 0x7c
+ 803b3a2:	4a3b      	ldr	r2, [pc, #236]	@ (803b490 <hft_hook_accessories+0xf4>)
+ 803b3a4:	9101      	str	r1, [sp, #4]
+ 803b3a6:	e9d0 ba02 	ldrd	fp, sl, [r0, #8]
+ 803b3aa:	4607      	mov	r7, r0
+ 803b3ac:	2300      	movs	r3, #0
+ 803b3ae:	f240 200d 	movw	r0, #525	@ 0x20d
+ 803b3b2:	4553      	cmp	r3, sl
+ 803b3b4:	f103 0401 	add.w	r4, r3, #1
+ 803b3b8:	d10b      	bne.n	803b3d2 <hft_hook_accessories+0x36>
+ 803b3ba:	4935      	ldr	r1, [pc, #212]	@ (803b490 <hft_hook_accessories+0xf4>)
+ 803b3bc:	f04f 0800 	mov.w	r8, #0
+ 803b3c0:	4554      	cmp	r4, sl
+ 803b3c2:	d311      	bcc.n	803b3e8 <hft_hook_accessories+0x4c>
+ 803b3c4:	9901      	ldr	r1, [sp, #4]
+ 803b3c6:	4638      	mov	r0, r7
+ 803b3c8:	b01f      	add	sp, #124	@ 0x7c
+ 803b3ca:	e8bd 4ff0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, sl, fp, lr}
+ 803b3ce:	f029 bd5d 	b.w	8064e8c <fw_malloc+0x112f>
+ 803b3d2:	f85b 3023 	ldr.w	r3, [fp, r3, lsl #2]
+ 803b3d6:	6819      	ldr	r1, [r3, #0]
+ 803b3d8:	4291      	cmp	r1, r2
+ 803b3da:	d003      	beq.n	803b3e4 <hft_hook_accessories+0x48>
+ 803b3dc:	f9b3 300a 	ldrsh.w	r3, [r3, #10]
+ 803b3e0:	4283      	cmp	r3, r0
+ 803b3e2:	d0ea      	beq.n	803b3ba <hft_hook_accessories+0x1e>
+ 803b3e4:	4623      	mov	r3, r4
+ 803b3e6:	e7e4      	b.n	803b3b2 <hft_hook_accessories+0x16>
+ 803b3e8:	f85b 9024 	ldr.w	r9, [fp, r4, lsl #2]
+ 803b3ec:	f8d9 5000 	ldr.w	r5, [r9]
+ 803b3f0:	f9b9 300a 	ldrsh.w	r3, [r9, #10]
+ 803b3f4:	428d      	cmp	r5, r1
+ 803b3f6:	d111      	bne.n	803b41c <hft_hook_accessories+0x80>
+ 803b3f8:	2b26      	cmp	r3, #38	@ 0x26
+ 803b3fa:	d119      	bne.n	803b430 <hft_hook_accessories+0x94>
+ 803b3fc:	ab02      	add	r3, sp, #8
+ 803b3fe:	2600      	movs	r6, #0
+ 803b400:	45b0      	cmp	r8, r6
+ 803b402:	d019      	beq.n	803b438 <hft_hook_accessories+0x9c>
+ 803b404:	f853 2b04 	ldr.w	r2, [r3], #4
+ 803b408:	42aa      	cmp	r2, r5
+ 803b40a:	d113      	bne.n	803b434 <hft_hook_accessories+0x98>
+ 803b40c:	ab1e      	add	r3, sp, #120	@ 0x78
+ 803b40e:	eb03 0686 	add.w	r6, r3, r6, lsl #2
+ 803b412:	f856 3c38 	ldr.w	r3, [r6, #-56]
+ 803b416:	f8c9 3000 	str.w	r3, [r9]
+ 803b41a:	e009      	b.n	803b430 <hft_hook_accessories+0x94>
+ 803b41c:	2b9b      	cmp	r3, #155	@ 0x9b
+ 803b41e:	d007      	beq.n	803b430 <hft_hook_accessories+0x94>
+ 803b420:	f240 2223 	movw	r2, #547	@ 0x223
+ 803b424:	4293      	cmp	r3, r2
+ 803b426:	d003      	beq.n	803b430 <hft_hook_accessories+0x94>
+ 803b428:	3b59      	subs	r3, #89	@ 0x59
+ 803b42a:	b29b      	uxth	r3, r3
+ 803b42c:	2b02      	cmp	r3, #2
+ 803b42e:	d8e5      	bhi.n	803b3fc <hft_hook_accessories+0x60>
+ 803b430:	3401      	adds	r4, #1
+ 803b432:	e7c5      	b.n	803b3c0 <hft_hook_accessories+0x24>
+ 803b434:	3601      	adds	r6, #1
+ 803b436:	e7e3      	b.n	803b400 <hft_hook_accessories+0x64>
+ 803b438:	f1b8 0f0e 	cmp.w	r8, #14
+ 803b43c:	d0f8      	beq.n	803b430 <hft_hook_accessories+0x94>
+ 803b43e:	20a0      	movs	r0, #160	@ 0xa0
+ 803b440:	f028 fc8c 	bl	8063d5c <hft_chain_mask+0x2515b>
+ 803b444:	4912      	ldr	r1, [pc, #72]	@ (803b490 <hft_hook_accessories+0xf4>)
+ 803b446:	4603      	mov	r3, r0
+ 803b448:	2800      	cmp	r0, #0
+ 803b44a:	d0f1      	beq.n	803b430 <hft_hook_accessories+0x94>
+ 803b44c:	f1a5 020c 	sub.w	r2, r5, #12
+ 803b450:	3804      	subs	r0, #4
+ 803b452:	f105 0c94 	add.w	ip, r5, #148	@ 0x94
+ 803b456:	f852 ef04 	ldr.w	lr, [r2, #4]!
+ 803b45a:	f840 ef04 	str.w	lr, [r0, #4]!
+ 803b45e:	4594      	cmp	ip, r2
+ 803b460:	d1f9      	bne.n	803b456 <hft_hook_accessories+0xba>
+ 803b462:	6b2a      	ldr	r2, [r5, #48]	@ 0x30
+ 803b464:	601a      	str	r2, [r3, #0]
+ 803b466:	428d      	cmp	r5, r1
+ 803b468:	f04f 0201 	mov.w	r2, #1
+ 803b46c:	605a      	str	r2, [r3, #4]
+ 803b46e:	bf05      	ittet	eq
+ 803b470:	4a08      	ldreq	r2, [pc, #32]	@ (803b494 <hft_hook_accessories+0xf8>)
+ 803b472:	635a      	streq	r2, [r3, #52]	@ 0x34
+ 803b474:	4a08      	ldrne	r2, [pc, #32]	@ (803b498 <hft_hook_accessories+0xfc>)
+ 803b476:	4a09      	ldreq	r2, [pc, #36]	@ (803b49c <hft_hook_accessories+0x100>)
+ 803b478:	639a      	str	r2, [r3, #56]	@ 0x38
+ 803b47a:	aa1e      	add	r2, sp, #120	@ 0x78
+ 803b47c:	eb02 0288 	add.w	r2, r2, r8, lsl #2
+ 803b480:	3308      	adds	r3, #8
+ 803b482:	f842 5c70 	str.w	r5, [r2, #-112]
+ 803b486:	f842 3c38 	str.w	r3, [r2, #-56]
+ 803b48a:	f108 0801 	add.w	r8, r8, #1
+ 803b48e:	e7bd      	b.n	803b40c <hft_hook_accessories+0x70>
+ 803b490:	080f41f4 	.word	0x080f41f4
+ 803b494:	0803b269 	.word	0x0803b269
+ 803b498:	0803b309 	.word	0x0803b309
+ 803b49c:	0803b24b 	.word	0x0803b24b
+
+0803b4a0 <hft_timer_elapsed>:
+ 803b4a0:	b538      	push	{r3, r4, r5, lr}
+ 803b4a2:	4b08      	ldr	r3, [pc, #32]	@ (803b4c4 <hft_timer_elapsed+0x24>)
+ 803b4a4:	4299      	cmp	r1, r3
+ 803b4a6:	4605      	mov	r5, r0
+ 803b4a8:	460c      	mov	r4, r1
+ 803b4aa:	d105      	bne.n	803b4b8 <hft_timer_elapsed+0x18>
+ 803b4ac:	f7ff febd 	bl	803b22a <hft_on>
+ 803b4b0:	4b05      	ldr	r3, [pc, #20]	@ (803b4c8 <hft_timer_elapsed+0x28>)
+ 803b4b2:	2800      	cmp	r0, #0
+ 803b4b4:	bf18      	it	ne
+ 803b4b6:	461c      	movne	r4, r3
+ 803b4b8:	4621      	mov	r1, r4
+ 803b4ba:	4628      	mov	r0, r5
+ 803b4bc:	e8bd 4038 	ldmia.w	sp!, {r3, r4, r5, lr}
+ 803b4c0:	f0b0 bd3b 	b.w	80ebf3a <hft_chain_cpap+0x4a32b>
+ 803b4c4:	001b7740 	.word	0x001b7740
+ 803b4c8:	005265c0 	.word	0x005265c0
+
+0803b4cc <hft_cpap_step>:
+ 803b4cc:	b570      	push	{r4, r5, r6, lr}
+ 803b4ce:	ed2d 8b02 	vpush	{d8}
+ 803b4d2:	f066 fb9c 	bl	80a1c0e <fw_item_update_visible+0x33745>
+ 803b4d6:	209b      	movs	r0, #155	@ 0x9b
+ 803b4d8:	f02b fd75 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b4dc:	2863      	cmp	r0, #99	@ 0x63
+ 803b4de:	4606      	mov	r6, r0
+ 803b4e0:	f340 80c4 	ble.w	803b66c <hft_cpap_step+0x1a0>
+ 803b4e4:	f240 200d 	movw	r0, #525	@ 0x20d
+ 803b4e8:	f02b fd6d 	bl	8066fc6 <fw_variable_set+0x147>
+ 803b4ec:	2800      	cmp	r0, #0
+ 803b4ee:	f040 80bd 	bne.w	803b66c <hft_cpap_step+0x1a0>
+ 803b4f2:	4c61      	ldr	r4, [pc, #388]	@ (803b678 <hft_cpap_step+0x1ac>)
+ 803b4f4:	edd4 8a81 	vldr	s17, [r4, #516]	@ 0x204
+ 803b4f8:	8825      	ldrh	r5, [r4, #0]
+ 803b4fa:	6a21      	ldr	r1, [r4, #32]
+ 803b4fc:	eef5 8ac0 	vcmpe.f32	s17, #0.0
+ 803b500:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b504:	f340 809d 	ble.w	803b642 <hft_cpap_step+0x176>
+ 803b508:	eddf 7a5c 	vldr	s15, [pc, #368]	@ 803b67c <hft_cpap_step+0x1b0>
+ 803b50c:	eef4 8a67 	vcmp.f32	s17, s15
+ 803b510:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b514:	bfc8      	it	gt
+ 803b516:	eef0 8a67 	vmovgt.f32	s17, s15
+ 803b51a:	0e0b      	lsrs	r3, r1, #24
+ 803b51c:	2b48      	cmp	r3, #72	@ 0x48
+ 803b51e:	eef0 6a00 	vmov.f32	s13, #0	@ 0x40000000  2.0
+ 803b522:	f040 80a6 	bne.w	803b672 <hft_cpap_step+0x1a6>
+ 803b526:	1a6b      	subs	r3, r5, r1
+ 803b528:	b29b      	uxth	r3, r3
+ 803b52a:	2b32      	cmp	r3, #50	@ 0x32
+ 803b52c:	f200 80a1 	bhi.w	803b672 <hft_cpap_step+0x1a6>
+ 803b530:	ed94 8a9f 	vldr	s16, [r4, #636]	@ 0x27c
+ 803b534:	eeb4 8ae6 	vcmpe.f32	s16, s13
+ 803b538:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b53c:	f2c0 8099 	blt.w	803b672 <hft_cpap_step+0x1a6>
+ 803b540:	eef3 5a09 	vmov.f32	s11, #57	@ 0x41c80000  25.0
+ 803b544:	eeb4 8ae5 	vcmpe.f32	s16, s11
+ 803b548:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b54c:	f200 8091 	bhi.w	803b672 <hft_cpap_step+0x1a6>
+ 803b550:	ed94 7a41 	vldr	s14, [r4, #260]	@ 0x104
+ 803b554:	eeb5 7ac0 	vcmpe.f32	s14, #0.0
+ 803b558:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b55c:	f2c0 8089 	blt.w	803b672 <hft_cpap_step+0x1a6>
+ 803b560:	eddf 7a46 	vldr	s15, [pc, #280]	@ 803b67c <hft_cpap_step+0x1b0>
+ 803b564:	eeb4 7ae7 	vcmpe.f32	s14, s15
+ 803b568:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b56c:	f200 8081 	bhi.w	803b672 <hft_cpap_step+0x1a6>
+ 803b570:	f3c1 4207 	ubfx	r2, r1, #16, #8
+ 803b574:	2b00      	cmp	r3, #0
+ 803b576:	d06a      	beq.n	803b64e <hft_cpap_step+0x182>
+ 803b578:	ee07 3a90 	vmov	s15, r3
+ 803b57c:	ed9f 5a40 	vldr	s10, [pc, #256]	@ 803b680 <hft_cpap_step+0x1b4>
+ 803b580:	eddf 4a40 	vldr	s9, [pc, #256]	@ 803b684 <hft_cpap_step+0x1b8>
+ 803b584:	eef8 7ae7 	vcvt.f32.s32	s15, s15
+ 803b588:	4630      	mov	r0, r6
+ 803b58a:	ee87 6a85 	vdiv.f32	s12, s15, s10
+ 803b58e:	eeb7 5a00 	vmov.f32	s10, #112	@ 0x3f800000  1.0
+ 803b592:	eeb4 6a45 	vcmp.f32	s12, s10
+ 803b596:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b59a:	bfc8      	it	gt
+ 803b59c:	eeb0 6a45 	vmovgt.f32	s12, s10
+ 803b5a0:	f7ff fdbe 	bl	803b120 <flow_of>
+ 803b5a4:	ee38 5ac7 	vsub.f32	s10, s17, s14
+ 803b5a8:	ee05 7a06 	vmla.f32	s14, s10, s12
+ 803b5ac:	ee06 0a10 	vmov	s12, r0
+ 803b5b0:	eeb8 6ac6 	vcvt.f32.s32	s12, s12
+ 803b5b4:	ed9f 5a34 	vldr	s10, [pc, #208]	@ 803b688 <hft_cpap_step+0x1bc>
+ 803b5b8:	eef0 8a47 	vmov.f32	s17, s14
+ 803b5bc:	ee36 7a47 	vsub.f32	s14, s12, s14
+ 803b5c0:	ee27 7a05 	vmul.f32	s14, s14, s10
+ 803b5c4:	eeb6 5a00 	vmov.f32	s10, #96	@ 0x3f000000  0.5
+ 803b5c8:	ee27 7a27 	vmul.f32	s14, s14, s15
+ 803b5cc:	ee67 7a85 	vmul.f32	s15, s15, s10
+ 803b5d0:	ee27 7a24 	vmul.f32	s14, s14, s9
+ 803b5d4:	ee67 7aa4 	vmul.f32	s15, s15, s9
+ 803b5d8:	eeb4 7a67 	vcmp.f32	s14, s15
+ 803b5dc:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b5e0:	bfc8      	it	gt
+ 803b5e2:	eeb0 7a67 	vmovgt.f32	s14, s15
+ 803b5e6:	eef1 7a67 	vneg.f32	s15, s15
+ 803b5ea:	eef4 7ac7 	vcmpe.f32	s15, s14
+ 803b5ee:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b5f2:	bfd8      	it	le
+ 803b5f4:	eef0 7a47 	vmovle.f32	s15, s14
+ 803b5f8:	ee38 8a27 	vadd.f32	s16, s16, s15
+ 803b5fc:	eeb4 8ae6 	vcmpe.f32	s16, s13
+ 803b600:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b604:	d435      	bmi.n	803b672 <hft_cpap_step+0x1a6>
+ 803b606:	eeb4 8ae5 	vcmpe.f32	s16, s11
+ 803b60a:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b60e:	dc1b      	bgt.n	803b648 <hft_cpap_step+0x17c>
+ 803b610:	eddf 7a1e 	vldr	s15, [pc, #120]	@ 803b68c <hft_cpap_step+0x1c0>
+ 803b614:	eeb4 8ae7 	vcmpe.f32	s16, s15
+ 803b618:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b61c:	db0f      	blt.n	803b63e <hft_cpap_step+0x172>
+ 803b61e:	ee26 6a05 	vmul.f32	s12, s12, s10
+ 803b622:	eeb4 6ae8 	vcmpe.f32	s12, s17
+ 803b626:	eef1 fa10 	vmrs	APSR_nzcv, fpscr
+ 803b62a:	dd08      	ble.n	803b63e <hft_cpap_step+0x172>
+ 803b62c:	4069      	eors	r1, r5
+ 803b62e:	060b      	lsls	r3, r1, #24
+ 803b630:	d50f      	bpl.n	803b652 <hft_cpap_step+0x186>
+ 803b632:	3201      	adds	r2, #1
+ 803b634:	2a0f      	cmp	r2, #15
+ 803b636:	d90c      	bls.n	803b652 <hft_cpap_step+0x186>
+ 803b638:	2001      	movs	r0, #1
+ 803b63a:	f02e fedd 	bl	806a3f8 <fw_variable_get+0x3431>
+ 803b63e:	2200      	movs	r2, #0
+ 803b640:	e007      	b.n	803b652 <hft_cpap_step+0x186>
+ 803b642:	eddf 8a13 	vldr	s17, [pc, #76]	@ 803b690 <hft_cpap_step+0x1c4>
+ 803b646:	e768      	b.n	803b51a <hft_cpap_step+0x4e>
+ 803b648:	eeb0 8a65 	vmov.f32	s16, s11
+ 803b64c:	e7e7      	b.n	803b61e <hft_cpap_step+0x152>
+ 803b64e:	eef0 8a47 	vmov.f32	s17, s14
+ 803b652:	ea45 4502 	orr.w	r5, r5, r2, lsl #16
+ 803b656:	f045 4590 	orr.w	r5, r5, #1207959552	@ 0x48000000
+ 803b65a:	ed84 8a9f 	vstr	s16, [r4, #636]	@ 0x27c
+ 803b65e:	edc4 8a41 	vstr	s17, [r4, #260]	@ 0x104
+ 803b662:	6225      	str	r5, [r4, #32]
+ 803b664:	ed84 8aa6 	vstr	s16, [r4, #664]	@ 0x298
+ 803b668:	ed84 8aab 	vstr	s16, [r4, #684]	@ 0x2ac
+ 803b66c:	ecbd 8b02 	vpop	{d8}
+ 803b670:	bd70      	pop	{r4, r5, r6, pc}
+ 803b672:	eeb0 8a66 	vmov.f32	s16, s13
+ 803b676:	e7e2      	b.n	803b63e <hft_cpap_step+0x172>
+ 803b678:	2000e750 	.word	0x2000e750
+ 803b67c:	43960000 	.word	0x43960000
+ 803b680:	42c80000 	.word	0x42c80000
+ 803b684:	3c23d70a 	.word	0x3c23d70a
+ 803b688:	3e19999a 	.word	0x3e19999a
+ 803b68c:	41c7999a 	.word	0x41c7999a
+ 803b690:	00000000 	.word	0x00000000
+
+0803b694 <hft_set_vtable>:
+	...
+ 803b6a4:	0803b1e9 0803b13d 00000000 00000000     ....=...........
+	...
+
+0803b6d4 <hft_mode_vtable>:
+	...
+ 803b740:	0803b277 00000000 00000000 00000000     w...............
+	...
+
+0803b758 <hft_flow_vtable>:
+	...
+ 803b790:	0803b2b9 00000000 00000000 00000000     ................
+	...
+ 803b7c4:	0803b1cf 00000000 00000000 00000000     ................
+	...

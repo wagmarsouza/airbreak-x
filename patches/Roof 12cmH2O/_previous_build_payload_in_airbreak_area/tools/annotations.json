@@ -1,0 +1,36 @@
+{
+ "name": "Roof 12cmH2O for AutoSet For Her on SX567-0401 (airbreak-plus base images)",
+ "description": "Adds the On/Off setting 'Roof 12cmH\u2082O' between Min Pressure and Mask in the AutoSet For Her settings list. On (default) keeps the factory behaviour: the pressure response to obstructive apnoeas stops at 12 cmH2O. Off lets that response go up to 20 cmH2O. Snore and flow-limitation responses are not touched. Input: the two base images produced by the Base iVAPS+AutoEPAP patch.",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-Roof12.bin"
+  },
+  "ForHer": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-Roof12.bin"
+  }
+ },
+ "regions": [
+  {"id": "var_name_string", "address": "0x080088E6", "length": 2, "kind": "data",
+   "title": "Option variable RPF (id 0x0238) descriptor: name string 222 (empty) -> 184"},
+  {"id": "var_option_strings", "address": "0x080088F0", "length": 2, "kind": "data",
+   "title": "Option variable RPF descriptor: option strings base 222 (empty) -> 318 (Off, On)"},
+  {"id": "string_pointers", "address": "0x08021B4C", "length": 28, "kind": "data",
+   "title": "String 184, seven language pointers in the raw string table: old reminder message -> the new label"},
+  {"id": "string_text", "address": "0x0803FF16", "length": 106, "kind": "data",
+   "title": "The label in seven languages (UTF-8, NUL-terminated) in erased configuration-block flash"},
+  {"id": "font_chain_link", "address": "0x08060D2C", "length": 4, "kind": "data",
+   "title": "Menu font: next pointer of the last character range (U+2116) -> roof_sub2_node (adds U+2082)"},
+  {"id": "list_capacity", "address": "0x08061FBA", "length": 1, "kind": "code",
+   "title": "Settings list capacity 79 -> 80 (immediate of movs r2, #n)"},
+  {"id": "hook_mask_item", "address": "0x08062414", "length": 4, "kind": "hook",
+   "title": "Settings list builder: the call that appends the Mask item now goes to roof_menu_hook (Roof item, then the previous target)"},
+  {"id": "menu_registry_record", "address": "0x080637C6", "length": 8, "kind": "data",
+   "title": "Custom-menu registry: new record {container 0x7F, enum item, variable 0x0238, mode mask 0x800 = AutoSet For Her}"},
+  {"id": "hook_apnea_ceiling", "address": "0x080B9A1A", "length": 4, "kind": "hook",
+   "title": "Apnoea pressure response: the load of the For Her flag goes to roof_ceiling_hook (flag masked when the setting is Off)"},
+  {"id": "payload", "address": "0x080FDB80", "length": 118, "kind": "payload", "file": "payload/roof.bin",
+   "title": "Injected code and data (roof.c) in previously erased flash"}
+ ]
+}

@@ -1,0 +1,94 @@
+
+roof4_08057EF8.elf:     file format elf32-littlearm
+
+Contents of section .text:
+ 805fb54 38b50446 0d464ff4 0e700021 06f0f8f8  8..F.FO..p.!....
+ 805fb64 014610b1 204605f0 8ff92946 2046bde8  .F.. F....)F F..
+ 805fb74 3840f8f7 bfb90398 00680128 0cd110b5  8@.......h.(....
+ 805fb84 2ded020b 40f23820 07f01bfa bdec020b  -...@.8 ........
+ 805fb94 002818bf 012010bd 704710b5 b4f90800  .(... ..pG......
+ 805fba4 39f0b3fe 014610bd                    9....F..        
+Contents of section .roof_b:
+ 809990e 10b5b828 01d0b928 07d140f2 8c20cdf7  ...(...(..@.. ..
+ 809991e 53fb0028 14bfb920 b82010bd 10b5cdf7  S..(... . ......
+ 809992e 9ff9eee7                             ....            
+Contents of section .rodata:
+ 803feec 82208220 f8fe0308 00000000 08080100  . . ............
+ 803fefc 00ff0308 00000000 00000000 00000000  ................
+ 803ff0c 003c6606 0c18307e 7e00               .<f...0~~.      
+
+Disassembly of section .text:
+
+0805fb54 <roof_menu_hook>:
+ 805fb54:	b538      	push	{r3, r4, r5, lr}
+ 805fb56:	4604      	mov	r4, r0
+ 805fb58:	460d      	mov	r5, r1
+ 805fb5a:	f44f 700e 	mov.w	r0, #568	@ 0x238
+ 805fb5e:	2100      	movs	r1, #0
+ 805fb60:	f006 f8f8 	bl	8065d54 <fw_add_item+0xec7>
+ 805fb64:	4601      	mov	r1, r0
+ 805fb66:	b110      	cbz	r0, 805fb6e <roof_menu_hook+0x1a>
+ 805fb68:	4620      	mov	r0, r4
+ 805fb6a:	f005 f98f 	bl	8064e8c <roof_title_id_hook+0x52ee>
+ 805fb6e:	4629      	mov	r1, r5
+ 805fb70:	4620      	mov	r0, r4
+ 805fb72:	e8bd 4038 	ldmia.w	sp!, {r3, r4, r5, lr}
+ 805fb76:	f7f8 b9bf 	b.w	8057ef8 <roof_sub2_bits+0x17ff8>
+
+0805fb7a <roof_ceiling_hook>:
+ 805fb7a:	9803      	ldr	r0, [sp, #12]
+ 805fb7c:	6800      	ldr	r0, [r0, #0]
+ 805fb7e:	2801      	cmp	r0, #1
+ 805fb80:	d10c      	bne.n	805fb9c <roof_ceiling_hook+0x22>
+ 805fb82:	b510      	push	{r4, lr}
+ 805fb84:	ed2d 0b02 	vpush	{d0}
+ 805fb88:	f240 2038 	movw	r0, #568	@ 0x238
+ 805fb8c:	f007 fa1b 	bl	8066fc6 <fw_name_string_id+0x357>
+ 805fb90:	ecbd 0b02 	vpop	{d0}
+ 805fb94:	2800      	cmp	r0, #0
+ 805fb96:	bf18      	it	ne
+ 805fb98:	2001      	movne	r0, #1
+ 805fb9a:	bd10      	pop	{r4, pc}
+ 805fb9c:	4770      	bx	lr
+
+0805fb9e <roof_title_id_hook>:
+ 805fb9e:	b510      	push	{r4, lr}
+ 805fba0:	f9b4 0008 	ldrsh.w	r0, [r4, #8]
+ 805fba4:	f039 feb3 	bl	809990e <roof_pick>
+ 805fba8:	4601      	mov	r1, r0
+ 805fbaa:	bd10      	pop	{r4, pc}
+
+Disassembly of section .roof_b:
+
+0809990e <roof_pick>:
+ 809990e:	b510      	push	{r4, lr}
+
+08099910 <roof_pick_body>:
+ 8099910:	28b8      	cmp	r0, #184	@ 0xb8
+ 8099912:	d001      	beq.n	8099918 <roof_pick_body+0x8>
+ 8099914:	28b9      	cmp	r0, #185	@ 0xb9
+ 8099916:	d107      	bne.n	8099928 <roof_pick_body+0x18>
+ 8099918:	f240 208c 	movw	r0, #652	@ 0x28c
+ 809991c:	f7cd fb53 	bl	8066fc6 <fw_name_string_id+0x357>
+ 8099920:	2800      	cmp	r0, #0
+ 8099922:	bf14      	ite	ne
+ 8099924:	20b9      	movne	r0, #185	@ 0xb9
+ 8099926:	20b8      	moveq	r0, #184	@ 0xb8
+ 8099928:	bd10      	pop	{r4, pc}
+
+0809992a <roof_label_id_hook>:
+ 809992a:	b510      	push	{r4, lr}
+ 809992c:	f7cd f99f 	bl	8066c6e <fw_text_or_float+0xf19>
+ 8099930:	e7ee      	b.n	8099910 <roof_pick_body>
+
+Disassembly of section .rodata:
+
+0803feec <roof_sub2_node>:
+ 803feec:	2082 2082 fef8 0803 0000 0000               . . ........
+
+0803fef8 <roof_sub2_char>:
+ 803fef8:	0808 0001 ff00 0803                         ........
+
+0803ff00 <roof_sub2_bits>:
+	...
+ 803ff0c:	3c00 0666 180c 7e30 007e                    .<f...0~~.

@@ -1,0 +1,104 @@
+{
+ "name": "Mode HFT for SX567-0401 ASV (v27 -> v29a)",
+ "description": "Adds Mode HFT (high flow therapy): one more entry, the last one, on the page of the Mode setting; inside the machine it is Mode CPAP plus a stored mark. In that mode the Settings list shows the row 'Flow' (15 to 40 L/min) right below Mode and hides the pressure, mask, ramp and relief rows; the climate rows and everything from Accessories down stay as in the other modes. The pressure of the CPAP mode is driven by a flow servo, between 2 and 25 cmH2O, to keep the total flow measured by the device at the Flow setting; a blocked tube raises the factory 'Tubing blocked' alert; the cool-down of the humidifier after therapy lasts 90 minutes (drying). Every other mode is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the v27 ASV image (v26 + Mode APAP F&P), build of 2026-11-23.",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v27_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29a_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "var_rcw_descriptor",
+   "address": "0x08005CA0",
+   "length": 28,
+   "kind": "data",
+   "title": "Numeric variable RCW (id 0x009B) descriptor: reclaimed Reminder variable -> \"Flow\": 0 to 140, default 25; 100 + flow while the mode is HFT, the remembered flow otherwise"
+  },
+  {
+   "id": "mode_option_count",
+   "address": "0x0800858D",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable MOP (Mode, id 0x020D) descriptor: number of options 14 -> 15"
+  },
+  {
+   "id": "mode_option_strings",
+   "address": "0x08008594",
+   "length": 2,
+   "kind": "data",
+   "title": "MOP descriptor: string of the first option 28564 -> 28104 (15 consecutive new records)"
+  },
+  {
+   "id": "new_strings",
+   "address": "0x0803B000",
+   "length": 126,
+   "kind": "data",
+   "title": "New string record in erased configuration-block flash: id 28084 \"Flow\" in the seven languages; index arrays, raw pointers and texts of the new strings (\"Flow\", \"Débit\", \"Durchfluss\", \"Flusso\", \"Flujo\", \"Fluxo\", \"HFT\")"
+  },
+  {
+   "id": "mode_option_records",
+   "address": "0x0803B0A0",
+   "length": 120,
+   "kind": "data",
+   "title": "String records 28104 to 28118, the options of Mode in the order of the stored values: copies of the 14 records in use and \"HFT\" (the same text in the seven languages, as in the Lumis HFT)"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x0803B120",
+   "length": 1724,
+   "kind": "payload",
+   "title": "Injected code (hft.c): Mode page option, Flow row, hiding of the other rows in HFT, flow servo with the blocked-tube alert, drying time; in factory-erased flash of the configuration block",
+   "file": "payload/hft_code.bin"
+  },
+  {
+   "id": "list_capacity",
+   "address": "0x08061FBA",
+   "length": 1,
+   "kind": "code",
+   "title": "Clinical Settings list capacity 87 -> 88 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_mode",
+   "address": "0x08062058",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that creates the Mode row, bl 0x0803C2A4 (the hook of the Mode APAP F&P package) -> bl hft_hook_mode"
+  },
+  {
+   "id": "hook_mask",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the Mask row, bl 0x0803EC00 (the hook of the Mode PCV package) -> bl hft_hook_mask"
+  },
+  {
+   "id": "hook_accessories",
+   "address": "0x0806268E",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the \"Accessories\" header, bl scrollbar_add_item -> bl hft_hook_accessories"
+  },
+  {
+   "id": "menu_registry_record",
+   "address": "0x080637FE",
+   "length": 8,
+   "kind": "data",
+   "title": "airbreak custom-menu registry: one record {container 0x7F, numeric, variable 0x009B, mode mask 0x00000001 = CPAP} in place of the terminator"
+  },
+  {
+   "id": "step_cpap",
+   "address": "0x080F88D8",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the factory CPAP module: pass routine 0x080A1C0F -> hft_cpap_step (which calls it first)"
+  },
+  {
+   "id": "timer_elapsed",
+   "address": "0x080F9DCC",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the timers of the humidifier state machine: entry 3, \"has this time passed?\", 0x080EBF3B -> hft_timer_elapsed (in HFT the 30 minutes of the cool-down become 90; then it calls the old routine)"
+  }
+ ]
+}

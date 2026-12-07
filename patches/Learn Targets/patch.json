@@ -1,0 +1,150 @@
+{
+ "format": "s10-patch-1",
+ "name": "Learn Targets for the AirCurve 10 SX567-0401 iVAPS menu (menu image -> Learn Targets image)",
+ "description": "Adds the Learn Targets item below Mask in the iVAPS settings list, the Learn Targets page (mm:ss countdown, Stop Learning), the Targets Learnt page (Accept / Cancel), and the three engine-side enablers the factory 0401 lacks. Input: the two menu images produced by the Full iVAPS+AutoEPAP patch.",
+ "base_address": "0x08000000",
+ "image_size": 1048576,
+ "crc_blocks": [
+  [
+   "0x00000",
+   "0x04000"
+  ],
+  [
+   "0x04000",
+   "0x3C000"
+  ],
+  [
+   "0x40000",
+   "0xC0000"
+  ]
+ ],
+ "models": {
+  "ASV": {
+   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo.bin",
+   "input_sha1": "d219d3672f55cd3adb11b3bc166d2a9705339a8f",
+   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets.bin",
+   "output_sha1": "644a5f0333fd639e8288bdcc4399e7d3c86e010b"
+  },
+  "ForHer": {
+   "input_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo.bin",
+   "input_sha1": "7d1261b40196cbfda373687267a78cfae97406db",
+   "output_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets.bin",
+   "output_sha1": "6e888e6633360b8c2b4aa6f7dbccc58aa3dbd3a5"
+  }
+ },
+ "regions": [
+  {
+   "id": "zrm_perm_mask",
+   "address": "0x080085B9",
+   "length": 1,
+   "kind": "data",
+   "title": "System-state variable ZRM: allowed-values mask 0xDFF -> 0xFFF (permits state 9 = learning)",
+   "old": "0d",
+   "new": "0f"
+  },
+  {
+   "id": "payload",
+   "address": "0x08057A78",
+   "length": 1616,
+   "kind": "payload",
+   "title": "Injected code and data (lt_pages.c) in font storage left erased by the base",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/lt_pages.bin",
+    "sha1": "54a1ca84b6c33f882146fcfbf8e6a743efce88a3"
+   }
+  },
+  {
+   "id": "hook_mask_item",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "hook",
+   "title": "Settings list builder: the call that adds the Mask item now goes to lt_hook_mask (adds Mask, then Learn Targets)",
+   "old": "02f03afd",
+   "new": "f5f770fd"
+  },
+  {
+   "id": "hook_default_page",
+   "address": "0x08063C58",
+   "length": 4,
+   "kind": "hook",
+   "title": "Factory 'go to default page' action: page number comes from lt_default_page_hook (page 15 while learning)",
+   "old": "90f82010",
+   "new": "f4f772f9"
+  },
+  {
+   "id": "hook_page_create",
+   "address": "0x0806E28C",
+   "length": 4,
+   "kind": "hook",
+   "title": "Menu controller init: the call to gui_create_menus goes to lt_create_pages (factory pages + pages 15 and 16)",
+   "old": "f3f7d2f8",
+   "new": "e9f7e8fc"
+  },
+  {
+   "id": "hook_page_var",
+   "address": "0x0806E2F6",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page sync: the read of the page variable goes to lt_page_var_hook (page 16 when valid targets await confirmation)",
+   "old": "f8f766fe",
+   "new": "e9f78dfc"
+  },
+  {
+   "id": "page_limit",
+   "address": "0x0806E2FC",
+   "length": 1,
+   "kind": "code",
+   "title": "Page sync: page-count limit 15 -> 17 (immediate of cmp r7, #n)",
+   "old": "0f",
+   "new": "11"
+  },
+  {
+   "id": "hook_item_var",
+   "address": "0x0806E314",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page sync: the read of the item variable goes to lt_item_var_hook (cursor on Accept)",
+   "old": "f8f757fe",
+   "new": "e9f799fc"
+  },
+  {
+   "id": "page_table_direct",
+   "address": "0x0806E342",
+   "length": 10,
+   "kind": "code",
+   "title": "Page lookup (set page): inline page array -> pointer to page table",
+   "old": "207804eb80002946c06b",
+   "new": "e06b227850f822002946"
+  },
+  {
+   "id": "page_table_zero",
+   "address": "0x0806E362",
+   "length": 10,
+   "kind": "code",
+   "title": "Page lookup (current page, arg 0): inline page array -> pointer to page table",
+   "old": "207804eb80000021c06b",
+   "new": "e06b227850f822000021"
+  },
+  {
+   "id": "page_table_get",
+   "address": "0x0806E378",
+   "length": 8,
+   "kind": "code",
+   "title": "Page lookup (get current page object): inline page array -> pointer to page table",
+   "old": "207804eb8000c06b",
+   "new": "e06b227850f82200"
+  },
+  {
+   "id": "page_table_activate",
+   "address": "0x0806E382",
+   "length": 8,
+   "kind": "code",
+   "title": "Page lookup (activate current page): inline page array -> pointer to page table",
+   "old": "207804eb8000c06b",
+   "new": "e06b217850f82100"
+  }
+ ]
+}

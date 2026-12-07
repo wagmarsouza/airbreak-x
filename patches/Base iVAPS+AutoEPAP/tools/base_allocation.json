@@ -1,0 +1,144 @@
+{
+ "note": "Flash ranges the base images use for injected code and tables, and the ranges still erased after the base. Addresses are flash addresses. Identical for the ASV and ForHer base images.",
+ "injected": [
+  {
+   "start": "0x08054238",
+   "end_exclusive": "0x080578AC",
+   "owner": "autoepap",
+   "kind": "code"
+  },
+  {
+   "start": "0x080FCF98",
+   "end_exclusive": "0x080FCFB8",
+   "owner": "tss_mode_screen",
+   "kind": "code"
+  },
+  {
+   "start": "0x080FCFB8",
+   "end_exclusive": "0x080FCFE4",
+   "owner": "mop_callback_dispatcher",
+   "kind": "code"
+  },
+  {
+   "start": "0x080FD498",
+   "end_exclusive": "0x080FD530",
+   "owner": "vid_spoof",
+   "kind": "code"
+  },
+  {
+   "start": "0x080FF228",
+   "end_exclusive": "0x080FF5D0",
+   "owner": "custom_menu_hooks",
+   "kind": "code"
+  },
+  {
+   "start": "0x080FFCC4",
+   "end_exclusive": "0x080FFD02",
+   "owner": "target_rh",
+   "kind": "code"
+  },
+  {
+   "start": "0x0803FF80",
+   "end_exclusive": "0x08040000",
+   "owner": "variable-callback table and thunks (patch-variable-callbacks), ends with the configuration-block checksum",
+   "kind": "table"
+  },
+  {
+   "start": "0x0806377E",
+   "end_exclusive": "0x080639D4",
+   "owner": "custom-menu registry and custom-settings group table, in the reclaimed Reminders page (patch-custom-settings)",
+   "kind": "table"
+  }
+ ],
+ "free_after_base": [
+  {
+   "start": "0x080FCF00",
+   "end_exclusive": "0x080FCF98",
+   "bytes": 152,
+   "area": "end of the application block"
+  },
+  {
+   "start": "0x080FCFDC",
+   "end_exclusive": "0x080FCFE4",
+   "bytes": 8,
+   "area": "end of the application block"
+  },
+  {
+   "start": "0x080FCFE4",
+   "end_exclusive": "0x080FD498",
+   "bytes": 1204,
+   "area": "end of the application block"
+  },
+  {
+   "start": "0x080FD530",
+   "end_exclusive": "0x080FF228",
+   "bytes": 7416,
+   "area": "end of the application block"
+  },
+  {
+   "start": "0x080FF5D0",
+   "end_exclusive": "0x080FFCC4",
+   "bytes": 1780,
+   "area": "end of the application block"
+  },
+  {
+   "start": "0x080FFD02",
+   "end_exclusive": "0x080FFFFE",
+   "bytes": 764,
+   "area": "end of the application block"
+  },
+  {
+   "start": "0x08054118",
+   "end_exclusive": "0x08054238",
+   "bytes": 288,
+   "area": "font storage freed by the repack"
+  },
+  {
+   "start": "0x080578AA",
+   "end_exclusive": "0x080580C8",
+   "bytes": 2078,
+   "area": "font storage freed by the repack"
+  },
+  {
+   "start": "0x0805F770",
+   "end_exclusive": "0x0805FBAC",
+   "bytes": 1084,
+   "area": "font storage freed by the repack"
+  },
+  {
+   "start": "0x080975A4",
+   "end_exclusive": "0x08097624",
+   "bytes": 128,
+   "area": "font storage freed by the repack"
+  },
+  {
+   "start": "0x080998CC",
+   "end_exclusive": "0x0809993C",
+   "bytes": 112,
+   "area": "font storage freed by the repack"
+  }
+ ],
+ "used_by_later_packages": [
+  {
+   "start": "0x08057A78",
+   "end_exclusive": "0x080580C8",
+   "owner": "Learn Targets patch"
+  },
+  {
+   "start": "0x0805F770",
+   "end_exclusive": "0x0805FB54",
+   "owner": "Full iVAPS+AutoEPAP patch"
+  },
+  {
+   "start": "0x080975A4",
+   "end_exclusive": "0x08097622",
+   "owner": "Full iVAPS+AutoEPAP patch"
+  },
+  {
+   "start": "0x080998CC",
+   "end_exclusive": "0x0809990E",
+   "owner": "Full iVAPS+AutoEPAP patch"
+  }
+ ],
+ "upstream_allocator": "The airbreak-plus build assigns a slot to every payload of the firmware version, enabled or not, in Makefile order, first in the cave at the end of the application block and then in the freed font storage. The erased gaps in the end-of-block cave are the slots of payloads that were not enabled. A rebuild of the base with more options enabled would write into those gaps. The two later packages use none of them: their code is in freed font storage that no payload slot of the build covers (the remainder of the first range after autoepap, and the three smaller ranges)."
+}

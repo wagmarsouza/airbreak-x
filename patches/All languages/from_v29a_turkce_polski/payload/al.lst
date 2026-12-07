@@ -1,0 +1,35 @@
+
+lp_v29tp.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0803af00 <al_lang_allowed>:
+ 803af00:	b508      	push	{r3, lr}
+ 803af02:	f02c f84c 	bl	8066f9e <fw_inplace_ctor+0xb41>
+ 803af06:	4801      	ldr	r0, [pc, #4]	@ (803af0c <al_lang_allowed+0xc>)
+ 803af08:	bd08      	pop	{r3, pc}
+ 803af0a:	bf00      	nop
+ 803af0c:	000481af 	.word	0x000481af
+
+0803af10 <al_lang_mask>:
+ 803af10:	b508      	push	{r3, lr}
+ 803af12:	6c0b      	ldr	r3, [r1, #64]	@ 0x40
+ 803af14:	4798      	blx	r3
+ 803af16:	4801      	ldr	r0, [pc, #4]	@ (803af1c <al_lang_mask+0xc>)
+ 803af18:	bd08      	pop	{r3, pc}
+ 803af1a:	bf00      	nop
+ 803af1c:	000481af 	.word	0x000481af
+
+0803af20 <al_lang_row>:
+ 803af20:	b538      	push	{r3, r4, r5, lr}
+ 803af22:	4604      	mov	r4, r0
+ 803af24:	201c      	movs	r0, #28
+ 803af26:	460d      	mov	r5, r1
+ 803af28:	f028 ff18 	bl	8063d5c <al_lang_row+0x28e3c>
+ 803af2c:	b128      	cbz	r0, 803af3a <al_lang_row+0x1a>
+ 803af2e:	462a      	mov	r2, r5
+ 803af30:	4621      	mov	r1, r4
+ 803af32:	e8bd 4038 	ldmia.w	sp!, {r3, r4, r5, lr}
+ 803af36:	f02b ba91 	b.w	806645c <fw_malloc+0x26ff>
+ 803af3a:	bd38      	pop	{r3, r4, r5, pc}

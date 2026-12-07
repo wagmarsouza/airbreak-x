@@ -1,0 +1,5 @@
+--- a/patches/s10_code_caves.tsv
++++ b/patches/s10_code_caves.tsv
+@@ the last 0401 row @@
+-0401           cdx     0x080FCF98     0x080FFFFE   0x08000000  0x08000000    0
++0401           cdx     0x080FCFB8     0x080FFFFE   0x08000000  0x08000000    0

@@ -1,0 +1,101 @@
+{
+ "name": "Col. Palette (Blue / Pink) for SX567-0401 (v17 with Roof 12cmH2O)",
+ "description": "Adds the setting 'Col. Palette' (Blue / Pink) to both My Options lists, between Run Mask Fit and Airplane Mode. Blue selects the standard colour palette of the device, Pink the For Her palette; the change is applied when the option page closes and is kept in the persistent settings (the boot palette is read from the same setting). Default: Blue on the ASV image, Pink on the AutoSet For Her image, i.e. the factory colours of each. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the two v17 images (relocated v16 Learn Targets + Roof 12cmH2O).",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v17_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v19_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette.bin"
+  },
+  "ForHer": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v17_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v19_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "string_97_max_len",
+   "address": "0x08004568",
+   "length": 1,
+   "kind": "data",
+   "title": "String 97 record in the string directory: maximum length 10 -> 13"
+  },
+  {
+   "id": "var_name_string",
+   "address": "0x08008936",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXF (id 0x023C) descriptor: name string 222 (empty) -> 97"
+  },
+  {
+   "id": "var_default",
+   "address": "0x08008938",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXF descriptor: default 0 -> 1 (Pink) on the AutoSet For Her image only"
+  },
+  {
+   "id": "var_option_strings",
+   "address": "0x08008940",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXF descriptor: option strings base 222 (empty) -> 98 (Blue, Pink)"
+  },
+  {
+   "id": "string_pointers",
+   "address": "0x0802056C",
+   "length": 84,
+   "kind": "data",
+   "title": "Strings 97, 98 and 99: the 21 language pointers (3 strings x 7 languages) in the raw string table now point at the new texts"
+  },
+  {
+   "id": "texts",
+   "address": "0x0803FE00",
+   "length": 158,
+   "kind": "data",
+   "title": "Strings 97, 98 and 99 in seven languages (UTF-8, NUL-terminated) in erased configuration-block flash"
+  },
+  {
+   "id": "list_a_capacity",
+   "address": "0x0806153E",
+   "length": 1,
+   "kind": "code",
+   "title": "My Options list A capacity 16 -> 17 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_airplane_a",
+   "address": "0x08061708",
+   "length": 4,
+   "kind": "hook",
+   "title": "My Options list A: the call that appends the Airplane Mode item, bl scrollbar_add_item -> bl pal_menu_hook"
+  },
+  {
+   "id": "list_b_capacity",
+   "address": "0x08061792",
+   "length": 1,
+   "kind": "code",
+   "title": "My Options list B capacity 11 -> 12 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_airplane_b",
+   "address": "0x08061914",
+   "length": 4,
+   "kind": "hook",
+   "title": "My Options list B: the call that appends the Airplane Mode item, bl scrollbar_add_item -> bl pal_menu_hook"
+  },
+  {
+   "id": "boot_palette_variable",
+   "address": "0x0806E2BC",
+   "length": 1,
+   "kind": "code",
+   "title": "Menu controller init: movw r0,#0x25B (CTY) -> movw r0,#0x23C (the boot palette comes from the new setting)"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x080FCD18",
+   "length": 112,
+   "kind": "payload",
+   "title": "Injected code (palette.c): pal_leave_edit and pal_menu_hook, in factory-erased flash below the airbreak-plus payload area",
+   "file": "payload/palette_code.bin"
+  }
+ ]
+}

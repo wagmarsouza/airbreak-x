@@ -1,0 +1,155 @@
+{
+ "format": "s10-patch-1",
+ "name": "Col. Palette (Blue / Pink) for SX567-0401 (v16 with Roof 12cmH2O)",
+ "description": "Adds the setting 'Col. Palette' (Blue / Pink) to both My Options lists, between Run Mask Fit and Airplane Mode. Blue selects the standard colour palette of the device, Pink the For Her palette; the change is applied when the option page closes and is kept in the persistent settings (the boot palette is read from the same setting). Default: Blue on the ASV image, Pink on the AutoSet For Her image, i.e. the factory colours of each. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the two v16 images with Roof 12cmH2O (v15 Learn Targets + Roof).",
+ "base_address": "0x08000000",
+ "image_size": 1048576,
+ "crc_blocks": [
+  [
+   "0x00000",
+   "0x04000"
+  ],
+  [
+   "0x04000",
+   "0x3C000"
+  ],
+  [
+   "0x40000",
+   "0xC0000"
+  ]
+ ],
+ "models": {
+  "ASV": {
+   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12.bin",
+   "input_sha1": "da38e7a0281c6b56706f9e1e447e4311e266c811",
+   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v18_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette.bin",
+   "output_sha1": "ab6bc65a40c2089c243edfaf22cf3ef5b4356050"
+  },
+  "ForHer": {
+   "input_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12.bin",
+   "input_sha1": "2e76ea92c9e6fe685d0a6a368fb37b8fe1b8597d",
+   "output_name": "MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v18_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette.bin",
+   "output_sha1": "0a27b59cfc2e239fb62c7e0f1b9adaaef091d88b"
+  }
+ },
+ "regions": [
+  {
+   "id": "string_97_max_len",
+   "address": "0x08004568",
+   "length": 1,
+   "kind": "data",
+   "title": "String 97 record in the string directory: maximum length 10 -> 13",
+   "old": "0a",
+   "new": "0d"
+  },
+  {
+   "id": "var_name_string",
+   "address": "0x08008936",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXF (id 0x023C) descriptor: name string 222 (empty) -> 97",
+   "old": "de",
+   "new": "61"
+  },
+  {
+   "id": "var_default",
+   "address": "0x08008938",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXF descriptor: default 0 -> 1 (Pink) on the AutoSet For Her image only",
+   "old": "00",
+   "new": {
+    "ASV": "00",
+    "ForHer": "01"
+   }
+  },
+  {
+   "id": "var_option_strings",
+   "address": "0x08008940",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXF descriptor: option strings base 222 (empty) -> 98 (Blue, Pink)",
+   "old": "de",
+   "new": "62"
+  },
+  {
+   "id": "string_pointers",
+   "address": "0x0802056C",
+   "length": 84,
+   "kind": "data",
+   "title": "Strings 97, 98 and 99: the 21 language pointers (3 strings x 7 languages) in the raw string table now point at the new texts",
+   "old": "4c8f0108588f010850760108648f01086c8f0108788f0108848f01086c820108748201087c8201088882010894820108948201089c820108908f0108988f0108908f0108a08f0108a08f0108a08f0108908f0108",
+   "new": "91fe030883fe030877fe03086afe03085efe030851fe030846fe030841fe03083cfe030837fe030833fe03082efe030829fe030823fe03081efe030819fe030814fe03080ffe03080afe030805fe030800fe0308"
+  },
+  {
+   "id": "texts",
+   "address": "0x0803FE00",
+   "length": 158,
+   "kind": "data",
+   "title": "Strings 97, 98 and 99 in seven languages (UTF-8, NUL-terminated) in erased configuration-block flash",
+   "old": {
+    "fill": "ff"
+   },
+   "new": "526f7a6500526f736100526f736100526f736100526f736100526f73650050696e6b00426c61757700417a756c00417a756c00426c7500426c617500426c657500426c7565004b6c65757270616c65740050616c65746120636f7265730050616c65746120636f6c2e0050616c6574746520636f6c2e004661726270616c657474650050616c6574746520636f756c2e00436f6c2e2050616c6574746500"
+  },
+  {
+   "id": "list_a_capacity",
+   "address": "0x0806153E",
+   "length": 1,
+   "kind": "code",
+   "title": "My Options list A capacity 16 -> 17 (immediate of movs r2, #n)",
+   "old": "10",
+   "new": "11"
+  },
+  {
+   "id": "hook_airplane_a",
+   "address": "0x08061708",
+   "length": 4,
+   "kind": "hook",
+   "title": "My Options list A: the call that appends the Airplane Mode item, bl scrollbar_add_item -> bl pal_menu_hook",
+   "old": "03f0c0fb",
+   "new": "9bf013fb"
+  },
+  {
+   "id": "list_b_capacity",
+   "address": "0x08061792",
+   "length": 1,
+   "kind": "code",
+   "title": "My Options list B capacity 11 -> 12 (immediate of movs r2, #n)",
+   "old": "0b",
+   "new": "0c"
+  },
+  {
+   "id": "hook_airplane_b",
+   "address": "0x08061914",
+   "length": 4,
+   "kind": "hook",
+   "title": "My Options list B: the call that appends the Airplane Mode item, bl scrollbar_add_item -> bl pal_menu_hook",
+   "old": "03f0bafa",
+   "new": "9bf00dfa"
+  },
+  {
+   "id": "boot_palette_variable",
+   "address": "0x0806E2BC",
+   "length": 1,
+   "kind": "code",
+   "title": "Menu controller init: movw r0,#0x25B (CTY) -> movw r0,#0x23C (the boot palette comes from the new setting)",
+   "old": "5b",
+   "new": "3c"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x080FCD18",
+   "length": 112,
+   "kind": "payload",
+   "title": "Injected code (palette.c): pal_leave_edit and pal_menu_hook, in factory-erased flash below the airbreak-plus payload area",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/palette_code.bin",
+    "sha1": "0beafda38da48b1a01a7804b48ca7b54ce7e74c9"
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "name": "Res Run Hours for SX567-0401 ASV (v23 -> v23h)",
+ "description": "Adds the item 'Res Run Hours' (reset of the run hours) to the clinical Settings list, in every therapy mode, right before Restore Defaults. Like Restore Defaults it is drawn with a '>' and asks for confirmation: it opens a page with Cancel, No and Yes. With Yes the three run-hour meters of the machine (variables MHR, MHS and MHU, kept in RAM at 0x20009C74, 0x20009C7C and 0x20009C84) are set to 0 with the firmware's own setter and the firmware's own 'Complete' window is shown with the text 'Run Hours Reseted' and an OK button; Cancel and No change nothing. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the v23 ASV image (v22 + KPAP).",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v23_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v23h_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "string_159_max_len",
+   "address": "0x08004758",
+   "length": 1,
+   "kind": "data",
+   "title": "String 159 record: maximum length 12 -> 17"
+  },
+  {
+   "id": "var_name_string",
+   "address": "0x0800895E",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable RXH (id 0x023E) descriptor: name string 222 (empty) -> 159"
+  },
+  {
+   "id": "var_option_strings",
+   "address": "0x08008968",
+   "length": 2,
+   "kind": "data",
+   "title": "Option variable RXH descriptor: option strings base 222 (empty) -> 327 (the factory No, Yes)"
+  },
+  {
+   "id": "string_159_pointers",
+   "address": "0x08021890",
+   "length": 28,
+   "kind": "data",
+   "title": "String 159: the 7 language pointers in the raw string table now point at the new text"
+  },
+  {
+   "id": "confirm_text",
+   "address": "0x0803D600",
+   "length": 271,
+   "kind": "data",
+   "title": "New string record (id 29300, \"Run Hours Reseted\" in the seven languages): record, index array, 7 text pointers and the texts, in erased configuration-block flash"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x0803FB00",
+   "length": 248,
+   "kind": "payload",
+   "title": "Injected code (reshour.c): rh_leave_edit, rh_draw_value and rh_menu_hook, in factory-erased flash of the configuration block",
+   "file": "payload/reshour_code.bin"
+  },
+  {
+   "id": "texts",
+   "address": "0x0803FCEA",
+   "length": 112,
+   "kind": "data",
+   "title": "String 159 (\"Res Run Hours\") for the seven languages (UTF-8, NUL-terminated) in erased configuration-block flash"
+  },
+  {
+   "id": "list_capacity",
+   "address": "0x08061FBA",
+   "length": 1,
+   "kind": "code",
+   "title": "Clinical Settings list capacity 81 -> 82 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_restore_defaults",
+   "address": "0x08062858",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the Restore Defaults button, bl scrollbar_add_item -> bl rh_menu_hook"
+  },
+  {
+   "id": "confirm_record",
+   "address": "0x080D37E4",
+   "length": 8,
+   "kind": "data",
+   "title": "Notification table of variable 0x026E (the Reminder window, unused in these images), record 4: text string 186 -> 29300, title string 159 -> 157 (\"Complete\"), icon 0x080E9C60 -> 0x080EA71C (the tick of \"Data erased\")"
+  }
+ ]
+}

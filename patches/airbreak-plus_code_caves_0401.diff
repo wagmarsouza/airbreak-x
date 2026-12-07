@@ -1,0 +1,36 @@
+# Reservation of the flash used by this project's packages, for the airbreak-plus patcher.
+#
+# File: patches/s10_code_caves.tsv of m-kozlowski/airbreak-plus
+# (written against commit 8bdccf4d243b5e0219cc18a1ab21c7a244098efe).
+#
+# The patcher places its payloads in the flash ranges ("code caves") listed in that file. The five
+# rows for firmware 0401 are replaced by the two rows below, which removes from the patcher's
+# list the ranges that the packages of this folder use:
+#
+#   0x08057A78-0x080580C7   Learn Targets payload               (end of the first freed font area)
+#   0x0805F770-0x0805FBAB   Full iVAPS+AutoEPAP: block selection, live preview, two calculation copies
+#                           (the Roof 12cmH2O package of this folder has its code in the same area, at 0x0805FB54)
+#   0x080975A4-0x08097623   Full iVAPS+AutoEPAP: copy of the MV calculation
+#   0x080998CC-0x0809993B   Full iVAPS+AutoEPAP: section stub and the two border gates
+#
+# and keeps the change the base images were already built with: the end-of-image cave starts at
+# 0x080FCFB8 instead of 0x080FCF98, because the parent image has a 32-byte routine there.
+#
+# Effect on the patcher's layout: none with the payloads of that commit. Running
+# patches/generate_payload_layout.awk on the payload sizes of that commit gives the same address for
+# every payload with and without this change (the four removed ranges hold no payload slot). What it
+# changes is what happens later: a build whose payloads no longer fit stops with
+# "does not fit in 0401/cdx code caves" instead of allocating flash that these packages use.
+# With the first row shortened, the AutoEPAP payload may grow to 14,400 bytes (it is 13,994 bytes
+# built with GCC 12.2 and 13,938 in the base images).
+
+--- a/patches/s10_code_caves.tsv
++++ b/patches/s10_code_caves.tsv
+@@ the five 0401 rows @@
+-0401           cdx     0x08054118     0x080580C8   0x08000000  0x08000000    1
+-0401           cdx     0x0805F770     0x0805FBAC   0x08000000  0x08000000    1
+-0401           cdx     0x080975A4     0x08097624   0x08000000  0x08000000    1
+-0401           cdx     0x080998CC     0x0809993C   0x08000000  0x08000000    1
+-0401           cdx     0x080FCF98     0x080FFFFE   0x08000000  0x08000000    0
++0401           cdx     0x08054118     0x08057A78   0x08000000  0x08000000    1
++0401           cdx     0x080FCFB8     0x080FFFFE   0x08000000  0x08000000    0

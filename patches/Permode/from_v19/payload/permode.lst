@@ -1,0 +1,86 @@
+
+permode_08057C14.elf:     file format elf32-littlearm
+
+Contents of section .text:
+ 80fcd88 07207047 f8b5d1e9 17574c6e 064615b9  . pG.....WLn.F..
+ 80fcd98 35462846 f8bd002f fad040f2 0d206af7  5F(F.../..@.. j.
+ 80fcda8 0ef90228 2edd0b28 2cd06cbb 3c463d46  ...(...(,.l.<F=F
+ 80fcdb8 164b1a6e aa4208d1 5a6ea242 05d12a6b  .K.n.B..Zn.B..*k
+ 80fcdc8 a24202d1 e26aaa42 05d0c3e9 1854c5e9  .B...j.B.....T..
+ 80fcdd8 0b54c4e9 0b54a6f1 0803022b d8d895f8  .T...T.....+....
+ 80fcde8 2050b542 d4d094f8 2030b342 d0d02946   P.B.... 0.B..)F
+ 80fcdf8 4ff4de70 6af73ff8 002140f2 bd106af7  O..pj.?..!@...j.
+ 80fce08 3af8c6e7 2c46d3e7 3d46d1e7 00bb0068  :...,F..=F.....h
+ 80fce18 08b55af7 fbfe2146 fff7b4ff 08bd00bf  ..Z...!F........
+
+Disassembly of section .text:
+
+080fcd88 <permode_tss>:
+ 80fcd88:	2007      	movs	r0, #7
+ 80fcd8a:	4770      	bx	lr
+
+080fcd8c <permode_page>:
+ 80fcd8c:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+ 80fcd8e:	e9d1 5717 	ldrd	r5, r7, [r1, #92]	@ 0x5c
+ 80fcd92:	6e4c      	ldr	r4, [r1, #100]	@ 0x64
+ 80fcd94:	4606      	mov	r6, r0
+ 80fcd96:	b915      	cbnz	r5, 80fcd9e <permode_page+0x12>
+ 80fcd98:	4635      	mov	r5, r6
+ 80fcd9a:	4628      	mov	r0, r5
+ 80fcd9c:	bdf8      	pop	{r3, r4, r5, r6, r7, pc}
+ 80fcd9e:	2f00      	cmp	r7, #0
+ 80fcda0:	d0fa      	beq.n	80fcd98 <permode_page+0xc>
+ 80fcda2:	f240 200d 	movw	r0, #525	@ 0x20d
+ 80fcda6:	f76a f90e 	bl	8066fc6 <fw_variable_set+0x147>
+ 80fcdaa:	2802      	cmp	r0, #2
+ 80fcdac:	dd2e      	ble.n	80fce0c <permode_page+0x80>
+ 80fcdae:	280b      	cmp	r0, #11
+ 80fcdb0:	d02c      	beq.n	80fce0c <permode_page+0x80>
+ 80fcdb2:	bb6c      	cbnz	r4, 80fce10 <permode_page+0x84>
+ 80fcdb4:	463c      	mov	r4, r7
+ 80fcdb6:	463d      	mov	r5, r7
+ 80fcdb8:	4b16      	ldr	r3, [pc, #88]	@ (80fce14 <permode_page+0x88>)
+ 80fcdba:	6e1a      	ldr	r2, [r3, #96]	@ 0x60
+ 80fcdbc:	42aa      	cmp	r2, r5
+ 80fcdbe:	d108      	bne.n	80fcdd2 <permode_page+0x46>
+ 80fcdc0:	6e5a      	ldr	r2, [r3, #100]	@ 0x64
+ 80fcdc2:	42a2      	cmp	r2, r4
+ 80fcdc4:	d105      	bne.n	80fcdd2 <permode_page+0x46>
+ 80fcdc6:	6b2a      	ldr	r2, [r5, #48]	@ 0x30
+ 80fcdc8:	42a2      	cmp	r2, r4
+ 80fcdca:	d102      	bne.n	80fcdd2 <permode_page+0x46>
+ 80fcdcc:	6ae2      	ldr	r2, [r4, #44]	@ 0x2c
+ 80fcdce:	42aa      	cmp	r2, r5
+ 80fcdd0:	d005      	beq.n	80fcdde <permode_page+0x52>
+ 80fcdd2:	e9c3 5418 	strd	r5, r4, [r3, #96]	@ 0x60
+ 80fcdd6:	e9c5 540b 	strd	r5, r4, [r5, #44]	@ 0x2c
+ 80fcdda:	e9c4 540b 	strd	r5, r4, [r4, #44]	@ 0x2c
+ 80fcdde:	f1a6 0308 	sub.w	r3, r6, #8
+ 80fcde2:	2b02      	cmp	r3, #2
+ 80fcde4:	d8d8      	bhi.n	80fcd98 <permode_page+0xc>
+ 80fcde6:	f895 5020 	ldrb.w	r5, [r5, #32]
+ 80fcdea:	42b5      	cmp	r5, r6
+ 80fcdec:	d0d4      	beq.n	80fcd98 <permode_page+0xc>
+ 80fcdee:	f894 3020 	ldrb.w	r3, [r4, #32]
+ 80fcdf2:	42b3      	cmp	r3, r6
+ 80fcdf4:	d0d0      	beq.n	80fcd98 <permode_page+0xc>
+ 80fcdf6:	4629      	mov	r1, r5
+ 80fcdf8:	f44f 70de 	mov.w	r0, #444	@ 0x1bc
+ 80fcdfc:	f76a f83f 	bl	8066e7e <pm_chain+0xf269>
+ 80fce00:	2100      	movs	r1, #0
+ 80fce02:	f240 10bd 	movw	r0, #445	@ 0x1bd
+ 80fce06:	f76a f83a 	bl	8066e7e <pm_chain+0xf269>
+ 80fce0a:	e7c6      	b.n	80fcd9a <permode_page+0xe>
+ 80fce0c:	462c      	mov	r4, r5
+ 80fce0e:	e7d3      	b.n	80fcdb8 <permode_page+0x2c>
+ 80fce10:	463d      	mov	r5, r7
+ 80fce12:	e7d1      	b.n	80fcdb8 <permode_page+0x2c>
+ 80fce14:	6800bb00 	.word	0x6800bb00
+
+080fce18 <permode_page_hook>:
+ 80fce18:	b508      	push	{r3, lr}
+ 80fce1a:	f75a fefb 	bl	8057c14 <pm_chain-0x1>
+ 80fce1e:	4621      	mov	r1, r4
+ 80fce20:	f7ff ffb4 	bl	80fcd8c <permode_page>
+ 80fce24:	bd08      	pop	{r3, pc}
+ 80fce26:	bf00      	nop

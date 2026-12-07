@@ -1,0 +1,156 @@
+{
+ "features": {
+  "parent:for-her-product-configuration": {
+   "regions": 27,
+   "bytes": 8373,
+   "first": "0x08004008",
+   "end_exclusive": "0x0800B520"
+  },
+  "patch-custom-settings": {
+   "regions": 48,
+   "bytes": 940,
+   "first": "0x080044A0",
+   "end_exclusive": "0x080EC514"
+  },
+  "patch-unlock-uilimits": {
+   "regions": 13,
+   "bytes": 61,
+   "first": "0x08004FE4",
+   "end_exclusive": "0x080081C5"
+  },
+  "patch-asv-ps-range": {
+   "regions": 8,
+   "bytes": 14,
+   "first": "0x08008054",
+   "end_exclusive": "0x08076CCB"
+  },
+  "parent:therapy-screen-style": {
+   "regions": 1,
+   "bytes": 1,
+   "first": "0x080084A8",
+   "end_exclusive": "0x080084A9"
+  },
+  "parent:ramp-auto-option": {
+   "regions": 1,
+   "bytes": 1,
+   "first": "0x0800898C",
+   "end_exclusive": "0x0800898D"
+  },
+  "parent:for-her-product-configuration+patch-custom-settings": {
+   "regions": 3,
+   "bytes": 6,
+   "first": "0x08009BE5",
+   "end_exclusive": "0x08009BF1"
+  },
+  "patch-variable-callbacks": {
+   "regions": 2,
+   "bytes": 136,
+   "first": "0x0803FF80",
+   "end_exclusive": "0x08075F48"
+  },
+  "patch-font-repack": {
+   "regions": 701,
+   "bytes": 61327,
+   "first": "0x080403A1",
+   "end_exclusive": "0x08099B91"
+  },
+  "payload:autoepap": {
+   "regions": 1,
+   "bytes": 13940,
+   "first": "0x08054238",
+   "end_exclusive": "0x080578AC"
+  },
+  "parent:per-mode-screen-hook-site": {
+   "regions": 4,
+   "bytes": 12,
+   "first": "0x08062C64",
+   "end_exclusive": "0x0806331B"
+  },
+  "patch-expand-heap": {
+   "regions": 2,
+   "bytes": 11,
+   "first": "0x08068E28",
+   "end_exclusive": "0x0807293B"
+  },
+  "patch-mop-callback-dispatcher": {
+   "regions": 1,
+   "bytes": 3,
+   "first": "0x08075F74",
+   "end_exclusive": "0x08075F77"
+  },
+  "patch-autoepap": {
+   "regions": 24,
+   "bytes": 85,
+   "first": "0x080A0F74",
+   "end_exclusive": "0x080F9C43"
+  },
+  "patch-target-rh": {
+   "regions": 1,
+   "bytes": 4,
+   "first": "0x080D2B80",
+   "end_exclusive": "0x080D2B84"
+  },
+  "payload:tss_mode_screen": {
+   "regions": 1,
+   "bytes": 32,
+   "first": "0x080FCF98",
+   "end_exclusive": "0x080FCFB8"
+  },
+  "payload:mop_callback_dispatcher": {
+   "regions": 1,
+   "bytes": 36,
+   "first": "0x080FCFB8",
+   "end_exclusive": "0x080FCFDC"
+  },
+  "payload:vid_spoof": {
+   "regions": 1,
+   "bytes": 152,
+   "first": "0x080FD498",
+   "end_exclusive": "0x080FD530"
+  },
+  "payload:custom_menu_hooks": {
+   "regions": 1,
+   "bytes": 936,
+   "first": "0x080FF228",
+   "end_exclusive": "0x080FF5D0"
+  },
+  "payload:target_rh": {
+   "regions": 1,
+   "bytes": 62,
+   "first": "0x080FFCC4",
+   "end_exclusive": "0x080FFD02"
+  }
+ },
+ "payload_blocks": [
+  {
+   "start": "0x080FCF98",
+   "end_exclusive": "0x080FCFB8",
+   "name": "tss_mode_screen"
+  },
+  {
+   "start": "0x080FCFB8",
+   "end_exclusive": "0x080FCFE4",
+   "name": "mop_callback_dispatcher"
+  },
+  {
+   "start": "0x080FD498",
+   "end_exclusive": "0x080FD530",
+   "name": "vid_spoof"
+  },
+  {
+   "start": "0x080FF228",
+   "end_exclusive": "0x080FF5D0",
+   "name": "custom_menu_hooks"
+  },
+  {
+   "start": "0x080FFCC4",
+   "end_exclusive": "0x080FFD02",
+   "name": "target_rh"
+  },
+  {
+   "start": "0x08054238",
+   "end_exclusive": "0x080578AC",
+   "name": "autoepap"
+  }
+ ]
+}

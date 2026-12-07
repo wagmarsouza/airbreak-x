@@ -1,0 +1,40 @@
+{
+ "name": "Learn Targets for the AirCurve 10 SX567-0401 iVAPS menu (v14 -> v15)",
+ "description": "Adds the Learn Targets item below Mask in the iVAPS settings list, the Learn Targets page (mm:ss countdown, Stop Learning), the Targets Learnt page (Accept / Cancel), and the three engine-side enablers the factory 0401 lacks. Input: the two v14 images produced by the Full iVAPS+AutoEPAP patch.",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v14_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v15_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets.bin"
+  },
+  "ForHer": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v14_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v15_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets.bin"
+  }
+ },
+ "regions": [
+  {"id": "zrm_perm_mask", "address": "0x080085B9", "length": 1, "kind": "data",
+   "title": "System-state variable ZRM: allowed-values mask 0xDFF -> 0xFFF (permits state 9 = learning)"},
+  {"id": "hook_mask_item", "address": "0x08062414", "length": 4, "kind": "hook",
+   "title": "Settings list builder: the call that adds the Mask item now goes to lt_hook_mask (adds Mask, then Learn Targets)"},
+  {"id": "hook_default_page", "address": "0x08063C58", "length": 4, "kind": "hook",
+   "title": "Factory 'go to default page' action: page number comes from lt_default_page_hook (page 15 while learning)"},
+  {"id": "hook_page_create", "address": "0x0806E28C", "length": 4, "kind": "hook",
+   "title": "Menu controller init: the call to gui_create_menus goes to lt_create_pages (factory pages + pages 15 and 16)"},
+  {"id": "hook_page_var", "address": "0x0806E2F6", "length": 4, "kind": "hook",
+   "title": "Page sync: the read of the page variable goes to lt_page_var_hook (page 16 when valid targets await confirmation)"},
+  {"id": "page_limit", "address": "0x0806E2FC", "length": 1, "kind": "code",
+   "title": "Page sync: page-count limit 15 -> 17 (immediate of cmp r7, #n)"},
+  {"id": "hook_item_var", "address": "0x0806E314", "length": 4, "kind": "hook",
+   "title": "Page sync: the read of the item variable goes to lt_item_var_hook (cursor on Accept)"},
+  {"id": "page_table_direct", "address": "0x0806E342", "length": 10, "kind": "code",
+   "title": "Page lookup (set page): inline page array -> pointer to page table"},
+  {"id": "page_table_zero", "address": "0x0806E362", "length": 10, "kind": "code",
+   "title": "Page lookup (current page, arg 0): inline page array -> pointer to page table"},
+  {"id": "page_table_get", "address": "0x0806E378", "length": 8, "kind": "code",
+   "title": "Page lookup (get current page object): inline page array -> pointer to page table"},
+  {"id": "page_table_activate", "address": "0x0806E382", "length": 8, "kind": "code",
+   "title": "Page lookup (activate current page): inline page array -> pointer to page table"},
+  {"id": "payload", "address": "0x080FD530", "length": 1616, "kind": "payload", "file": "payload/lt_pages_v15.bin",
+   "title": "Injected code and data (lt_pages.c) in previously erased flash"}
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "name": "Mode PCV for SX567-0401 ASV (airbreak-plus base image)",
+ "description": "Adds Mode PCV, Pressure-Controlled Ventilation after the AirBreak project (osresearch/airbreak, breath.c): a 13th entry 'PCV' on the page of the Mode setting; inside the machine it is Mode PAC plus a stored flag. In PCV the machine alternates between the EPAP and the IPAP setting at the Resp. Rate setting, staying at IPAP for the Ti setting. A row 'Target Vt' (Off, 50 to 1000 ml), shown in PCV only, adds closed-loop volume control: the high pressure is then adjusted by the factory iVAPS servo to hold the tidal volume, with IPAP as its ceiling, and the patient can start breaths, the set rate being the backup rate. Every other mode, PAC included, is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Proof of concept, not for life support. Input: the ASV base image produced by the Base iVAPS+AutoEPAP patch.",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-PCV.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "var_rdh_descriptor",
+   "address": "0x0800825C",
+   "length": 28,
+   "kind": "data",
+   "title": "Numeric variable RDH (id 0x01F4) descriptor: reclaimed Reminder variable -> \"Target Vt\", 0 to 1000 step 50, unit ml, default 0"
+  },
+  {
+   "id": "var_rdw_descriptor",
+   "address": "0x08008278",
+   "length": 28,
+   "kind": "data",
+   "title": "Numeric variable RDW (id 0x01F5) descriptor: reclaimed Reminder variable -> the PCV flag, 0 to 1, default 0, no name and no row"
+  },
+  {
+   "id": "mode_option_count",
+   "address": "0x0800858D",
+   "length": 1,
+   "kind": "data",
+   "title": "Option variable MOP (Mode, id 0x020D) descriptor: number of options 12 -> 13"
+  },
+  {
+   "id": "mode_option_strings",
+   "address": "0x08008594",
+   "length": 2,
+   "kind": "data",
+   "title": "MOP descriptor: string of the first option 241 -> 29460 (13 consecutive new records)"
+  },
+  {
+   "id": "new_strings",
+   "address": "0x0803DA10",
+   "length": 344,
+   "kind": "data",
+   "title": "New string records in erased configuration-block flash: id 29430 \"Target Vt\" with its index array, raw pointers and texts in seven languages; ids 29460 to 29472, the options of Mode (the twelve factory ones, pointing at the factory index arrays, and \"PCV\")"
+  },
+  {
+   "id": "payload_code",
+   "address": "0x0803EA10",
+   "length": 1744,
+   "kind": "payload",
+   "title": "Injected code (pcv.c): Mode page option, Target Vt row, PCV wave and volume loop, in factory-erased flash of the configuration block",
+   "file": "payload/pcv_code.bin"
+  },
+  {
+   "id": "list_capacity",
+   "address": "0x08061FBA",
+   "length": 1,
+   "kind": "code",
+   "title": "Clinical Settings list capacity 79 -> 80 (immediate of movs r2, #n)"
+  },
+  {
+   "id": "hook_mode",
+   "address": "0x08062058",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that creates the Mode row, bl 0x08065D54 -> bl pcv_hook_mode"
+  },
+  {
+   "id": "hook_rise",
+   "address": "0x080623DE",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the Rise Time row, bl scrollbar_add_item -> bl pcv_hook_rise"
+  },
+  {
+   "id": "hook_mask",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that appends the Mask item, bl airbreak's therapy-section hook -> bl pcv_hook_mask"
+  },
+  {
+   "id": "menu_registry_record",
+   "address": "0x080637C6",
+   "length": 8,
+   "kind": "data",
+   "title": "airbreak custom-menu registry: one record {container 0x7F, numeric, variable 0x01F4, mode mask 0x00000400 = PAC} in place of the terminator"
+  },
+  {
+   "id": "step_wave",
+   "address": "0x080F9778",
+   "length": 4,
+   "kind": "data",
+   "title": "Method table of the two-level pressure wave module (modes S, ST, T, PAC): step routine 0x080B03A5 -> pcv_wave_step"
+  }
+ ]
+}

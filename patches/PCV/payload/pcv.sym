@@ -1,0 +1,17 @@
+0803ea10 t volume_stop
+0803ea40 t pcv_text
+0803ea9a t pcv_on
+0803eabe t pcv_update_visible
+0803eb08 t pcv_rise_update_visible
+0803eb30 t pcv_set_commit
+0803eb80 t pcv_set_load
+0803ebbe t pcv_mode_text
+0803ec00 T pcv_hook_mask
+0803ec38 T pcv_hook_mode
+0803ec6c T pcv_hook_rise
+0803ec88 T pcv_wave_step
+0803ef14 T pcv_vtable
+0803ef98 T pcv_set_vtable
+0803efd8 T pcv_mode_vtable
+0803f05c T pcv_rise_vtable
+080ff229 A pcv_chain_mask

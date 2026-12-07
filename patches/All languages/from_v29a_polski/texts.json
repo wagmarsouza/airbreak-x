@@ -1,0 +1,8857 @@
+{
+"languages": [
+"English",
+"Deutsch",
+"Türkçe",
+"Polski"
+],
+"numbers": [
+0,
+2,
+15,
+18
+],
+"records": [
+{
+"id": 0,
+"texts": {
+"English": [
+"Home",
+"image"
+],
+"Deutsch": [
+"Startseite",
+"image"
+],
+"Türkçe": [
+"Anasayfa",
+"donor 0205"
+],
+"Polski": [
+"Ekran Główny",
+"donor 0205"
+]
+}
+},
+{
+"id": 1,
+"texts": {
+"English": [
+"Settings",
+"image"
+],
+"Deutsch": [
+"Einstellungen",
+"image"
+],
+"Türkçe": [
+"Ayarlar",
+"donor 0205"
+],
+"Polski": [
+"Ustawienia",
+"donor 0205"
+]
+}
+},
+{
+"id": 2,
+"texts": {
+"English": [
+"My Options",
+"image"
+],
+"Deutsch": [
+"Meine Optionen",
+"image"
+],
+"Türkçe": [
+"Seçeneklerim",
+"donor 0205"
+],
+"Polski": [
+"Moje opcje",
+"donor 0205"
+]
+}
+},
+{
+"id": 3,
+"texts": {
+"English": [
+"About",
+"image"
+],
+"Deutsch": [
+"Info",
+"image"
+],
+"Türkçe": [
+"Hakkında",
+"donor 0205"
+],
+"Polski": [
+"Info.",
+"donor 0205"
+]
+}
+},
+{
+"id": 4,
+"texts": {
+"English": [
+"Humidifier",
+"image"
+],
+"Deutsch": [
+"Befeuchter",
+"image"
+],
+"Türkçe": [
+"Nemlendirici",
+"donor 0205"
+],
+"Polski": [
+"Nawilżacz",
+"donor 0205"
+]
+}
+},
+{
+"id": 5,
+"texts": {
+"English": [
+"Mask Fit",
+"image"
+],
+"Deutsch": [
+"Maskentest",
+"image"
+],
+"Türkçe": [
+"Maske Oturumu",
+"donor 0205"
+],
+"Polski": [
+"Dopas.maski",
+"donor 0205"
+]
+}
+},
+{
+"id": 6,
+"texts": {
+"English": [
+"Learn Targets",
+"image"
+],
+"Deutsch": [
+"IVAPS Diag.-Mod.",
+"image"
+],
+"Türkçe": [
+"Hedef Öğren",
+"donor 0205"
+],
+"Polski": [
+"Cele Adaptacji",
+"donor 0205"
+]
+}
+},
+{
+"id": 7,
+"texts": {
+"English": [
+"Sleep Report",
+"image"
+],
+"Deutsch": [
+"Schlafbericht",
+"image"
+],
+"Türkçe": [
+"Uyku Raporu",
+"donor 0205"
+],
+"Polski": [
+"Raport snu",
+"donor 0205"
+]
+}
+},
+{
+"id": 8,
+"texts": {
+"English": [
+"Monitoring",
+"image"
+],
+"Deutsch": [
+"Daten",
+"image"
+],
+"Türkçe": [
+"İzleme",
+"donor 0205"
+],
+"Polski": [
+"Monitorow.",
+"donor 0205"
+]
+}
+},
+{
+"id": 9,
+"texts": {
+"English": [
+"Oximeter",
+"image"
+],
+"Deutsch": [
+"Oximeter",
+"image"
+],
+"Türkçe": [
+"Oksimetre",
+"donor 0205"
+],
+"Polski": [
+"Pulsoksymetr",
+"donor 0205"
+]
+}
+},
+{
+"id": 10,
+"texts": {
+"English": [
+"Exit Clinical Menu",
+"image"
+],
+"Deutsch": [
+"Klin. Menü schließen",
+"image"
+],
+"Türkçe": [
+"Klinik Menüden Çıkış",
+"donor 0205"
+],
+"Polski": [
+"Wyjdź z menu klin.",
+"donor 0205"
+]
+}
+},
+{
+"id": 11,
+"texts": {
+"English": [
+"Therapy",
+"image"
+],
+"Deutsch": [
+"Therapie",
+"image"
+],
+"Türkçe": [
+"Tedavi",
+"donor 0205"
+],
+"Polski": [
+"Terapia",
+"donor 0205"
+]
+}
+},
+{
+"id": 12,
+"texts": {
+"English": [
+"Mode",
+"image"
+],
+"Deutsch": [
+"Modus",
+"image"
+],
+"Türkçe": [
+"Mod",
+"donor 0205"
+],
+"Polski": [
+"Tryb",
+"donor 0205"
+]
+}
+},
+{
+"id": 13,
+"texts": {
+"English": [
+"Height",
+"image"
+],
+"Deutsch": [
+"Größe",
+"image"
+],
+"Türkçe": [
+"Boy",
+"donor 0205"
+],
+"Polski": [
+"Wzrost",
+"donor 0205"
+]
+}
+},
+{
+"id": 14,
+"texts": {
+"English": [
+"Target Pt Rate",
+"image"
+],
+"Deutsch": [
+"Zielb.-Freq.",
+"image"
+],
+"Türkçe": [
+"Hedef Slnm Hızı",
+"donor 0205"
+],
+"Polski": [
+"Częstość docel.",
+"donor 0205"
+]
+}
+},
+{
+"id": 15,
+"texts": {
+"English": [
+"Target Va",
+"image"
+],
+"Deutsch": [
+"Al. Zielvent.",
+"image"
+],
+"Türkçe": [
+"Hedef Va",
+"donor 0205"
+],
+"Polski": [
+"Went.docel.",
+"donor 0205"
+]
+}
+},
+{
+"id": 16,
+"texts": {
+"English": [
+"Vt/kg",
+"image"
+],
+"Deutsch": [
+"Vt/kg",
+"image"
+],
+"Türkçe": [
+"Vt/kg",
+"donor 0205"
+],
+"Polski": [
+"Vt/kg",
+"donor 0205"
+]
+}
+},
+{
+"id": 17,
+"texts": {
+"English": [
+"Set Pressure",
+"image"
+],
+"Deutsch": [
+"Eingest. Druck",
+"image"
+],
+"Türkçe": [
+"Basıncı Ayarla",
+"donor 0205"
+],
+"Polski": [
+"Ustaw ciśnienie",
+"donor 0205"
+]
+}
+},
+{
+"id": 18,
+"texts": {
+"English": [
+"Max Pressure",
+"image"
+],
+"Deutsch": [
+"Max. Druck",
+"image"
+],
+"Türkçe": [
+"Azami  Basınç",
+"donor 0205"
+],
+"Polski": [
+"Ciśn. maks.",
+"donor 0205"
+]
+}
+},
+{
+"id": 19,
+"texts": {
+"English": [
+"Min Pressure",
+"image"
+],
+"Deutsch": [
+"Min. Druck",
+"image"
+],
+"Türkçe": [
+"Min Basınç",
+"donor 0205"
+],
+"Polski": [
+"Ciśn. min.",
+"donor 0205"
+]
+}
+},
+{
+"id": 20,
+"texts": {
+"English": [
+"IPAP",
+"image"
+],
+"Deutsch": [
+"IPAP",
+"image"
+],
+"Türkçe": [
+"IPAP",
+"donor 0205"
+],
+"Polski": [
+"IPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 21,
+"texts": {
+"English": [
+"Max IPAP",
+"image"
+],
+"Deutsch": [
+"Max IPAP",
+"image"
+],
+"Türkçe": [
+"Azami IPAP",
+"donor 0205"
+],
+"Polski": [
+"Maks. IPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 22,
+"texts": {
+"English": [
+"EPAP",
+"image"
+],
+"Deutsch": [
+"EPAP",
+"image"
+],
+"Türkçe": [
+"EPAP",
+"donor 0205"
+],
+"Polski": [
+"EPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 23,
+"texts": {
+"English": [
+"Min EPAP",
+"image"
+],
+"Deutsch": [
+"Min EPAP",
+"image"
+],
+"Türkçe": [
+"Min EPAP",
+"donor 0205"
+],
+"Polski": [
+"Min. EPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 24,
+"texts": {
+"English": [
+"Max EPAP",
+"image"
+],
+"Deutsch": [
+"Max EPAP",
+"image"
+],
+"Türkçe": [
+"Maks EPAP",
+"donor 0205"
+],
+"Polski": [
+"Maks. EPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 25,
+"texts": {
+"English": [
+"PS",
+"image"
+],
+"Deutsch": [
+"DU",
+"image"
+],
+"Türkçe": [
+"BD",
+"donor 0205"
+],
+"Polski": [
+"PS",
+"donor 0205"
+]
+}
+},
+{
+"id": 26,
+"texts": {
+"English": [
+"Min PS",
+"image"
+],
+"Deutsch": [
+"Min. DU",
+"image"
+],
+"Türkçe": [
+"Min BD",
+"donor 0205"
+],
+"Polski": [
+"Min. PS",
+"donor 0205"
+]
+}
+},
+{
+"id": 27,
+"texts": {
+"English": [
+"Max PS",
+"image"
+],
+"Deutsch": [
+"Max. DU",
+"image"
+],
+"Türkçe": [
+"Azami BD",
+"donor 0205"
+],
+"Polski": [
+"Maks. PS",
+"donor 0205"
+]
+}
+},
+{
+"id": 28,
+"texts": {
+"English": [
+"Resp. Rate",
+"image"
+],
+"Deutsch": [
+"Atemfrequenz",
+"image"
+],
+"Türkçe": [
+"Solunum Hızı",
+"donor 0205"
+],
+"Polski": [
+"Częst. oddechu",
+"donor 0205"
+]
+}
+},
+{
+"id": 29,
+"texts": {
+"English": [
+"Backup Rate",
+"image"
+],
+"Deutsch": [
+"Backup Freq.",
+"image"
+],
+"Türkçe": [
+"Destek Slnm Hızı",
+"donor 0205"
+],
+"Polski": [
+"Częst. Zapas.",
+"donor 0205"
+]
+}
+},
+{
+"id": 30,
+"texts": {
+"English": [
+"Easy-Breathe",
+"image"
+],
+"Deutsch": [
+"Easy-Breathe",
+"image"
+],
+"Türkçe": [
+"Easy-Breathe",
+"donor 0205"
+],
+"Polski": [
+"Easy-Breathe",
+"donor 0205"
+]
+}
+},
+{
+"id": 31,
+"texts": {
+"English": [
+"Ti",
+"image"
+],
+"Deutsch": [
+"Ti",
+"image"
+],
+"Türkçe": [
+"Ti",
+"donor 0205"
+],
+"Polski": [
+"Ti",
+"donor 0205"
+]
+}
+},
+{
+"id": 32,
+"texts": {
+"English": [
+"Ti Max",
+"image"
+],
+"Deutsch": [
+"Ti Max",
+"image"
+],
+"Türkçe": [
+"Max Ti",
+"donor 0205"
+],
+"Polski": [
+"Ti max",
+"donor 0205"
+]
+}
+},
+{
+"id": 33,
+"texts": {
+"English": [
+"Ti Min",
+"image"
+],
+"Deutsch": [
+"Ti Min",
+"image"
+],
+"Türkçe": [
+"Min Ti",
+"donor 0205"
+],
+"Polski": [
+"Ti min.",
+"donor 0205"
+]
+}
+},
+{
+"id": 34,
+"texts": {
+"English": [
+"Rise Time",
+"image"
+],
+"Deutsch": [
+"Anstiegszeit",
+"image"
+],
+"Türkçe": [
+"Yükslm Süre",
+"donor 0205"
+],
+"Polski": [
+"Cz. narast.",
+"donor 0205"
+]
+}
+},
+{
+"id": 35,
+"texts": {
+"English": [
+"Trigger",
+"image"
+],
+"Deutsch": [
+"TgI",
+"image"
+],
+"Türkçe": [
+"Tetik",
+"donor 0205"
+],
+"Polski": [
+"Wyzwalacz",
+"donor 0205"
+]
+}
+},
+{
+"id": 36,
+"texts": {
+"English": [
+"Cycle",
+"image"
+],
+"Deutsch": [
+"TgE",
+"image"
+],
+"Türkçe": [
+"Döngü",
+"donor 0205"
+],
+"Polski": [
+"Cykl",
+"donor 0205"
+]
+}
+},
+{
+"id": 37,
+"texts": {
+"English": [
+"Learn Targets",
+"image"
+],
+"Deutsch": [
+"iVAPS Diag.-Modus",
+"image"
+],
+"Türkçe": [
+"Hedef Öğren",
+"donor 0205"
+],
+"Polski": [
+"Cele adaptacji",
+"donor 0205"
+]
+}
+},
+{
+"id": 38,
+"texts": {
+"English": [
+"Comfort",
+"image"
+],
+"Deutsch": [
+"Komfort",
+"image"
+],
+"Türkçe": [
+"Konfor",
+"donor 0205"
+],
+"Polski": [
+"Komfort",
+"donor 0205"
+]
+}
+},
+{
+"id": 39,
+"texts": {
+"English": [
+"Ramp Time",
+"image"
+],
+"Deutsch": [
+"Rampe",
+"image"
+],
+"Türkçe": [
+"Rampa Zmn",
+"donor 0205"
+],
+"Polski": [
+"Czas naras.",
+"donor 0205"
+]
+}
+},
+{
+"id": 40,
+"texts": {
+"English": [
+"Start Pressure",
+"image"
+],
+"Deutsch": [
+"Startdruck",
+"image"
+],
+"Türkçe": [
+"Basıncı Başlat",
+"donor 0205"
+],
+"Polski": [
+"Ciśn. pocz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 41,
+"texts": {
+"English": [
+"Start EPAP",
+"image"
+],
+"Deutsch": [
+"Start EPAP",
+"image"
+],
+"Türkçe": [
+"EPAP Başlat",
+"donor 0205"
+],
+"Polski": [
+"EPAP początk.",
+"donor 0205"
+]
+}
+},
+{
+"id": 42,
+"texts": {
+"English": [
+"EPR",
+"image"
+],
+"Deutsch": [
+"EPR",
+"image"
+],
+"Türkçe": [
+"EPR",
+"donor 0205"
+],
+"Polski": [
+"EPR",
+"donor 0205"
+]
+}
+},
+{
+"id": 43,
+"texts": {
+"English": [
+"EPR Type",
+"image"
+],
+"Deutsch": [
+"EPR Typ",
+"image"
+],
+"Türkçe": [
+"EPR Tip",
+"donor 0205"
+],
+"Polski": [
+"Typ EPR",
+"donor 0205"
+]
+}
+},
+{
+"id": 44,
+"texts": {
+"English": [
+"EPR Level",
+"image"
+],
+"Deutsch": [
+"EPR-Stufe",
+"image"
+],
+"Türkçe": [
+"EPR Düzeyi",
+"donor 0205"
+],
+"Polski": [
+"Poziom EPR",
+"donor 0205"
+]
+}
+},
+{
+"id": 45,
+"texts": {
+"English": [
+"Response",
+"image"
+],
+"Deutsch": [
+"Reaktion",
+"image"
+],
+"Türkçe": [
+"Tepki",
+"donor 0205"
+],
+"Polski": [
+"Odpow.",
+"donor 0205"
+]
+}
+},
+{
+"id": 46,
+"texts": {
+"English": [
+"Climate Ctrl",
+"image"
+],
+"Deutsch": [
+"Climate Ctrl",
+"image"
+],
+"Türkçe": [
+"Climate Ctrl",
+"donor 0205"
+],
+"Polski": [
+"Climate Ctrl",
+"donor 0205"
+]
+}
+},
+{
+"id": 47,
+"texts": {
+"English": [
+"Tube Temp.",
+"image"
+],
+"Deutsch": [
+"Temperatur",
+"image"
+],
+"Türkçe": [
+"Hortum Sıcaklığı",
+"donor 0205"
+],
+"Polski": [
+"Temp. rury",
+"donor 0205"
+]
+}
+},
+{
+"id": 48,
+"texts": {
+"English": [
+"Humidity Level",
+"image"
+],
+"Deutsch": [
+"Bef. niveau",
+"image"
+],
+"Türkçe": [
+"Nemlilik Düzeyi",
+"donor 0205"
+],
+"Polski": [
+"Poziom Wilg.",
+"donor 0205"
+]
+}
+},
+{
+"id": 49,
+"texts": {
+"English": [
+"Pressure Relief",
+"image"
+],
+"Deutsch": [
+"EPR",
+"image"
+],
+"Türkçe": [
+"Basınç Tahliye",
+"donor 0205"
+],
+"Polski": [
+"Dekompresja",
+"donor 0205"
+]
+}
+},
+{
+"id": 50,
+"texts": {
+"English": [
+"SmartStart",
+"image"
+],
+"Deutsch": [
+"SmartStart",
+"image"
+],
+"Türkçe": [
+"SmartStart",
+"donor 0205"
+],
+"Polski": [
+"SmartStart",
+"donor 0205"
+]
+}
+},
+{
+"id": 51,
+"texts": {
+"English": [
+"Accessories",
+"image"
+],
+"Deutsch": [
+"Zubehör",
+"image"
+],
+"Türkçe": [
+"Aksesuarlar",
+"donor 0205"
+],
+"Polski": [
+"Akcesoria",
+"donor 0205"
+]
+}
+},
+{
+"id": 52,
+"texts": {
+"English": [
+"Mask",
+"image"
+],
+"Deutsch": [
+"Maske",
+"image"
+],
+"Türkçe": [
+"Maske",
+"donor 0205"
+],
+"Polski": [
+"Maska",
+"donor 0205"
+]
+}
+},
+{
+"id": 53,
+"texts": {
+"English": [
+"Tube",
+"image"
+],
+"Deutsch": [
+"Schlauch",
+"image"
+],
+"Türkçe": [
+"Hortum",
+"donor 0205"
+],
+"Polski": [
+"Rura",
+"donor 0205"
+]
+}
+},
+{
+"id": 54,
+"texts": {
+"English": [
+"Run Mask Fit",
+"image"
+],
+"Deutsch": [
+"Start Maskentest",
+"image"
+],
+"Türkçe": [
+"Maske Uyum Bşlt",
+"donor 0205"
+],
+"Polski": [
+"Dopasuj maskę",
+"donor 0205"
+]
+}
+},
+{
+"id": 55,
+"texts": {
+"English": [
+"Stop Mask Fit",
+"image"
+],
+"Deutsch": [
+"Stopp Maskentest",
+"image"
+],
+"Türkçe": [
+"Maske Testini Durdr",
+"donor 0205"
+],
+"Polski": [
+"Zatrz. dopas. maski",
+"donor 0205"
+]
+}
+},
+{
+"id": 56,
+"texts": {
+"English": [
+"AB Filter",
+"image"
+],
+"Deutsch": [
+"AB-Filter",
+"image"
+],
+"Türkçe": [
+"AB Filtresi",
+"donor 0205"
+],
+"Polski": [
+"Filtr AB",
+"donor 0205"
+]
+}
+},
+{
+"id": 57,
+"texts": {
+"English": [
+"Ext. Humidifier",
+"image"
+],
+"Deutsch": [
+"Ext. Befeuchter",
+"image"
+],
+"Türkçe": [
+"Har. Nemlndirici",
+"donor 0205"
+],
+"Polski": [
+"Zew. nawilżacz",
+"donor 0205"
+]
+}
+},
+{
+"id": 58,
+"texts": {
+"English": [
+"View Oximeter",
+"image"
+],
+"Deutsch": [
+"Oximeter anz.",
+"image"
+],
+"Türkçe": [
+"Oksimet. Görntle",
+"donor 0205"
+],
+"Polski": [
+"Wyśw. oksymetr",
+"donor 0205"
+]
+}
+},
+{
+"id": 59,
+"texts": {
+"English": [
+"Alarms",
+"image"
+],
+"Deutsch": [
+"Alarme",
+"image"
+],
+"Türkçe": [
+"Alarmlar",
+"donor 0205"
+],
+"Polski": [
+"Alarmy",
+"donor 0205"
+]
+}
+},
+{
+"id": 60,
+"texts": {
+"English": [
+"Low MV",
+"image"
+],
+"Deutsch": [
+"MV tief",
+"image"
+],
+"Türkçe": [
+"Düşük MV",
+"donor 0205"
+],
+"Polski": [
+"Niskie MV",
+"donor 0205"
+]
+}
+},
+{
+"id": 61,
+"texts": {
+"English": [
+"High Leak",
+"image"
+],
+"Deutsch": [
+"Starke Leck.",
+"image"
+],
+"Türkçe": [
+"Yüksek Kaçak",
+"donor 0205"
+],
+"Polski": [
+"Duża nieszcz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 62,
+"texts": {
+"English": [
+"Non-Vent Mask",
+"image"
+],
+"Deutsch": [
+"NV Maske",
+"image"
+],
+"Türkçe": [
+"Non-Vent Maske",
+"donor 0205"
+],
+"Polski": [
+"Maska bez wyl.",
+"donor 0205"
+]
+}
+},
+{
+"id": 63,
+"texts": {
+"English": [
+"Low SpO2",
+"image"
+],
+"Deutsch": [
+"SpO2 niedrig",
+"image"
+],
+"Türkçe": [
+"Düşük SpO2",
+"donor 0205"
+],
+"Polski": [
+"Nis. SpO2",
+"donor 0205"
+]
+}
+},
+{
+"id": 64,
+"texts": {
+"English": [
+"Apnea Alarm",
+"image"
+],
+"Deutsch": [
+"Apnoealarm",
+"image"
+],
+"Türkçe": [
+"Apne Alarmı",
+"donor 0205"
+],
+"Polski": [
+"Alarm bezd.",
+"donor 0205"
+]
+}
+},
+{
+"id": 65,
+"texts": {
+"English": [
+"Alarm Vol/Test",
+"image"
+],
+"Deutsch": [
+"Alarmlaut./Test",
+"image"
+],
+"Türkçe": [
+"Alarm Vol/Test",
+"donor 0205"
+],
+"Polski": [
+"Gł./test alarmu",
+"donor 0205"
+]
+}
+},
+{
+"id": 66,
+"texts": {
+"English": [
+"Options",
+"image"
+],
+"Deutsch": [
+"Optionen",
+"image"
+],
+"Türkçe": [
+"Seçenekler",
+"donor 0205"
+],
+"Polski": [
+"Opcje",
+"donor 0205"
+]
+}
+},
+{
+"id": 67,
+"texts": {
+"English": [
+"Essentials",
+"image"
+],
+"Deutsch": [
+"Pat.menü",
+"image"
+],
+"Türkçe": [
+"Temel",
+"donor 0205"
+],
+"Polski": [
+"Podstawowe",
+"donor 0205"
+]
+}
+},
+{
+"id": 68,
+"texts": {
+"English": [
+"Leak Alert",
+"image"
+],
+"Deutsch": [
+"Leckagealarm",
+"image"
+],
+"Türkçe": [
+"Sızıntı Uyarısı",
+"donor 0205"
+],
+"Polski": [
+"Al. nieszcz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 69,
+"texts": {
+"English": [
+"Confirm Stop",
+"image"
+],
+"Deutsch": [
+"Stopp bestätigen",
+"image"
+],
+"Türkçe": [
+"Durdurma Ony",
+"donor 0205"
+],
+"Polski": [
+"Potw. zatrzym.",
+"donor 0205"
+]
+}
+},
+{
+"id": 70,
+"texts": {
+"English": [
+"Therapy LED",
+"image"
+],
+"Deutsch": [
+"Therapie-LED",
+"image"
+],
+"Türkçe": [
+"Tedavi LED'i",
+"donor 0205"
+],
+"Polski": [
+"Dioda LED ter.",
+"donor 0205"
+]
+}
+},
+{
+"id": 71,
+"texts": {
+"English": [
+"Airplane Mode",
+"image"
+],
+"Deutsch": [
+"Flugmodus",
+"image"
+],
+"Türkçe": [
+"Uçak Modu",
+"donor 0205"
+],
+"Polski": [
+"Tryb samolotowy",
+"donor 0205"
+]
+}
+},
+{
+"id": 72,
+"texts": {
+"English": [
+"Auto EPAP",
+"image"
+],
+"Deutsch": [
+"Auto EPAP",
+"image"
+],
+"Türkçe": [
+"Oto EPAP",
+"donor 0205"
+],
+"Polski": [
+"Auto EPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 73,
+"texts": {
+"English": [
+"Configuration",
+"image"
+],
+"Deutsch": [
+"Konfiguration",
+"image"
+],
+"Türkçe": [
+"Konfigürasyon",
+"donor 0205"
+],
+"Polski": [
+"Konfiguracja",
+"donor 0205"
+]
+}
+},
+{
+"id": 74,
+"texts": {
+"English": [
+"Language",
+"image"
+],
+"Deutsch": [
+"Sprache",
+"image"
+],
+"Türkçe": [
+"Dil",
+"donor 0205"
+],
+"Polski": [
+"Język",
+"donor 0205"
+]
+}
+},
+{
+"id": 75,
+"texts": {
+"English": [
+"Date",
+"image"
+],
+"Deutsch": [
+"Datum",
+"image"
+],
+"Türkçe": [
+"Tarih",
+"donor 0205"
+],
+"Polski": [
+"Data",
+"donor 0205"
+]
+}
+},
+{
+"id": 76,
+"texts": {
+"English": [
+"Time",
+"image"
+],
+"Deutsch": [
+"Zeit",
+"image"
+],
+"Türkçe": [
+"Zaman",
+"donor 0205"
+],
+"Polski": [
+"Godzina",
+"donor 0205"
+]
+}
+},
+{
+"id": 77,
+"texts": {
+"English": [
+"Press. Units",
+"image"
+],
+"Deutsch": [
+"Druckeinh.",
+"image"
+],
+"Türkçe": [
+"Basınç Birimi",
+"donor 0205"
+],
+"Polski": [
+"Jedn. ciśn.",
+"donor 0205"
+]
+}
+},
+{
+"id": 78,
+"texts": {
+"English": [
+"Temp. Units",
+"image"
+],
+"Deutsch": [
+"Temp.einheiten",
+"image"
+],
+"Türkçe": [
+"Sıcaklık Birimi",
+"donor 0205"
+],
+"Polski": [
+"Jedn. temp.",
+"donor 0205"
+]
+}
+},
+{
+"id": 79,
+"texts": {
+"English": [
+"Height Units",
+"image"
+],
+"Deutsch": [
+"Größeneinheiten",
+"image"
+],
+"Türkçe": [
+"Yüksek. Brmlr",
+"donor 0205"
+],
+"Polski": [
+"Jedn. wzrostu",
+"donor 0205"
+]
+}
+},
+{
+"id": 80,
+"texts": {
+"English": [
+"Restore Defaults",
+"image"
+],
+"Deutsch": [
+"Voreinst. wiederh.",
+"image"
+],
+"Türkçe": [
+"Varsayılana Dön",
+"donor 0205"
+],
+"Polski": [
+"Przywróć wart.",
+"donor 0205"
+]
+}
+},
+{
+"id": 81,
+"texts": {
+"English": [
+"Erase Data",
+"image"
+],
+"Deutsch": [
+"Daten löschen",
+"image"
+],
+"Türkçe": [
+"Verileri Sil",
+"donor 0205"
+],
+"Polski": [
+"Kasuj dane",
+"donor 0205"
+]
+}
+},
+{
+"id": 82,
+"texts": {
+"English": [
+"Device",
+"image"
+],
+"Deutsch": [
+"Gerät",
+"image"
+],
+"Türkçe": [
+"Cihaz",
+"donor 0205"
+],
+"Polski": [
+"Urządzenie",
+"donor 0205"
+]
+}
+},
+{
+"id": 83,
+"texts": {
+"English": [
+"SW",
+"image"
+],
+"Deutsch": [
+"SW",
+"image"
+],
+"Türkçe": [
+"Yazlm",
+"donor 0205"
+],
+"Polski": [
+"SW",
+"donor 0205"
+]
+}
+},
+{
+"id": 84,
+"texts": {
+"English": [
+"Run Hrs",
+"image"
+],
+"Deutsch": [
+"Betriebsstd.",
+"image"
+],
+"Türkçe": [
+"Topl. Saat",
+"donor 0205"
+],
+"Polski": [
+"Godz. ur.",
+"donor 0205"
+]
+}
+},
+{
+"id": 85,
+"texts": {
+"English": [
+"Humidifier",
+"image"
+],
+"Deutsch": [
+"Befeuchter",
+"image"
+],
+"Türkçe": [
+"Nemlendirici",
+"donor 0205"
+],
+"Polski": [
+"Nawilżacz",
+"donor 0205"
+]
+}
+},
+{
+"id": 86,
+"texts": {
+"English": [
+"CX Number",
+"image"
+],
+"Deutsch": [
+"CX-Nummer",
+"image"
+],
+"Türkçe": [
+"CX Numarası",
+"donor 0205"
+],
+"Polski": [
+"Nr konfig.",
+"donor 0205"
+]
+}
+},
+{
+"id": 87,
+"texts": {
+"English": [
+"Internal Modem",
+"image"
+],
+"Deutsch": [
+"Internes Modem",
+"image"
+],
+"Türkçe": [
+"Dahili Modem",
+"donor 0205"
+],
+"Polski": [
+"Modem wew.",
+"donor 0205"
+]
+}
+},
+{
+"id": 88,
+"texts": {
+"English": [
+"SN",
+"image"
+],
+"Deutsch": [
+"SN",
+"image"
+],
+"Türkçe": [
+"SN",
+"donor 0205"
+],
+"Polski": [
+"Nr kat.",
+"donor 0205"
+]
+}
+},
+{
+"id": 89,
+"texts": {
+"English": [
+"Provider",
+"image"
+],
+"Deutsch": [
+"Anbieter",
+"image"
+],
+"Türkçe": [
+"Sağlayıcı",
+"donor 0205"
+],
+"Polski": [
+"Dostaw.",
+"donor 0205"
+]
+}
+},
+{
+"id": 90,
+"texts": {
+"English": [
+"Type",
+"image"
+],
+"Deutsch": [
+"Typ",
+"image"
+],
+"Türkçe": [
+"Tip",
+"donor 0205"
+],
+"Polski": [
+"Typ",
+"donor 0205"
+]
+}
+},
+{
+"id": 91,
+"texts": {
+"English": [
+"Service",
+"image"
+],
+"Deutsch": [
+"Service",
+"image"
+],
+"Türkçe": [
+"Servis",
+"donor 0205"
+],
+"Polski": [
+"Usługa",
+"donor 0205"
+]
+}
+},
+{
+"id": 92,
+"texts": {
+"English": [
+"Signal",
+"image"
+],
+"Deutsch": [
+"Signal",
+"image"
+],
+"Türkçe": [
+"Sinyal",
+"donor 0205"
+],
+"Polski": [
+"Sygnał",
+"donor 0205"
+]
+}
+},
+{
+"id": 93,
+"texts": {
+"English": [
+"OK",
+"image"
+],
+"Deutsch": [
+"OK",
+"image"
+],
+"Türkçe": [
+"Tamam",
+"donor 0205"
+],
+"Polski": [
+"OK",
+"donor 0205"
+]
+}
+},
+{
+"id": 94,
+"texts": {
+"English": [
+"Back",
+"image"
+],
+"Deutsch": [
+"Zurück",
+"image"
+],
+"Türkçe": [
+"Geri",
+"donor 0205"
+],
+"Polski": [
+"Wstecz",
+"donor 0205"
+]
+}
+},
+{
+"id": 95,
+"texts": {
+"English": [
+"Cancel",
+"image"
+],
+"Deutsch": [
+"Abbrechen",
+"image"
+],
+"Türkçe": [
+"İptal",
+"donor 0205"
+],
+"Polski": [
+"Anuluj",
+"donor 0205"
+]
+}
+},
+{
+"id": 96,
+"texts": {
+"English": [
+"Auto Light",
+"image"
+],
+"Deutsch": [
+"Auto-Licht",
+"image"
+],
+"Türkçe": [
+"Oto ışık",
+"this project"
+],
+"Polski": [
+"Auto światło",
+"this project"
+]
+}
+},
+{
+"id": 97,
+"texts": {
+"English": [
+"Col. Palette",
+"image"
+],
+"Deutsch": [
+"Farbpalette",
+"image"
+],
+"Türkçe": [
+"Renk paleti",
+"this project"
+],
+"Polski": [
+"Paleta kolorów",
+"this project"
+]
+}
+},
+{
+"id": 98,
+"texts": {
+"English": [
+"Blue",
+"image"
+],
+"Deutsch": [
+"Blau",
+"image"
+],
+"Türkçe": [
+"Mavi",
+"this project"
+],
+"Polski": [
+"Niebieski",
+"this project"
+]
+}
+},
+{
+"id": 99,
+"texts": {
+"English": [
+"Pink",
+"image"
+],
+"Deutsch": [
+"Rosa",
+"image"
+],
+"Türkçe": [
+"Pembe",
+"this project"
+],
+"Polski": [
+"Różowy",
+"this project"
+]
+}
+},
+{
+"id": 100,
+"texts": {
+"English": [
+"Learning…",
+"image"
+],
+"Deutsch": [
+"Identifikation…",
+"image"
+],
+"Türkçe": [
+"Öğreniyor…",
+"donor 0205"
+],
+"Polski": [
+"Adaptacja…",
+"donor 0205"
+]
+}
+},
+{
+"id": 101,
+"texts": {
+"English": [
+"Calculating…",
+"image"
+],
+"Deutsch": [
+"Berech. läuft…",
+"image"
+],
+"Türkçe": [
+"Hesaplanıyor…",
+"donor 0205"
+],
+"Polski": [
+"Obliczanie…",
+"donor 0205"
+]
+}
+},
+{
+"id": 102,
+"texts": {
+"English": [
+"Accept",
+"image"
+],
+"Deutsch": [
+"Annehmen",
+"image"
+],
+"Türkçe": [
+"Kabul",
+"donor 0205"
+],
+"Polski": [
+"Akceptuj",
+"donor 0205"
+]
+}
+},
+{
+"id": 103,
+"texts": {
+"English": [
+"Usage",
+"image"
+],
+"Deutsch": [
+"Nutzung",
+"image"
+],
+"Türkçe": [
+"Kullanım",
+"donor 0205"
+],
+"Polski": [
+"Licznik",
+"donor 0205"
+]
+}
+},
+{
+"id": 104,
+"texts": {
+"English": [
+"hours",
+"image"
+],
+"Deutsch": [
+"Std.",
+"image"
+],
+"Türkçe": [
+"saat",
+"donor 0205"
+],
+"Polski": [
+"godz. użycia",
+"donor 0205"
+]
+}
+},
+{
+"id": 105,
+"texts": {
+"English": [
+"Events (AHI)",
+"image"
+],
+"Deutsch": [
+"Ereign. (AHI)",
+"image"
+],
+"Türkçe": [
+"Olaylar (AHI)",
+"donor 0205"
+],
+"Polski": [
+"Zdarz. (AHI)",
+"donor 0205"
+]
+}
+},
+{
+"id": 106,
+"texts": {
+"English": [
+"per hour",
+"image"
+],
+"Deutsch": [
+"pro Stunde",
+"image"
+],
+"Türkçe": [
+"saatte",
+"donor 0205"
+],
+"Polski": [
+"na godz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 107,
+"texts": {
+"English": [
+"Events",
+"image"
+],
+"Deutsch": [
+"Ereignisse",
+"image"
+],
+"Türkçe": [
+"Olaylar",
+"donor 0205"
+],
+"Polski": [
+"Zdarzenia",
+"donor 0205"
+]
+}
+},
+{
+"id": 108,
+"texts": {
+"English": [
+"Mask",
+"image"
+],
+"Deutsch": [
+"Maskensitz",
+"image"
+],
+"Türkçe": [
+"Maske",
+"donor 0205"
+],
+"Polski": [
+"Uszcz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 109,
+"texts": {
+"English": [
+"Seal",
+"image"
+],
+"Deutsch": [
+"Dichtigkeit",
+"image"
+],
+"Türkçe": [
+"Mühür",
+"donor 0205"
+],
+"Polski": [
+"maski",
+"donor 0205"
+]
+}
+},
+{
+"id": 110,
+"texts": {
+"English": [
+"More Info",
+"image"
+],
+"Deutsch": [
+"Detailinfo",
+"image"
+],
+"Türkçe": [
+"Detaylı Bilgi",
+"donor 0205"
+],
+"Polski": [
+"Więcej inf.",
+"donor 0205"
+]
+}
+},
+{
+"id": 111,
+"texts": {
+"English": [
+"Total Used Hrs",
+"image"
+],
+"Deutsch": [
+"Gesamtnutzg",
+"image"
+],
+"Türkçe": [
+"Top Kul Süresi",
+"donor 0205"
+],
+"Polski": [
+"Godz. uż. łącz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 112,
+"texts": {
+"English": [
+"Period",
+"image"
+],
+"Deutsch": [
+"Zeitraum",
+"image"
+],
+"Türkçe": [
+"Süre",
+"donor 0205"
+],
+"Polski": [
+"Okres",
+"donor 0205"
+]
+}
+},
+{
+"id": 113,
+"texts": {
+"English": [
+"Days Used",
+"image"
+],
+"Deutsch": [
+"Ntzg. Tage",
+"image"
+],
+"Türkçe": [
+"Kullanln Gün",
+"donor 0205"
+],
+"Polski": [
+"Dni użycia",
+"donor 0205"
+]
+}
+},
+{
+"id": 114,
+"texts": {
+"English": [
+"Days 4hrs+",
+"image"
+],
+"Deutsch": [
+"Tage 4 Std.+",
+"image"
+],
+"Türkçe": [
+"4sa+ Gün",
+"donor 0205"
+],
+"Polski": [
+"Dni 4 godz+",
+"donor 0205"
+]
+}
+},
+{
+"id": 115,
+"texts": {
+"English": [
+"Avg. Usage",
+"image"
+],
+"Deutsch": [
+"Dschn Ntzg.",
+"image"
+],
+"Türkçe": [
+"Ort. Kullan.",
+"donor 0205"
+],
+"Polski": [
+"Śr. użycie",
+"donor 0205"
+]
+}
+},
+{
+"id": 116,
+"texts": {
+"English": [
+"Used Hrs",
+"image"
+],
+"Deutsch": [
+"Ntzg.std.",
+"image"
+],
+"Türkçe": [
+"Kul. Saat",
+"donor 0205"
+],
+"Polski": [
+"Czas uż.",
+"donor 0205"
+]
+}
+},
+{
+"id": 117,
+"texts": {
+"English": [
+"Pressure",
+"image"
+],
+"Deutsch": [
+"Druck",
+"image"
+],
+"Türkçe": [
+"Basınç",
+"donor 0205"
+],
+"Polski": [
+"Ciśnienie",
+"donor 0205"
+]
+}
+},
+{
+"id": 118,
+"texts": {
+"English": [
+"Insp. Pressure",
+"image"
+],
+"Deutsch": [
+"Insp.-Druck",
+"image"
+],
+"Türkçe": [
+"İnsp. Basınç",
+"donor 0205"
+],
+"Polski": [
+"Ciś. na wdechu",
+"donor 0205"
+]
+}
+},
+{
+"id": 119,
+"texts": {
+"English": [
+"Exp. Pressure",
+"image"
+],
+"Deutsch": [
+"Exsp.-Druck",
+"image"
+],
+"Türkçe": [
+"Eksp. Basınç",
+"donor 0205"
+],
+"Polski": [
+"Ciś. na wydechu",
+"donor 0205"
+]
+}
+},
+{
+"id": 120,
+"texts": {
+"English": [
+"Spont Trig",
+"image"
+],
+"Deutsch": [
+"Spont TgI",
+"image"
+],
+"Türkçe": [
+"Doğal Tetik",
+"donor 0205"
+],
+"Polski": [
+"spont. Wyzw.",
+"donor 0205"
+]
+}
+},
+{
+"id": 121,
+"texts": {
+"English": [
+"Spont Cyc",
+"image"
+],
+"Deutsch": [
+"Spont TgE",
+"image"
+],
+"Türkçe": [
+"Doğal Dev",
+"donor 0205"
+],
+"Polski": [
+"spont. Cyk",
+"donor 0205"
+]
+}
+},
+{
+"id": 122,
+"texts": {
+"English": [
+"AHI",
+"image"
+],
+"Deutsch": [
+"AHI",
+"image"
+],
+"Türkçe": [
+"AHI",
+"donor 0205"
+],
+"Polski": [
+"AHI",
+"donor 0205"
+]
+}
+},
+{
+"id": 123,
+"texts": {
+"English": [
+"Total AI",
+"image"
+],
+"Deutsch": [
+"AI Gesamt",
+"image"
+],
+"Türkçe": [
+"Toplam AI",
+"donor 0205"
+],
+"Polski": [
+"Łączn. AI",
+"donor 0205"
+]
+}
+},
+{
+"id": 124,
+"texts": {
+"English": [
+"Central AI",
+"image"
+],
+"Deutsch": [
+"AI Zentral",
+"image"
+],
+"Türkçe": [
+"Merkezi AI",
+"donor 0205"
+],
+"Polski": [
+"Centr. AI",
+"donor 0205"
+]
+}
+},
+{
+"id": 125,
+"texts": {
+"English": [
+"KPAP",
+"image"
+],
+"Deutsch": [
+"KPAP",
+"image"
+],
+"Türkçe": [
+"KPAP",
+"no counterpart: English"
+],
+"Polski": [
+"KPAP",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 126,
+"texts": {
+"English": [
+"PS",
+"image"
+],
+"Deutsch": [
+"DU",
+"image"
+],
+"Türkçe": [
+"BD",
+"donor 0205"
+],
+"Polski": [
+"PS",
+"donor 0205"
+]
+}
+},
+{
+"id": 127,
+"texts": {
+"English": [
+"SpO2",
+"image"
+],
+"Deutsch": [
+"SpO2",
+"image"
+],
+"Türkçe": [
+"SpO2",
+"donor 0205"
+],
+"Polski": [
+"SpO2",
+"donor 0205"
+]
+}
+},
+{
+"id": 128,
+"texts": {
+"English": [
+"Pulse",
+"image"
+],
+"Deutsch": [
+"Puls",
+"image"
+],
+"Türkçe": [
+"Nabız",
+"donor 0205"
+],
+"Polski": [
+"Puls",
+"donor 0205"
+]
+}
+},
+{
+"id": 129,
+"texts": {
+"English": [
+"Leak",
+"image"
+],
+"Deutsch": [
+"Leck.",
+"image"
+],
+"Türkçe": [
+"Sızıntı",
+"donor 0205"
+],
+"Polski": [
+"Niesz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 130,
+"texts": {
+"English": [
+"RR",
+"image"
+],
+"Deutsch": [
+"AF",
+"image"
+],
+"Türkçe": [
+"RR",
+"donor 0205"
+],
+"Polski": [
+"RR",
+"donor 0205"
+]
+}
+},
+{
+"id": 131,
+"texts": {
+"English": [
+"MV",
+"image"
+],
+"Deutsch": [
+"MV",
+"image"
+],
+"Türkçe": [
+"MV",
+"donor 0205"
+],
+"Polski": [
+"MV",
+"donor 0205"
+]
+}
+},
+{
+"id": 132,
+"texts": {
+"English": [
+"Vt",
+"image"
+],
+"Deutsch": [
+"Vt",
+"image"
+],
+"Türkçe": [
+"Vt",
+"donor 0205"
+],
+"Polski": [
+"Vt",
+"donor 0205"
+]
+}
+},
+{
+"id": 133,
+"texts": {
+"English": [
+"TgMV",
+"image"
+],
+"Deutsch": [
+"ZMV",
+"image"
+],
+"Türkçe": [
+"HdMV",
+"donor 0205"
+],
+"Polski": [
+"D.MV",
+"donor 0205"
+]
+}
+},
+{
+"id": 134,
+"texts": {
+"English": [
+"Va",
+"image"
+],
+"Deutsch": [
+"VA",
+"image"
+],
+"Türkçe": [
+"Va",
+"donor 0205"
+],
+"Polski": [
+"Went",
+"donor 0205"
+]
+}
+},
+{
+"id": 135,
+"texts": {
+"English": [
+"TgVa",
+"image"
+],
+"Deutsch": [
+"ZVA",
+"image"
+],
+"Türkçe": [
+"HdVa",
+"donor 0205"
+],
+"Polski": [
+"D.W",
+"donor 0205"
+]
+}
+},
+{
+"id": 136,
+"texts": {
+"English": [
+"I:E",
+"image"
+],
+"Deutsch": [
+"I:E",
+"image"
+],
+"Türkçe": [
+"I:E",
+"donor 0205"
+],
+"Polski": [
+"I:E",
+"donor 0205"
+]
+}
+},
+{
+"id": 137,
+"texts": {
+"English": [
+"iVAPS LT",
+"image"
+],
+"Deutsch": [
+"iVAPS LT",
+"image"
+],
+"Türkçe": [
+"iVAPS LT",
+"donor 0205"
+],
+"Polski": [
+"iVAPS LT",
+"donor 0205"
+]
+}
+},
+{
+"id": 138,
+"texts": {
+"English": [
+"Good",
+"image"
+],
+"Deutsch": [
+"Gut",
+"image"
+],
+"Türkçe": [
+"İyi",
+"donor 0205"
+],
+"Polski": [
+"Dobre",
+"donor 0205"
+]
+}
+},
+{
+"id": 139,
+"texts": {
+"English": [
+"Adjust",
+"image"
+],
+"Deutsch": [
+"Korrig.",
+"image"
+],
+"Türkçe": [
+"Ayarla",
+"donor 0205"
+],
+"Polski": [
+"Dopasuj",
+"donor 0205"
+]
+}
+},
+{
+"id": 140,
+"texts": {
+"English": [
+"ml/kg IBW",
+"image"
+],
+"Deutsch": [
+"ml/kg iKG",
+"image"
+],
+"Türkçe": [
+"ml/kg IBW",
+"donor 0205"
+],
+"Polski": [
+"ml/kg IBW",
+"donor 0205"
+]
+}
+},
+{
+"id": 141,
+"texts": {
+"English": [
+"bpm",
+"image"
+],
+"Deutsch": [
+"bpm",
+"image"
+],
+"Türkçe": [
+"bpm",
+"donor 0205"
+],
+"Polski": [
+"od./m",
+"donor 0205"
+]
+}
+},
+{
+"id": 142,
+"texts": {
+"English": [
+"°",
+"image"
+],
+"Deutsch": [
+"°",
+"image"
+],
+"Türkçe": [
+"°",
+"donor 0205"
+],
+"Polski": [
+"°",
+"donor 0205"
+]
+}
+},
+{
+"id": 143,
+"texts": {
+"English": [
+"%",
+"image"
+],
+"Deutsch": [
+"%",
+"image"
+],
+"Türkçe": [
+"%",
+"donor 0205"
+],
+"Polski": [
+"%",
+"donor 0205"
+]
+}
+},
+{
+"id": 144,
+"texts": {
+"English": [
+"mths",
+"image"
+],
+"Deutsch": [
+"Mte",
+"image"
+],
+"Türkçe": [
+"ay",
+"donor 0205"
+],
+"Polski": [
+"mies.",
+"donor 0205"
+]
+}
+},
+{
+"id": 145,
+"texts": {
+"English": [
+"hrs",
+"image"
+],
+"Deutsch": [
+"Std.",
+"image"
+],
+"Türkçe": [
+"saat",
+"donor 0205"
+],
+"Polski": [
+"godz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 146,
+"texts": {
+"English": [
+"min.",
+"image"
+],
+"Deutsch": [
+"min.",
+"image"
+],
+"Türkçe": [
+"dk.",
+"donor 0205"
+],
+"Polski": [
+"min.",
+"donor 0205"
+]
+}
+},
+{
+"id": 147,
+"texts": {
+"English": [
+"s",
+"image"
+],
+"Deutsch": [
+"s",
+"image"
+],
+"Türkçe": [
+"sn",
+"donor 0205"
+],
+"Polski": [
+"s",
+"donor 0205"
+]
+}
+},
+{
+"id": 148,
+"texts": {
+"English": [
+"ms",
+"image"
+],
+"Deutsch": [
+"ms",
+"image"
+],
+"Türkçe": [
+"ms",
+"donor 0205"
+],
+"Polski": [
+"ms",
+"donor 0205"
+]
+}
+},
+{
+"id": 149,
+"texts": {
+"English": [
+"L/min",
+"image"
+],
+"Deutsch": [
+"L/min",
+"image"
+],
+"Türkçe": [
+"L/dk",
+"donor 0205"
+],
+"Polski": [
+"l/min",
+"donor 0205"
+]
+}
+},
+{
+"id": 150,
+"texts": {
+"English": [
+"L/s",
+"image"
+],
+"Deutsch": [
+"l/s",
+"image"
+],
+"Türkçe": [
+"L/s",
+"donor 0205"
+],
+"Polski": [
+"l/s",
+"donor 0205"
+]
+}
+},
+{
+"id": 151,
+"texts": {
+"English": [
+"mg/L",
+"image"
+],
+"Deutsch": [
+"mg/l",
+"image"
+],
+"Türkçe": [
+"mg/L",
+"donor 0205"
+],
+"Polski": [
+"mg/l",
+"donor 0205"
+]
+}
+},
+{
+"id": 152,
+"texts": {
+"English": [
+"ml",
+"image"
+],
+"Deutsch": [
+"ml",
+"image"
+],
+"Türkçe": [
+"ml",
+"donor 0205"
+],
+"Polski": [
+"ml",
+"donor 0205"
+]
+}
+},
+{
+"id": 153,
+"texts": {
+"English": [
+"--",
+"image"
+],
+"Deutsch": [
+"--",
+"image"
+],
+"Türkçe": [
+"--",
+"donor 0205"
+],
+"Polski": [
+"--",
+"donor 0205"
+]
+}
+},
+{
+"id": 154,
+"texts": {
+"English": [
+"dBm",
+"image"
+],
+"Deutsch": [
+"dBm",
+"image"
+],
+"Türkçe": [
+"dBm",
+"donor 0205"
+],
+"Polski": [
+"dBm",
+"donor 0205"
+]
+}
+},
+{
+"id": 155,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 156,
+"texts": {
+"English": [
+"Please Wait",
+"image"
+],
+"Deutsch": [
+"Bitte warten",
+"image"
+],
+"Türkçe": [
+"Lütfen Bekleyiniz",
+"donor 0205"
+],
+"Polski": [
+"Czekaj",
+"donor 0205"
+]
+}
+},
+{
+"id": 157,
+"texts": {
+"English": [
+"Complete",
+"image"
+],
+"Deutsch": [
+"Abgeschlossen",
+"image"
+],
+"Türkçe": [
+"Tamamlandı",
+"donor 0205"
+],
+"Polski": [
+"Wykonano",
+"donor 0205"
+]
+}
+},
+{
+"id": 158,
+"texts": {
+"English": [
+"Are you sure?",
+"image"
+],
+"Deutsch": [
+"Sind Sie sicher?",
+"image"
+],
+"Türkçe": [
+"Emin misiniz?",
+"donor 0205"
+],
+"Polski": [
+"Czy na pewno?",
+"donor 0205"
+]
+}
+},
+{
+"id": 159,
+"texts": {
+"English": [
+"Res Run Hours",
+"image"
+],
+"Deutsch": [
+"Reset Betr.std.",
+"image"
+],
+"Türkçe": [
+"Çal.saat sıfırla",
+"this project"
+],
+"Polski": [
+"Zeruj godz.pracy",
+"this project"
+]
+}
+},
+{
+"id": 160,
+"texts": {
+"English": [
+"Attention",
+"image"
+],
+"Deutsch": [
+"Achtung",
+"image"
+],
+"Türkçe": [
+"Dikkat",
+"donor 0205"
+],
+"Polski": [
+"Uwaga",
+"donor 0205"
+]
+}
+},
+{
+"id": 161,
+"texts": {
+"English": [
+"myAir",
+"image"
+],
+"Deutsch": [
+"myAir",
+"image"
+],
+"Türkçe": [
+"myAir",
+"donor 0205"
+],
+"Polski": [
+"myAir",
+"donor 0205"
+]
+}
+},
+{
+"id": 162,
+"texts": {
+"English": [
+"Please Wait…",
+"image"
+],
+"Deutsch": [
+"Bitte warten…",
+"image"
+],
+"Türkçe": [
+"Lütfen Bekleyiniz…",
+"donor 0205"
+],
+"Polski": [
+"Czekaj...",
+"donor 0205"
+]
+}
+},
+{
+"id": 163,
+"texts": {
+"English": [
+"Error",
+"image"
+],
+"Deutsch": [
+"Fehler",
+"image"
+],
+"Türkçe": [
+"Hata",
+"donor 0205"
+],
+"Polski": [
+"Błąd",
+"donor 0205"
+]
+}
+},
+{
+"id": 164,
+"texts": {
+"English": [
+"Alarm",
+"image"
+],
+"Deutsch": [
+"Alarm",
+"image"
+],
+"Türkçe": [
+"Alarm",
+"donor 0205"
+],
+"Polski": [
+"Alarm",
+"donor 0205"
+]
+}
+},
+{
+"id": 165,
+"texts": {
+"English": [
+"Preparing SD card,\ndo not remove power or your card",
+"image"
+],
+"Deutsch": [
+"Auf SD-Karte wird zugegriffen. Nicht entfernen oder Gerät ausschalten.",
+"image"
+],
+"Türkçe": [
+"SD kart hazırlanıyor, fişi çekmeyin veya kartınızı çıkarmayın",
+"donor 0205"
+],
+"Polski": [
+"Przygotowywanie karty SD. Nie odłączaj zasilania ani karty",
+"donor 0205"
+]
+}
+},
+{
+"id": 166,
+"texts": {
+"English": [
+"Updating device, do not remove power",
+"image"
+],
+"Deutsch": [
+"Software wird aktualisiert. Nicht ausschalten.",
+"image"
+],
+"Türkçe": [
+"Cihaz güncelleniyor, fişi çekmeyin",
+"donor 0205"
+],
+"Polski": [
+"Aktualizowanie urządzenia. Nie odłączaj zasilania",
+"donor 0205"
+]
+}
+},
+{
+"id": 167,
+"texts": {
+"English": [
+"Updating settings, do not remove power or your SD card",
+"image"
+],
+"Deutsch": [
+"Einstell. werden aktualisiert. Gerät nicht aussch. o. SD-Karte entf..",
+"image"
+],
+"Türkçe": [
+"Ayarlar güncelleniyor, fişi çekmeyin veya SD kartınızı çıkarmayın",
+"donor 0205"
+],
+"Polski": [
+"Aktualizowanie ustawień. Nie odłączaj zasilania ani karty SD",
+"donor 0205"
+]
+}
+},
+{
+"id": 168,
+"texts": {
+"English": [
+"Restoring factory defaults",
+"image"
+],
+"Deutsch": [
+"Voreinstellungen werden wiederhergestellt",
+"image"
+],
+"Türkçe": [
+"Fabrika ayarlarına dönülüyor",
+"donor 0205"
+],
+"Polski": [
+"Przywracanie ustawień domyślnych",
+"donor 0205"
+]
+}
+},
+{
+"id": 169,
+"texts": {
+"English": [
+"Erasing all data",
+"image"
+],
+"Deutsch": [
+"Alle Daten werden gelöscht",
+"image"
+],
+"Türkçe": [
+"Tüm veriler siliniyor",
+"donor 0205"
+],
+"Polski": [
+"Kasowanie wszystkich danych",
+"donor 0205"
+]
+}
+},
+{
+"id": 170,
+"texts": {
+"English": [
+"Calculating targets",
+"image"
+],
+"Deutsch": [
+"Zielberechn. Läuft",
+"image"
+],
+"Türkçe": [
+"Hedefler hesaplanıyor",
+"donor 0205"
+],
+"Polski": [
+"Obliczanie wartości",
+"donor 0205"
+]
+}
+},
+{
+"id": 171,
+"texts": {
+"English": [
+"ClimateLineAir connected",
+"image"
+],
+"Deutsch": [
+"ClimateLineAir angeschlossen",
+"image"
+],
+"Türkçe": [
+"ClimateLineAir bağlı",
+"donor 0205"
+],
+"Polski": [
+"ClimateLineAir podłączona",
+"donor 0205"
+]
+}
+},
+{
+"id": 172,
+"texts": {
+"English": [
+"Settings updated, remove SD card to continue",
+"image"
+],
+"Deutsch": [
+"Einstellungen aktualisiert. Bitte SD-Karte entfernen!",
+"image"
+],
+"Türkçe": [
+"Ayarlar güncellendi, devam etmek için SD kartınızı çıkarın",
+"donor 0205"
+],
+"Polski": [
+"Ustawienia zaktualizowane. Aby kontynuować, wyjmij kartę SD",
+"donor 0205"
+]
+}
+},
+{
+"id": 173,
+"texts": {
+"English": [
+"Settings updated, press OK to continue",
+"image"
+],
+"Deutsch": [
+"Einstellungen aktualisiert. Bitte OK drücken! ",
+"image"
+],
+"Türkçe": [
+"Ayarlar güncellendi, devam etmek için Tamam'a basın",
+"donor 0205 (matched by the English text only)"
+],
+"Polski": [
+"Ustawienia zaktualizowane. Aby kontynuować, naciśnij OK",
+"donor 0205 (matched by the English text only)"
+]
+}
+},
+{
+"id": 174,
+"texts": {
+"English": [
+"Factory defaults restored",
+"image"
+],
+"Deutsch": [
+"Voreinstellungen wiederhergestellt.",
+"image"
+],
+"Türkçe": [
+"Fabrika ayarlarına dönüldü",
+"donor 0205"
+],
+"Polski": [
+"Przywrócono ustaw. fabryczne",
+"donor 0205"
+]
+}
+},
+{
+"id": 175,
+"texts": {
+"English": [
+"Data erased",
+"image"
+],
+"Deutsch": [
+"Daten gelöscht.",
+"image"
+],
+"Türkçe": [
+"Veriler silindi",
+"donor 0205"
+],
+"Polski": [
+"Dane skasowane",
+"donor 0205"
+]
+}
+},
+{
+"id": 176,
+"texts": {
+"English": [
+"Targets learned, press OK to continue",
+"image"
+],
+"Deutsch": [
+"Zielwerte erfasst. Auf OK drücken, um fortzufahren.",
+"image"
+],
+"Türkçe": [
+"Hedefler öğrenildi, devam etmek için Tamam'a basın",
+"donor 0205"
+],
+"Polski": [
+"Adaptacja powiodła się. Aby kontynuować, naciśnij OK.",
+"donor 0205"
+]
+}
+},
+{
+"id": 177,
+"texts": {
+"English": [
+"Erase all data?",
+"image"
+],
+"Deutsch": [
+"Alle Daten löschen?",
+"image"
+],
+"Türkçe": [
+"Tüm veriler silinsin mi?",
+"donor 0205"
+],
+"Polski": [
+"Skasować wszystkie dane?",
+"donor 0205"
+]
+}
+},
+{
+"id": 178,
+"texts": {
+"English": [
+"Restore factory defaults?",
+"image"
+],
+"Deutsch": [
+"Voreinstellungen wiederherstellen?",
+"image"
+],
+"Türkçe": [
+"Fabrika ayarlarına dönülsün mü?",
+"donor 0205"
+],
+"Polski": [
+"Przywrócić ustawienia domyślne?",
+"donor 0205"
+]
+}
+},
+{
+"id": 179,
+"texts": {
+"English": [
+"Cancel Learn Targets?",
+"image"
+],
+"Deutsch": [
+"Diagnosemodus abbrechen?",
+"image"
+],
+"Türkçe": [
+"Hedef öğrenme iptal edilsin mi?",
+"donor 0205"
+],
+"Polski": [
+"Anulować cele adaptacji?",
+"donor 0205"
+]
+}
+},
+{
+"id": 180,
+"texts": {
+"English": [
+"Stop therapy?",
+"image"
+],
+"Deutsch": [
+"Therapie stoppen?",
+"image"
+],
+"Türkçe": [
+"Tedavi Durdurulsun mu?",
+"donor 0205"
+],
+"Polski": [
+"Zatrzymać terapię?",
+"donor 0205"
+]
+}
+},
+{
+"id": 181,
+"texts": {
+"English": [
+"Airplane Mode is currently On, do you wish to turn it Off?",
+"image"
+],
+"Deutsch": [
+"Flugmodus deaktivieren?",
+"image"
+],
+"Türkçe": [
+"Uçak Modu Açık, kapatmak istiyor musunuz?",
+"donor 0205"
+],
+"Polski": [
+"Tryb samolotowy jest aktualnie włączony, chcesz go wyłączyć?",
+"donor 0205"
+]
+}
+},
+{
+"id": 182,
+"texts": {
+"English": [
+"SD card for another device detected, continue using SD card?",
+"image"
+],
+"Deutsch": [
+"SD-Karte für anderes Gerät erkannt. SD-Karte weiterhin verwenden?",
+"image"
+],
+"Türkçe": [
+"Başka bir cihaz için SD kartı algılandı, SD kart kullanmaya devam edilsin mi?",
+"donor 0205"
+],
+"Polski": [
+"Wykryto kartę SD dla innego urz. Kontynuować używanie tej karty SD?",
+"donor 0205"
+]
+}
+},
+{
+"id": 183,
+"texts": {
+"English": [
+"Target RH (%)",
+"image"
+],
+"Deutsch": [
+"Ziel-rF (%)",
+"this project"
+],
+"Türkçe": [
+"Hedef BN (%)",
+"this project"
+],
+"Polski": [
+"Docel.wilg. (%)",
+"this project"
+]
+}
+},
+{
+"id": 184,
+"texts": {
+"English": [
+"Roof 12cmH₂O",
+"image"
+],
+"Deutsch": [
+"Dach 12cmH₂O",
+"image"
+],
+"Türkçe": [
+"Tavan 12cmH₂O",
+"this project"
+],
+"Polski": [
+"Pułap 12cmH₂O",
+"this project"
+]
+}
+},
+{
+"id": 185,
+"texts": {
+"English": [
+"Roof 12hPa",
+"image"
+],
+"Deutsch": [
+"Dach 12hPa",
+"image"
+],
+"Türkçe": [
+"Tavan 12hPa",
+"this project"
+],
+"Polski": [
+"Pułap 12hPa",
+"this project"
+]
+}
+},
+{
+"id": 186,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Deutsch": [
+"Ein",
+"image"
+],
+"Türkçe": [
+"Açık",
+"donor 0205"
+],
+"Polski": [
+"Wł.",
+"donor 0205"
+]
+}
+},
+{
+"id": 187,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Türkçe": [
+"Kplı",
+"donor 0205"
+],
+"Polski": [
+"Wył.",
+"donor 0205"
+]
+}
+},
+{
+"id": 188,
+"texts": {
+"English": [
+"It's time to service your device, contact care provider",
+"image"
+],
+"Deutsch": [
+"Gerät muss gewartet werden. Leistungserbringer verständigen.",
+"image"
+],
+"Türkçe": [
+"Cihazınızın servis zamanı geldi, bakım hizmeti sağlayıcınıza başvurun",
+"donor 0205"
+],
+"Polski": [
+"Nadszedł termin serwisu urządzenia, skontaktuj się z dystrybutorem",
+"donor 0205"
+]
+}
+},
+{
+"id": 189,
+"texts": {
+"English": [
+"No SD card detected, press OK to continue",
+"image"
+],
+"Deutsch": [
+"Keine SD-Karte. Bitte OK drücken!",
+"image"
+],
+"Türkçe": [
+"SD kart algılanmadı, devam etmek için Tamam'a basın",
+"donor 0205"
+],
+"Polski": [
+"Nie wykryto karty SD. Aby kontynuować, naciśnij OK",
+"donor 0205"
+]
+}
+},
+{
+"id": 190,
+"texts": {
+"English": [
+"SD card is nearly full, contact care provider to order new card",
+"image"
+],
+"Deutsch": [
+"SD-Karte ist fast voll. Neue Karte von Leistungserbringer anfordern.",
+"image"
+],
+"Türkçe": [
+"SD kart dolmak üzere, yeni kart siparişi için hizmet sağlayıcınıza başvurun",
+"donor 0205"
+],
+"Polski": [
+"Karta SD jest prawie pełna. Aby zamówić nową, skontaktuj się z dystrybutorem",
+"donor 0205"
+]
+}
+},
+{
+"id": 191,
+"texts": {
+"English": [
+"SD card is now full, contact care provider to order new card",
+"image"
+],
+"Deutsch": [
+"SD-Karte ist voll. Neue Karte von Leistungserbringer anfordern.",
+"image"
+],
+"Türkçe": [
+"SD kart dolu, yeni kart siparişi için bakım hizmeti sağlayıcınıza başvurun",
+"donor 0205"
+],
+"Polski": [
+"Karta SD jest już pełna. Aby zamówić nową, skontaktuj się z dystrybutorem",
+"donor 0205"
+]
+}
+},
+{
+"id": 192,
+"texts": {
+"English": [
+"Insert your original SD card or press OK to continue",
+"image"
+],
+"Deutsch": [
+"Original SD-Karte einführen oder OK drücken.",
+"image"
+],
+"Türkçe": [
+"Orijinal SD kartınızı takın veya devam etmek için Tamam'a basın",
+"donor 0205"
+],
+"Polski": [
+"Aby kontynuować, włóż oryginalną kartę SD lub naciśnij OK",
+"donor 0205"
+]
+}
+},
+{
+"id": 193,
+"texts": {
+"English": [
+"Remove SD card to continue therapy",
+"image"
+],
+"Deutsch": [
+"SD-Karte entfernen, um Therapie fortzusetzen.",
+"image"
+],
+"Türkçe": [
+"Tedaviye devam etmek için SD kartı çıkarın",
+"donor 0205"
+],
+"Polski": [
+"Aby kontynuować terapię, wyjmij kartę SD",
+"donor 0205"
+]
+}
+},
+{
+"id": 194,
+"texts": {
+"English": [
+"Read only card, please remove, unlock and re-insert SD card",
+"image"
+],
+"Deutsch": [
+"Schreibschutz. SD- Karte entnehmen, entsperren und erneut einführen",
+"image"
+],
+"Türkçe": [
+"Salt okunur kart, lütfen çıkarın, kilidini açın ve SD kartını tekrar takın",
+"donor 0205"
+],
+"Polski": [
+"Karta SD tylko do odczytu; wyjmij kartę, odblokuj i włóż ponownie",
+"donor 0205"
+]
+}
+},
+{
+"id": 195,
+"texts": {
+"English": [
+"SD card error, remove your card and press Start to begin therapy",
+"image"
+],
+"Deutsch": [
+"SD-Kartenfehler. Karte entf. und START drücken für Therapiestart.",
+"image"
+],
+"Türkçe": [
+"SD kart hatası, kartı çıkarın ve tedaviyi başlatmak için Başlat'a basın",
+"donor 0205"
+],
+"Polski": [
+"Błąd karty SD. Wyjmij kartę i naciśnij Start, aby rozpocząć terapię",
+"donor 0205"
+]
+}
+},
+{
+"id": 196,
+"texts": {
+"English": [
+"Settings not applied, remove SD card and contact care provider",
+"image"
+],
+"Deutsch": [
+"Einstellungen nicht übernommen. SD-Karte entfernen.",
+"image"
+],
+"Türkçe": [
+"Ayarlar uygulanmadı, SD kartı çıkarın ve hizmet sağlayıcınıza başvurun",
+"donor 0205"
+],
+"Polski": [
+"Nie zastosowano ustawień. Wyjmij kartę SD i skontaktuj się z dystrybutorem",
+"donor 0205"
+]
+}
+},
+{
+"id": 197,
+"texts": {
+"English": [
+"Insert SD card or press OK to accept no oximetry data logging",
+"image"
+],
+"Deutsch": [
+"SD-Karte einführen oder auf OK drücken, um keine Oximetriedaten aufzuzeichnen.",
+"image"
+],
+"Türkçe": [
+"SD kartı takın veya oksimetresiz veri kaydını kabul etmek için Tamam'a basın",
+"donor 0205"
+],
+"Polski": [
+"Włóż kartę SD lub naciśnij OK, aby zaakcept. brak rej. danych oksym.",
+"donor 0205"
+]
+}
+},
+{
+"id": 198,
+"texts": {
+"English": [
+"Connect a 90W Power Supply Unit to experience full Climate Control",
+"image"
+],
+"Deutsch": [
+"90W-Netzteil für Climate Control anschließen.",
+"image"
+],
+"Türkçe": [
+"Tam İklim Kontrolü için 90W güç kaynağı bağlayın",
+"donor 0205"
+],
+"Polski": [
+"Aby korzystać z wszystkich funkcji Climate Control, podłącz zasilacz 90 W",
+"donor 0205"
+]
+}
+},
+{
+"id": 199,
+"texts": {
+"English": [
+"ClimateLineAir fault, replace your tubing",
+"image"
+],
+"Deutsch": [
+"ClimateLineAir-Fehler. Atemschlauch auswechseln.",
+"image"
+],
+"Türkçe": [
+"ClimateLineAir arızası, hortumunuzu değiştirin",
+"donor 0205"
+],
+"Polski": [
+"Usterka ClimateLineAir. Wymień rurę",
+"donor 0205"
+]
+}
+},
+{
+"id": 200,
+"texts": {
+"English": [
+"Heating system fault, therapy will run without heating",
+"image"
+],
+"Deutsch": [
+"Heizsystemfehler: Therapie erfolgt ohne Heizung.",
+"image"
+],
+"Türkçe": [
+"Isıtma sistemi arızası, tedavi ısıtma olmadan devam edecektir",
+"donor 0205"
+],
+"Polski": [
+"Usterka systemu ogrzewania, terapia będzie prowadzona bez ogrzewania",
+"donor 0205"
+]
+}
+},
+{
+"id": 201,
+"texts": {
+"English": [
+"Motor life exceeded, contact care provider",
+"image"
+],
+"Deutsch": [
+"Motorlebensdauer abgelaufen. Leistungserbringer verständigen.",
+"image"
+],
+"Türkçe": [
+"Motor ömrü aşıldı, bakım hizmeti sağlayıcınıza başvurun",
+"donor 0205"
+],
+"Polski": [
+"Upłynął termin trwałości silnika, skontaktuj się z dystrybutorem",
+"donor 0205"
+]
+}
+},
+{
+"id": 202,
+"texts": {
+"English": [
+"Limited Power Fail Alarm,  contact care provider",
+"image"
+],
+"Deutsch": [
+"Batteriestatus zu niedrig für Stromausfallalarm.",
+"image"
+],
+"Türkçe": [
+"Sınırlı Elektrik Kesintisi Alarmı, bakım hizmeti sağlayıcınıza başvurun",
+"donor 0205"
+],
+"Polski": [
+"Alarm ograniczonego zasilania, skontaktuj się z dystrybutorem",
+"donor 0205"
+]
+}
+},
+{
+"id": 203,
+"texts": {
+"English": [
+"Preparing device, press OK and try again",
+"image"
+],
+"Deutsch": [
+"Gerät wird initialisiert. OK drücken und erneut versuchen.",
+"image"
+],
+"Türkçe": [
+"Cihaz hazırlanıyor, Tamam'a basın ve tekrar deneyin",
+"donor 0205"
+],
+"Polski": [
+"Przygotowywanie urządzenia. Naciśnij OK i spróbuj ponownie",
+"donor 0205"
+]
+}
+},
+{
+"id": 204,
+"texts": {
+"English": [
+"Date and time can not be set in the past",
+"image"
+],
+"Deutsch": [
+"Datum und Uhrzeit dürfen nicht in Vergangenheit liegen.",
+"image"
+],
+"Türkçe": [
+"Tarih ve saat geçmiş bir zamana ayarlanamaz",
+"donor 0205"
+],
+"Polski": [
+"Nie można ustawić daty i godziny z przeszłości",
+"donor 0205"
+]
+}
+},
+{
+"id": 205,
+"texts": {
+"English": [
+"Power connector at rear of device not fully inserted",
+"image"
+],
+"Deutsch": [
+"Der Netzstecker hinten am Gerät ist nicht ganz eingesteckt.",
+"image"
+],
+"Türkçe": [
+"Cihazın arkasındaki güç konektörü tam olarak yerleştirilmemiş",
+"donor 0205"
+],
+"Polski": [
+"Wtyczka zasilania z tyłu urządzenia nie jest włożona do końca",
+"donor 0205"
+]
+}
+},
+{
+"id": 206,
+"texts": {
+"English": [
+"Check your finger sensor or press OK to continue without oximetry",
+"image"
+],
+"Deutsch": [
+"Fingersensor prüfen oder auf OK drücken, um ohne Oximetrie fortzuf..",
+"image"
+],
+"Türkçe": [
+"Parmak sensörünü kontrol edin veya oksimetresiz devam etmek için Tamam'a basın",
+"donor 0205"
+],
+"Polski": [
+"Sprawdź czujnik na palec lub naciśnij OK, aby kontynuować bez oksymetrii",
+"donor 0205"
+]
+}
+},
+{
+"id": 207,
+"texts": {
+"English": [
+"Check oximeter connection or press OK to continue without oximetry",
+"image"
+],
+"Deutsch": [
+"Oximeteranschluss prüfen oder auf OK drücken, um ohne Oximetrie fortzuf..",
+"image"
+],
+"Türkçe": [
+"Oksimetre bağlantısını kontrol edin veya oksmtrsz devam etmek için Tamam'a basın",
+"donor 0205"
+],
+"Polski": [
+"Sprawdź podłączenie oksymetru lub naciśnij OK, aby kont. bez oksymetrii",
+"donor 0205"
+]
+}
+},
+{
+"id": 208,
+"texts": {
+"English": [
+"Learn Targets failed, press OK and try again",
+"image"
+],
+"Deutsch": [
+"Erfassung Zielwerte fehlgeschlagen. OK drücken u. erneut versuchen.",
+"image"
+],
+"Türkçe": [
+"Hedef Öğrenme başarısız, Tamam'a basarak tekrar deneyin",
+"donor 0205"
+],
+"Polski": [
+"Niepow. adaptacji. Naciśnij OK i spróbuj ponownie",
+"donor 0205"
+]
+}
+},
+{
+"id": 209,
+"texts": {
+"English": [
+"Settings memory error, contact care provider",
+"image"
+],
+"Deutsch": [
+"Speicherfehler Einstellungen. Leistungserbringer kontaktieren.",
+"image"
+],
+"Türkçe": [
+"Ayar bellek hatası, bakım hizmeti sağlayıcınıza danışın",
+"donor 0205"
+],
+"Polski": [
+"Błąd pamięci ustawień. Skontaktuj się z dystrybutorem",
+"donor 0205"
+]
+}
+},
+{
+"id": 210,
+"texts": {
+"English": [
+"Track your sleep health at\nResMed.com/myAir",
+"image"
+],
+"Deutsch": [
+"Ihren Schlaf können Sie unter ResMed.com/myAir verfolgen.",
+"image"
+],
+"Türkçe": [
+"Uyku sağlığınızı buradan takip edin:\nResMed.com/myAir",
+"donor 0205"
+],
+"Polski": [
+"Sprawdź, czy śpisz zdrowo.\nResMed.com/myAir",
+"donor 0205"
+]
+}
+},
+{
+"id": 211,
+"texts": {
+"English": [
+"System fault,\nrefer to user guide,\nError",
+"image"
+],
+"Deutsch": [
+"Systemfehler. Anweisung lesen. Fehler",
+"image"
+],
+"Türkçe": [
+"Sistem arızası, kullanım kılavuzuna bakın,              Hata",
+"donor 0205"
+],
+"Polski": [
+"Usterka systemu, zapoznaj się z instrukcją użytkowania, Błąd",
+"donor 0205"
+]
+}
+},
+{
+"id": 212,
+"texts": {
+"English": [
+"High leak detected, check your water tub, tub seal or side cover",
+"image"
+],
+"Deutsch": [
+"Starke Leckage. Befeuchter, Dichtung o. Seitenabdeckung prüfen.",
+"image"
+],
+"Türkçe": [
+"Yüksek kaçak algılandı, su haznesi, hazne contası veya yan kapağı kontrol edin",
+"donor 0205"
+],
+"Polski": [
+"Wykryto dużą nieszczelność. Sprawdź zbiornik na wodę lub osłonę boczną",
+"donor 0205"
+]
+}
+},
+{
+"id": 213,
+"texts": {
+"English": [
+"Tubing blocked, check your tubing",
+"image"
+],
+"Deutsch": [
+"Schlauch blockiert. Schlauch prüfen",
+"image"
+],
+"Türkçe": [
+"Hortum tıkalı, hortumunuzu kontrol edin",
+"donor 0205"
+],
+"Polski": [
+"Rura zatkana, sprawdź rurę",
+"donor 0205"
+]
+}
+},
+{
+"id": 214,
+"texts": {
+"English": [
+"High leak detected, connect your tubing",
+"image"
+],
+"Deutsch": [
+"Starke Leckage. Schlauch anschließen.",
+"image"
+],
+"Türkçe": [
+"Yüksek kaçak algılandı, hortumunuzu bağlayın",
+"donor 0205"
+],
+"Polski": [
+"Wykryto dużą nieszczelność. Podłącz rurę",
+"donor 0205"
+]
+}
+},
+{
+"id": 215,
+"texts": {
+"English": [
+"Leak detected, check your system setup and all connections",
+"image"
+],
+"Deutsch": [
+"Leckage. Systemaufbau und alle Verbindungen prüfen",
+"image"
+],
+"Türkçe": [
+"Kaçak algılandı, sistem kurulumunuzu ve tüm bağlantıları kontrol edin",
+"donor 0205"
+],
+"Polski": [
+"Wykryto nieszczelność. Sprawdź konfigurację i wszystkie połączenia",
+"donor 0205"
+]
+}
+},
+{
+"id": 216,
+"texts": {
+"English": [
+"Low SpO2 detected",
+"image"
+],
+"Deutsch": [
+"SpO2 niedrig",
+"image"
+],
+"Türkçe": [
+"Düşük SpO2 algılandı",
+"donor 0205"
+],
+"Polski": [
+"Wykryto niski poziom SpO2",
+"donor 0205"
+]
+}
+},
+{
+"id": 217,
+"texts": {
+"English": [
+"No SpO2 data, check your oxi sensor attachment to module/finger",
+"image"
+],
+"Deutsch": [
+"Keine SpO2-Daten. Oximeter-Sensor-Verbindungen zum Modul/Finger prüfen.",
+"image"
+],
+"Türkçe": [
+"SpO2 verisi yok, oksi sensör modül/parmak bağlantınızı kontrol edin",
+"donor 0205 (matched by the English text only)"
+],
+"Polski": [
+"Brak danych SpO2, sprawdź połączenie czujnika oksymetrycznego z modułem/palcem",
+"donor 0205 (matched by the English text only)"
+]
+}
+},
+{
+"id": 218,
+"texts": {
+"English": [
+"Check oximeter connection or press OK to continue without oximetry",
+"image"
+],
+"Deutsch": [
+"Oximeteranschluss prüfen oder auf OK drücken, um ohne Oximetrie fortzuf..",
+"image"
+],
+"Türkçe": [
+"Oksimetre bağlantısını kontrol edin veya oksmtrsz devam etmek için Tamam'a basın",
+"donor 0205"
+],
+"Polski": [
+"Sprawdź podłączenie oksymetru lub naciśnij OK, aby kont. bez oksymetrii",
+"donor 0205"
+]
+}
+},
+{
+"id": 219,
+"texts": {
+"English": [
+"Low MV detected",
+"image"
+],
+"Deutsch": [
+"MV niedrig",
+"image"
+],
+"Türkçe": [
+"Düşük MV algılandı",
+"donor 0205"
+],
+"Polski": [
+"Wykryto niski poziom MV",
+"donor 0205"
+]
+}
+},
+{
+"id": 220,
+"texts": {
+"English": [
+"Non-vented mask detected, use vented mask or unblock your mask vents",
+"image"
+],
+"Deutsch": [
+"NV-Maske erkannt: Verwenden Sie eine Maske mit Luftauslass",
+"image"
+],
+"Türkçe": [
+"Non-Vent Maske algılandı, açık maske kullanın veya maske çıkışlarını açın",
+"donor 0205"
+],
+"Polski": [
+"Wykryto maskę bez wylotów, użyj maski z wylotami lub udrożnij otwory",
+"donor 0205"
+]
+}
+},
+{
+"id": 221,
+"texts": {
+"English": [
+"Apnea detected",
+"image"
+],
+"Deutsch": [
+"Apnoe",
+"image"
+],
+"Türkçe": [
+"Apne algılandı",
+"donor 0205"
+],
+"Polski": [
+"Wykryto bezdech",
+"donor 0205"
+]
+}
+},
+{
+"id": 222,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 223,
+"texts": {
+"English": [
+"L",
+"image"
+],
+"Deutsch": [
+"L",
+"image"
+],
+"Türkçe": [
+"L",
+"donor 0205"
+],
+"Polski": [
+"L",
+"donor 0205"
+]
+}
+},
+{
+"id": 224,
+"texts": {
+"English": [
+"Run Warmup",
+"image"
+],
+"Deutsch": [
+"Vorwärmen",
+"image"
+],
+"Türkçe": [
+"Isıtmayı Çalıştır",
+"donor 0205"
+],
+"Polski": [
+"Uruch.ogrzewan.",
+"donor 0205"
+]
+}
+},
+{
+"id": 225,
+"texts": {
+"English": [
+"Stop Warmup",
+"image"
+],
+"Deutsch": [
+"Stopp Vorwärmen",
+"image"
+],
+"Türkçe": [
+"Isıtmayı Durdur",
+"donor 0205"
+],
+"Polski": [
+"Zatrzym. ogrzew.",
+"donor 0205"
+]
+}
+},
+{
+"id": 226,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 227,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 228,
+"texts": {
+"English": [
+"Warming",
+"image"
+],
+"Deutsch": [
+"wird vorgewärmt",
+"image"
+],
+"Türkçe": [
+"Isınma",
+"donor 0205"
+],
+"Polski": [
+"Nagrzewanie",
+"donor 0205"
+]
+}
+},
+{
+"id": 229,
+"texts": {
+"English": [
+"Ready",
+"image"
+],
+"Deutsch": [
+"Bereit",
+"image"
+],
+"Türkçe": [
+"Hazır",
+"donor 0205"
+],
+"Polski": [
+"Gotowy",
+"donor 0205"
+]
+}
+},
+{
+"id": 230,
+"texts": {
+"English": [
+"Cooling",
+"image"
+],
+"Deutsch": [
+"kühlt ab",
+"image"
+],
+"Türkçe": [
+"Soğuma",
+"donor 0205"
+],
+"Polski": [
+"Chłodzenie",
+"donor 0205"
+]
+}
+},
+{
+"id": 231,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 232,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 233,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 234,
+"texts": {
+"English": [
+"Low SpO2",
+"image"
+],
+"Deutsch": [
+"SpO2 niedr.",
+"image"
+],
+"Türkçe": [
+"Dşk SpO2",
+"donor 0205"
+],
+"Polski": [
+"Nis. SpO2",
+"donor 0205"
+]
+}
+},
+{
+"id": 235,
+"texts": {
+"English": [
+"High Leak",
+"image"
+],
+"Deutsch": [
+"Hohe Leck.",
+"image"
+],
+"Türkçe": [
+"Yük. Kaçak",
+"donor 0205"
+],
+"Polski": [
+"Duż. niesz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 236,
+"texts": {
+"English": [
+"Low MV",
+"image"
+],
+"Deutsch": [
+"MV niedr.",
+"image"
+],
+"Türkçe": [
+"Düşük MV",
+"donor 0205"
+],
+"Polski": [
+"Niskie MV",
+"donor 0205"
+]
+}
+},
+{
+"id": 237,
+"texts": {
+"English": [
+"No SpO2",
+"image"
+],
+"Deutsch": [
+"Kein SpO2",
+"image"
+],
+"Türkçe": [
+"SpO2 Yok",
+"donor 0205"
+],
+"Polski": [
+"Brak SpO2",
+"donor 0205"
+]
+}
+},
+{
+"id": 238,
+"texts": {
+"English": [
+"Apnea",
+"image"
+],
+"Deutsch": [
+"Apnoe",
+"image"
+],
+"Türkçe": [
+"Apne",
+"donor 0205"
+],
+"Polski": [
+"Bezdech",
+"donor 0205"
+]
+}
+},
+{
+"id": 239,
+"texts": {
+"English": [
+"Non-Vent",
+"image"
+],
+"Deutsch": [
+"Non-Vent",
+"image"
+],
+"Türkçe": [
+"Non-Vent",
+"donor 0205"
+],
+"Polski": [
+"Bez otwor.",
+"donor 0205"
+]
+}
+},
+{
+"id": 240,
+"texts": {
+"English": [
+"No Oxi",
+"image"
+],
+"Deutsch": [
+"Kein Oxi",
+"image"
+],
+"Türkçe": [
+"Oksmt Yok",
+"donor 0205"
+],
+"Polski": [
+"Brak oks.",
+"donor 0205"
+]
+}
+},
+{
+"id": 241,
+"texts": {
+"English": [
+"CPAP",
+"image"
+],
+"Deutsch": [
+"CPAP",
+"image"
+],
+"Türkçe": [
+"CPAP",
+"donor 0205"
+],
+"Polski": [
+"CPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 242,
+"texts": {
+"English": [
+"AutoSet",
+"image"
+],
+"Deutsch": [
+"AutoSet",
+"image"
+],
+"Türkçe": [
+"AutoSet",
+"donor 0205"
+],
+"Polski": [
+"AutoSet",
+"donor 0205"
+]
+}
+},
+{
+"id": 243,
+"texts": {
+"English": [
+"APAP",
+"image"
+],
+"Deutsch": [
+"APAP",
+"image"
+],
+"Türkçe": [
+"APAP",
+"donor 0205"
+],
+"Polski": [
+"APAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 244,
+"texts": {
+"English": [
+"S",
+"image"
+],
+"Deutsch": [
+"S",
+"image"
+],
+"Türkçe": [
+"S",
+"donor 0205"
+],
+"Polski": [
+"S",
+"donor 0205"
+]
+}
+},
+{
+"id": 245,
+"texts": {
+"English": [
+"ST",
+"image"
+],
+"Deutsch": [
+"ST",
+"image"
+],
+"Türkçe": [
+"ST",
+"donor 0205"
+],
+"Polski": [
+"ST",
+"donor 0205"
+]
+}
+},
+{
+"id": 246,
+"texts": {
+"English": [
+"T",
+"image"
+],
+"Deutsch": [
+"T",
+"image"
+],
+"Türkçe": [
+"T",
+"donor 0205"
+],
+"Polski": [
+"T",
+"donor 0205"
+]
+}
+},
+{
+"id": 247,
+"texts": {
+"English": [
+"VAuto",
+"image"
+],
+"Deutsch": [
+"VAuto",
+"image"
+],
+"Türkçe": [
+"VAuto",
+"donor 0205"
+],
+"Polski": [
+"VAuto",
+"donor 0205"
+]
+}
+},
+{
+"id": 248,
+"texts": {
+"English": [
+"ASV",
+"image"
+],
+"Deutsch": [
+"ASV",
+"image"
+],
+"Türkçe": [
+"ASV",
+"donor 0205"
+],
+"Polski": [
+"ASV",
+"donor 0205"
+]
+}
+},
+{
+"id": 249,
+"texts": {
+"English": [
+"ASVAuto",
+"image"
+],
+"Deutsch": [
+"ASVAuto",
+"image"
+],
+"Türkçe": [
+"ASVAuto",
+"donor 0205"
+],
+"Polski": [
+"ASVAuto",
+"donor 0205"
+]
+}
+},
+{
+"id": 250,
+"texts": {
+"English": [
+"iVAPS",
+"image"
+],
+"Deutsch": [
+"iVAPS",
+"image"
+],
+"Türkçe": [
+"iVAPS",
+"donor 0205"
+],
+"Polski": [
+"iVAPS",
+"donor 0205"
+]
+}
+},
+{
+"id": 251,
+"texts": {
+"English": [
+"PAC",
+"image"
+],
+"Deutsch": [
+"APCV",
+"image"
+],
+"Türkçe": [
+"PAC",
+"donor 0205"
+],
+"Polski": [
+"PAC",
+"donor 0205"
+]
+}
+},
+{
+"id": 252,
+"texts": {
+"English": [
+"AutoSet for Her",
+"image"
+],
+"Deutsch": [
+"AutoSet for Her",
+"image"
+],
+"Türkçe": [
+"AutoSet for Her",
+"donor 0205"
+],
+"Polski": [
+"AutoSet for Her",
+"donor 0205"
+]
+}
+},
+{
+"id": 253,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Türkçe": [
+"Kplı",
+"donor 0205"
+],
+"Polski": [
+"Wył.",
+"donor 0205"
+]
+}
+},
+{
+"id": 254,
+"texts": {
+"English": [
+"10",
+"image"
+],
+"Deutsch": [
+"10",
+"image"
+],
+"Türkçe": [
+"10",
+"donor 0205"
+],
+"Polski": [
+"10",
+"donor 0205"
+]
+}
+},
+{
+"id": 255,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Türkçe": [
+"Kplı",
+"donor 0205"
+],
+"Polski": [
+"Wył.",
+"donor 0205"
+]
+}
+},
+{
+"id": 256,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Deutsch": [
+"Ein",
+"image"
+],
+"Türkçe": [
+"Açık",
+"donor 0205"
+],
+"Polski": [
+"Wł.",
+"donor 0205"
+]
+}
+},
+{
+"id": 257,
+"texts": {
+"English": [
+"Auto",
+"image"
+],
+"Deutsch": [
+"Auto",
+"image"
+],
+"Türkçe": [
+"Auto",
+"donor 0205"
+],
+"Polski": [
+"Auto",
+"donor 0205"
+]
+}
+},
+{
+"id": 258,
+"texts": {
+"English": [
+"Ramp Only",
+"image"
+],
+"Deutsch": [
+"Nur Rampe",
+"image"
+],
+"Türkçe": [
+"Sadece Ramp",
+"donor 0205"
+],
+"Polski": [
+"Tylko narast.",
+"donor 0205"
+]
+}
+},
+{
+"id": 259,
+"texts": {
+"English": [
+"Full Time",
+"image"
+],
+"Deutsch": [
+"Vollzeit",
+"image"
+],
+"Türkçe": [
+"Tam Zamanlı",
+"donor 0205"
+],
+"Polski": [
+"Stale",
+"donor 0205"
+]
+}
+},
+{
+"id": 260,
+"texts": {
+"English": [
+"Standard",
+"image"
+],
+"Deutsch": [
+"Standard",
+"image"
+],
+"Türkçe": [
+"Standart",
+"donor 0205"
+],
+"Polski": [
+"Standardowa",
+"donor 0205"
+]
+}
+},
+{
+"id": 261,
+"texts": {
+"English": [
+"Soft",
+"image"
+],
+"Deutsch": [
+"Sanft",
+"image"
+],
+"Türkçe": [
+"Yumuşak",
+"donor 0205"
+],
+"Polski": [
+"Łagodna",
+"donor 0205"
+]
+}
+},
+{
+"id": 262,
+"texts": {
+"English": [
+"Pillows",
+"image"
+],
+"Deutsch": [
+"Nasenpolster",
+"image"
+],
+"Türkçe": [
+"Yastıklar",
+"donor 0205"
+],
+"Polski": [
+"Wkładki",
+"donor 0205"
+]
+}
+},
+{
+"id": 263,
+"texts": {
+"English": [
+"Full Face",
+"image"
+],
+"Deutsch": [
+"Full Face",
+"image"
+],
+"Türkçe": [
+"Tam Yüz",
+"donor 0205"
+],
+"Polski": [
+"Pełnotwarz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 264,
+"texts": {
+"English": [
+"Nasal",
+"image"
+],
+"Deutsch": [
+"Nasal",
+"image"
+],
+"Türkçe": [
+"Burun",
+"donor 0205"
+],
+"Polski": [
+"Nosowa",
+"donor 0205"
+]
+}
+},
+{
+"id": 265,
+"texts": {
+"English": [
+"Pediatric",
+"image"
+],
+"Deutsch": [
+"Pädiatrisch",
+"image"
+],
+"Türkçe": [
+"Pediatrik",
+"donor 0205"
+],
+"Polski": [
+"Pediatrycz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 266,
+"texts": {
+"English": [
+"SlimLine",
+"image"
+],
+"Deutsch": [
+"SlimLine",
+"image"
+],
+"Türkçe": [
+"SlimLine",
+"donor 0205"
+],
+"Polski": [
+"SlimLine",
+"donor 0205"
+]
+}
+},
+{
+"id": 267,
+"texts": {
+"English": [
+"Standard",
+"image"
+],
+"Deutsch": [
+"Standard",
+"image"
+],
+"Türkçe": [
+"Standart",
+"donor 0205"
+],
+"Polski": [
+"Standardowa",
+"donor 0205"
+]
+}
+},
+{
+"id": 268,
+"texts": {
+"English": [
+"3m",
+"image"
+],
+"Deutsch": [
+"3 m",
+"image"
+],
+"Türkçe": [
+"3m",
+"donor 0205"
+],
+"Polski": [
+"3 m",
+"donor 0205"
+]
+}
+},
+{
+"id": 269,
+"texts": {
+"English": [
+"Low",
+"image"
+],
+"Deutsch": [
+"Nied.",
+"image"
+],
+"Türkçe": [
+"Düşük",
+"donor 0205"
+],
+"Polski": [
+"Niski",
+"donor 0205"
+]
+}
+},
+{
+"id": 270,
+"texts": {
+"English": [
+"Med",
+"image"
+],
+"Deutsch": [
+"Mittel",
+"image"
+],
+"Türkçe": [
+"Orta",
+"donor 0205"
+],
+"Polski": [
+"Średni",
+"donor 0205"
+]
+}
+},
+{
+"id": 271,
+"texts": {
+"English": [
+"High",
+"image"
+],
+"Deutsch": [
+"Hoch",
+"image"
+],
+"Türkçe": [
+"Yüksek",
+"donor 0205"
+],
+"Polski": [
+"Wysoki",
+"donor 0205"
+]
+}
+},
+{
+"id": 272,
+"texts": {
+"English": [
+"Plus",
+"image"
+],
+"Deutsch": [
+"Plus",
+"image"
+],
+"Türkçe": [
+"Artı",
+"donor 0205"
+],
+"Polski": [
+"Plus",
+"donor 0205"
+]
+}
+},
+{
+"id": 273,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Deutsch": [
+"Std.",
+"image"
+],
+"Türkçe": [
+"Açık",
+"donor 0205"
+],
+"Polski": [
+"Wł.",
+"donor 0205"
+]
+}
+},
+{
+"id": 274,
+"texts": {
+"English": [
+"English",
+"image"
+],
+"Deutsch": [
+"English",
+"image"
+],
+"Türkçe": [
+"English",
+"donor 0205"
+],
+"Polski": [
+"English",
+"donor 0205"
+]
+}
+},
+{
+"id": 275,
+"texts": {
+"English": [
+"Français",
+"image"
+],
+"Deutsch": [
+"Français",
+"image"
+],
+"Türkçe": [
+"Français",
+"donor 0205"
+],
+"Polski": [
+"Français",
+"donor 0205"
+]
+}
+},
+{
+"id": 276,
+"texts": {
+"English": [
+"Deutsch",
+"image"
+],
+"Deutsch": [
+"Deutsch",
+"image"
+],
+"Türkçe": [
+"Deutsch",
+"donor 0205"
+],
+"Polski": [
+"Deutsch",
+"donor 0205"
+]
+}
+},
+{
+"id": 277,
+"texts": {
+"English": [
+"Italiano",
+"image"
+],
+"Deutsch": [
+"Italiano",
+"image"
+],
+"Türkçe": [
+"Italiano",
+"donor 0205"
+],
+"Polski": [
+"Italiano",
+"donor 0205"
+]
+}
+},
+{
+"id": 278,
+"texts": {
+"English": [
+"Español",
+"image"
+],
+"Deutsch": [
+"Español",
+"image"
+],
+"Türkçe": [
+"Español",
+"donor 0205"
+],
+"Polski": [
+"Español",
+"donor 0205"
+]
+}
+},
+{
+"id": 279,
+"texts": {
+"English": [
+"Español",
+"image"
+],
+"Deutsch": [
+"Español",
+"image"
+],
+"Türkçe": [
+"Español",
+"donor 0205"
+],
+"Polski": [
+"Español",
+"donor 0205"
+]
+}
+},
+{
+"id": 280,
+"texts": {
+"English": [
+"Português",
+"image"
+],
+"Deutsch": [
+"Português",
+"image"
+],
+"Türkçe": [
+"Português",
+"donor 0205"
+],
+"Polski": [
+"Português",
+"donor 0205"
+]
+}
+},
+{
+"id": 281,
+"texts": {
+"English": [
+"Português",
+"image"
+],
+"Deutsch": [
+"Português",
+"image"
+],
+"Türkçe": [
+"Português",
+"donor 0205"
+],
+"Polski": [
+"Português",
+"donor 0205"
+]
+}
+},
+{
+"id": 282,
+"texts": {
+"English": [
+"Nederlands",
+"image"
+],
+"Deutsch": [
+"Nederlands",
+"image"
+],
+"Türkçe": [
+"Nederlands",
+"donor 0205"
+],
+"Polski": [
+"Nederlands",
+"donor 0205"
+]
+}
+},
+{
+"id": 283,
+"texts": {
+"English": [
+"Svenska",
+"image"
+],
+"Deutsch": [
+"Svenska",
+"image"
+],
+"Türkçe": [
+"Svenska",
+"donor 0205"
+],
+"Polski": [
+"Svenska",
+"donor 0205"
+]
+}
+},
+{
+"id": 284,
+"texts": {
+"English": [
+"Dansk",
+"image"
+],
+"Deutsch": [
+"Dansk",
+"image"
+],
+"Türkçe": [
+"Dansk",
+"donor 0205"
+],
+"Polski": [
+"Dansk",
+"donor 0205"
+]
+}
+},
+{
+"id": 285,
+"texts": {
+"English": [
+"Norsk",
+"image"
+],
+"Deutsch": [
+"Norsk",
+"image"
+],
+"Türkçe": [
+"Norsk",
+"donor 0205"
+],
+"Polski": [
+"Norsk",
+"donor 0205"
+]
+}
+},
+{
+"id": 286,
+"texts": {
+"English": [
+"Suomi",
+"image"
+],
+"Deutsch": [
+"Suomi",
+"image"
+],
+"Türkçe": [
+"Suomi",
+"donor 0205"
+],
+"Polski": [
+"Suomi",
+"donor 0205"
+]
+}
+},
+{
+"id": 287,
+"texts": {
+"English": [
+"ニホンゴ",
+"image"
+],
+"Deutsch": [
+"ニホンゴ",
+"image"
+],
+"Türkçe": [
+"ニホンゴ",
+"donor 0205"
+],
+"Polski": [
+"ニホンゴ",
+"donor 0205"
+]
+}
+},
+{
+"id": 288,
+"texts": {
+"English": [
+"Русский",
+"image"
+],
+"Deutsch": [
+"Русский",
+"image"
+],
+"Türkçe": [
+"Русский",
+"donor 0205"
+],
+"Polski": [
+"Русский",
+"donor 0205"
+]
+}
+},
+{
+"id": 289,
+"texts": {
+"English": [
+"Türkçe",
+"image"
+],
+"Deutsch": [
+"Türkçe",
+"image"
+],
+"Türkçe": [
+"Türkçe",
+"donor 0205"
+],
+"Polski": [
+"Türkçe",
+"donor 0205"
+]
+}
+},
+{
+"id": 290,
+"texts": {
+"English": [
+"繁體中文",
+"image"
+],
+"Deutsch": [
+"繁體中文",
+"image"
+],
+"Türkçe": [
+"繁體中文",
+"donor 0205"
+],
+"Polski": [
+"繁體中文",
+"donor 0205"
+]
+}
+},
+{
+"id": 291,
+"texts": {
+"English": [
+"简体中文",
+"image"
+],
+"Deutsch": [
+"简体中文",
+"image"
+],
+"Türkçe": [
+"简体中文",
+"donor 0205"
+],
+"Polski": [
+"简体中文",
+"donor 0205"
+]
+}
+},
+{
+"id": 292,
+"texts": {
+"English": [
+"Polski",
+"image"
+],
+"Deutsch": [
+"Polski",
+"image"
+],
+"Türkçe": [
+"Polski",
+"donor 0205"
+],
+"Polski": [
+"Polski",
+"donor 0205"
+]
+}
+},
+{
+"id": 293,
+"texts": {
+"English": [
+"日本語",
+"image"
+],
+"Deutsch": [
+"日本語",
+"image"
+],
+"Türkçe": [
+"日本語",
+"donor 0205"
+],
+"Polski": [
+"日本語",
+"donor 0205"
+]
+}
+},
+{
+"id": 294,
+"texts": {
+"English": [
+"Česky",
+"image"
+],
+"Deutsch": [
+"Česky",
+"image"
+],
+"Türkçe": [
+"Česky",
+"donor 0205"
+],
+"Polski": [
+"Česky",
+"donor 0205"
+]
+}
+},
+{
+"id": 295,
+"texts": {
+"English": [
+"Jan",
+"image"
+],
+"Deutsch": [
+"Jan",
+"image"
+],
+"Türkçe": [
+"Oca",
+"donor 0205"
+],
+"Polski": [
+"Sty",
+"donor 0205"
+]
+}
+},
+{
+"id": 296,
+"texts": {
+"English": [
+"Feb",
+"image"
+],
+"Deutsch": [
+"Feb",
+"image"
+],
+"Türkçe": [
+"Şub",
+"donor 0205"
+],
+"Polski": [
+"Lut",
+"donor 0205"
+]
+}
+},
+{
+"id": 297,
+"texts": {
+"English": [
+"Mar",
+"image"
+],
+"Deutsch": [
+"Mrz",
+"image"
+],
+"Türkçe": [
+"Mar",
+"donor 0205"
+],
+"Polski": [
+"Mar",
+"donor 0205"
+]
+}
+},
+{
+"id": 298,
+"texts": {
+"English": [
+"Apr",
+"image"
+],
+"Deutsch": [
+"Apr",
+"image"
+],
+"Türkçe": [
+"Nis",
+"donor 0205"
+],
+"Polski": [
+"Kwi",
+"donor 0205"
+]
+}
+},
+{
+"id": 299,
+"texts": {
+"English": [
+"May",
+"image"
+],
+"Deutsch": [
+"Mai",
+"image"
+],
+"Türkçe": [
+"May",
+"donor 0205"
+],
+"Polski": [
+"Maj",
+"donor 0205"
+]
+}
+},
+{
+"id": 300,
+"texts": {
+"English": [
+"Jun",
+"image"
+],
+"Deutsch": [
+"Jun",
+"image"
+],
+"Türkçe": [
+"Haz",
+"donor 0205"
+],
+"Polski": [
+"Cze",
+"donor 0205"
+]
+}
+},
+{
+"id": 301,
+"texts": {
+"English": [
+"Jul",
+"image"
+],
+"Deutsch": [
+"Jul",
+"image"
+],
+"Türkçe": [
+"Tem",
+"donor 0205"
+],
+"Polski": [
+"Lip",
+"donor 0205"
+]
+}
+},
+{
+"id": 302,
+"texts": {
+"English": [
+"Aug",
+"image"
+],
+"Deutsch": [
+"Aug",
+"image"
+],
+"Türkçe": [
+"Ağu",
+"donor 0205"
+],
+"Polski": [
+"Sie",
+"donor 0205"
+]
+}
+},
+{
+"id": 303,
+"texts": {
+"English": [
+"Sep",
+"image"
+],
+"Deutsch": [
+"Sep",
+"image"
+],
+"Türkçe": [
+"Eyl",
+"donor 0205"
+],
+"Polski": [
+"Wrz",
+"donor 0205"
+]
+}
+},
+{
+"id": 304,
+"texts": {
+"English": [
+"Oct",
+"image"
+],
+"Deutsch": [
+"Okt",
+"image"
+],
+"Türkçe": [
+"Eki",
+"donor 0205"
+],
+"Polski": [
+"Paź",
+"donor 0205"
+]
+}
+},
+{
+"id": 305,
+"texts": {
+"English": [
+"Nov",
+"image"
+],
+"Deutsch": [
+"Nov",
+"image"
+],
+"Türkçe": [
+"Kas",
+"donor 0205"
+],
+"Polski": [
+"Lis",
+"donor 0205"
+]
+}
+},
+{
+"id": 306,
+"texts": {
+"English": [
+"Dec",
+"image"
+],
+"Deutsch": [
+"Dez",
+"image"
+],
+"Türkçe": [
+"Ara",
+"donor 0205"
+],
+"Polski": [
+"Gru",
+"donor 0205"
+]
+}
+},
+{
+"id": 307,
+"texts": {
+"English": [
+"1 Day",
+"image"
+],
+"Deutsch": [
+"1 Tag",
+"image"
+],
+"Türkçe": [
+"1 Gün",
+"donor 0205"
+],
+"Polski": [
+"1 dzień",
+"donor 0205"
+]
+}
+},
+{
+"id": 308,
+"texts": {
+"English": [
+"1 Week",
+"image"
+],
+"Deutsch": [
+"1 Woche",
+"image"
+],
+"Türkçe": [
+"1 Hafta",
+"donor 0205"
+],
+"Polski": [
+"1 tydz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 309,
+"texts": {
+"English": [
+"1 Month",
+"image"
+],
+"Deutsch": [
+"1 Monat",
+"image"
+],
+"Türkçe": [
+"1 Ay",
+"donor 0205"
+],
+"Polski": [
+"1 mies.",
+"donor 0205"
+]
+}
+},
+{
+"id": 310,
+"texts": {
+"English": [
+"3 Months",
+"image"
+],
+"Deutsch": [
+"3 Monate",
+"image"
+],
+"Türkçe": [
+"3 Ay",
+"donor 0205"
+],
+"Polski": [
+"3 mies.",
+"donor 0205"
+]
+}
+},
+{
+"id": 311,
+"texts": {
+"English": [
+"6 Months",
+"image"
+],
+"Deutsch": [
+"6 Monate",
+"image"
+],
+"Türkçe": [
+"6 Ay",
+"donor 0205"
+],
+"Polski": [
+"6 mies.",
+"donor 0205"
+]
+}
+},
+{
+"id": 312,
+"texts": {
+"English": [
+"1 Year",
+"image"
+],
+"Deutsch": [
+"1 Jahr",
+"image"
+],
+"Türkçe": [
+"1 Yıl",
+"donor 0205"
+],
+"Polski": [
+"1 rok",
+"donor 0205"
+]
+}
+},
+{
+"id": 313,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 314,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 315,
+"texts": {
+"English": [
+"Ti Min",
+"image"
+],
+"Deutsch": [
+"Ti Min",
+"image"
+],
+"Türkçe": [
+"Min Ti",
+"donor 0205"
+],
+"Polski": [
+"Ti min.",
+"donor 0205"
+]
+}
+},
+{
+"id": 316,
+"texts": {
+"English": [
+"Ti Max",
+"image"
+],
+"Deutsch": [
+"Ti Max",
+"image"
+],
+"Türkçe": [
+"Max Ti",
+"donor 0205"
+],
+"Polski": [
+"Ti max",
+"donor 0205"
+]
+}
+},
+{
+"id": 317,
+"texts": {
+"English": [
+"Timed",
+"image"
+],
+"Deutsch": [
+"Timed",
+"image"
+],
+"Türkçe": [
+"Timed",
+"donor 0205"
+],
+"Polski": [
+"Czas.",
+"donor 0205"
+]
+}
+},
+{
+"id": 318,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Türkçe": [
+"Kplı",
+"donor 0205"
+],
+"Polski": [
+"Wył.",
+"donor 0205"
+]
+}
+},
+{
+"id": 319,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Deutsch": [
+"Ein",
+"image"
+],
+"Türkçe": [
+"Açık",
+"donor 0205"
+],
+"Polski": [
+"Wł.",
+"donor 0205"
+]
+}
+},
+{
+"id": 320,
+"texts": {
+"English": [
+"Auto",
+"image"
+],
+"Deutsch": [
+"Auto",
+"image"
+],
+"Türkçe": [
+"Auto",
+"donor 0205"
+],
+"Polski": [
+"Auto",
+"donor 0205"
+]
+}
+},
+{
+"id": 321,
+"texts": {
+"English": [
+"Manual",
+"image"
+],
+"Deutsch": [
+"Manuell",
+"image"
+],
+"Türkçe": [
+"Manuel",
+"donor 0205"
+],
+"Polski": [
+"Ręcz.",
+"donor 0205"
+]
+}
+},
+{
+"id": 322,
+"texts": {
+"English": [
+"Very Low",
+"image"
+],
+"Deutsch": [
+"Unempf-5",
+"image"
+],
+"Türkçe": [
+"Çok Düşük",
+"donor 0205"
+],
+"Polski": [
+"B. niski",
+"donor 0205"
+]
+}
+},
+{
+"id": 323,
+"texts": {
+"English": [
+"Low",
+"image"
+],
+"Deutsch": [
+"Mäßg empf-4",
+"image"
+],
+"Türkçe": [
+"Düşük",
+"donor 0205"
+],
+"Polski": [
+"Niski",
+"donor 0205"
+]
+}
+},
+{
+"id": 324,
+"texts": {
+"English": [
+"Med",
+"image"
+],
+"Deutsch": [
+"Mittel-3",
+"image"
+],
+"Türkçe": [
+"Orta",
+"donor 0205"
+],
+"Polski": [
+"Średni",
+"donor 0205"
+]
+}
+},
+{
+"id": 325,
+"texts": {
+"English": [
+"High",
+"image"
+],
+"Deutsch": [
+"Empf-2",
+"image"
+],
+"Türkçe": [
+"Yüksek",
+"donor 0205"
+],
+"Polski": [
+"Wysoki",
+"donor 0205"
+]
+}
+},
+{
+"id": 326,
+"texts": {
+"English": [
+"Very High",
+"image"
+],
+"Deutsch": [
+"Hochempf-1",
+"image"
+],
+"Türkçe": [
+"Çok Yüksek",
+"donor 0205"
+],
+"Polski": [
+"B. wysoki",
+"donor 0205"
+]
+}
+},
+{
+"id": 327,
+"texts": {
+"English": [
+"No",
+"image"
+],
+"Deutsch": [
+"Nein",
+"image"
+],
+"Türkçe": [
+"Hayır",
+"donor 0205"
+],
+"Polski": [
+"Nie",
+"donor 0205"
+]
+}
+},
+{
+"id": 328,
+"texts": {
+"English": [
+"Yes",
+"image"
+],
+"Deutsch": [
+"Ja",
+"image"
+],
+"Türkçe": [
+"Evet",
+"donor 0205"
+],
+"Polski": [
+"Tak",
+"donor 0205"
+]
+}
+},
+{
+"id": 329,
+"texts": {
+"English": [
+"cmH2O",
+"image"
+],
+"Deutsch": [
+"cmH2O",
+"image"
+],
+"Türkçe": [
+"cmH2O",
+"donor 0205"
+],
+"Polski": [
+"cmH2O",
+"donor 0205"
+]
+}
+},
+{
+"id": 330,
+"texts": {
+"English": [
+"hPa",
+"image"
+],
+"Deutsch": [
+"hPa",
+"image"
+],
+"Türkçe": [
+"hPa",
+"donor 0205"
+],
+"Polski": [
+"hPa",
+"donor 0205"
+]
+}
+},
+{
+"id": 331,
+"texts": {
+"English": [
+"cm",
+"image"
+],
+"Deutsch": [
+"cm",
+"image"
+],
+"Türkçe": [
+"cm",
+"donor 0205"
+],
+"Polski": [
+"cm",
+"donor 0205"
+]
+}
+},
+{
+"id": 332,
+"texts": {
+"English": [
+"inches",
+"image"
+],
+"Deutsch": [
+"Zoll",
+"image"
+],
+"Türkçe": [
+"inç",
+"donor 0205"
+],
+"Polski": [
+"\"",
+"donor 0205"
+]
+}
+},
+{
+"id": 333,
+"texts": {
+"English": [
+"°C",
+"image"
+],
+"Deutsch": [
+"°C",
+"image"
+],
+"Türkçe": [
+"°C",
+"donor 0205"
+],
+"Polski": [
+"°C",
+"donor 0205"
+]
+}
+},
+{
+"id": 334,
+"texts": {
+"English": [
+"°F",
+"image"
+],
+"Deutsch": [
+"°F",
+"image"
+],
+"Türkçe": [
+"°F",
+"donor 0205"
+],
+"Polski": [
+"°F",
+"donor 0205"
+]
+}
+},
+{
+"id": 335,
+"texts": {
+"English": [
+"Min",
+"image"
+],
+"Deutsch": [
+"Min.",
+"image"
+],
+"Türkçe": [
+"Min",
+"donor 0205"
+],
+"Polski": [
+"Min",
+"donor 0205"
+]
+}
+},
+{
+"id": 336,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 337,
+"texts": {
+"English": [
+"",
+"image"
+],
+"Deutsch": [
+"",
+"image"
+],
+"Türkçe": [
+"",
+"donor 0205"
+],
+"Polski": [
+"",
+"donor 0205"
+]
+}
+},
+{
+"id": 338,
+"texts": {
+"English": [
+"Hypopnea",
+"image"
+],
+"Deutsch": [
+"Hypopnea",
+"image"
+],
+"Türkçe": [
+"Hypopnea",
+"donor 0205"
+],
+"Polski": [
+"Hypopnea",
+"donor 0205"
+]
+}
+},
+{
+"id": 339,
+"texts": {
+"English": [
+"Central Apnea",
+"image"
+],
+"Deutsch": [
+"Central Apnea",
+"image"
+],
+"Türkçe": [
+"Central Apnea",
+"donor 0205"
+],
+"Polski": [
+"Central Apnea",
+"donor 0205"
+]
+}
+},
+{
+"id": 340,
+"texts": {
+"English": [
+"Obstructive Apnea",
+"image"
+],
+"Deutsch": [
+"Obstructive Apnea",
+"image"
+],
+"Türkçe": [
+"Obstructive Apnea",
+"donor 0205"
+],
+"Polski": [
+"Obstructive Apnea",
+"donor 0205"
+]
+}
+},
+{
+"id": 341,
+"texts": {
+"English": [
+"Apnea",
+"image"
+],
+"Deutsch": [
+"Apnea",
+"image"
+],
+"Türkçe": [
+"Apnea",
+"donor 0205"
+],
+"Polski": [
+"Apnea",
+"donor 0205"
+]
+}
+},
+{
+"id": 342,
+"texts": {
+"English": [
+"Arousal",
+"image"
+],
+"Deutsch": [
+"Arousal",
+"image"
+],
+"Türkçe": [
+"Arousal",
+"donor 0205"
+],
+"Polski": [
+"Arousal",
+"donor 0205"
+]
+}
+},
+{
+"id": 343,
+"texts": {
+"English": [
+"No CSR Event",
+"image"
+],
+"Deutsch": [
+"No CSR Event",
+"image"
+],
+"Türkçe": [
+"No CSR Event",
+"donor 0205"
+],
+"Polski": [
+"No CSR Event",
+"donor 0205"
+]
+}
+},
+{
+"id": 344,
+"texts": {
+"English": [
+"CSR Start",
+"image"
+],
+"Deutsch": [
+"CSR Start",
+"image"
+],
+"Türkçe": [
+"CSR Start",
+"donor 0205"
+],
+"Polski": [
+"CSR Start",
+"donor 0205"
+]
+}
+},
+{
+"id": 345,
+"texts": {
+"English": [
+"CSR End",
+"image"
+],
+"Deutsch": [
+"CSR End",
+"image"
+],
+"Türkçe": [
+"CSR End",
+"donor 0205"
+],
+"Polski": [
+"CSR End",
+"donor 0205"
+]
+}
+},
+{
+"id": 346,
+"texts": {
+"English": [
+"Motor fault",
+"image"
+],
+"Deutsch": [
+"Motor fault",
+"image"
+],
+"Türkçe": [
+"Motor fault",
+"donor 0205"
+],
+"Polski": [
+"Motor fault",
+"donor 0205"
+]
+}
+},
+{
+"id": 347,
+"texts": {
+"English": [
+"High pressure fault",
+"image"
+],
+"Deutsch": [
+"High pressure fault",
+"image"
+],
+"Türkçe": [
+"High pressure fault",
+"donor 0205"
+],
+"Polski": [
+"High pressure fault",
+"donor 0205"
+]
+}
+},
+{
+"id": 348,
+"texts": {
+"English": [
+"High Temperature fault",
+"image"
+],
+"Deutsch": [
+"High Temperature fault",
+"image"
+],
+"Türkçe": [
+"High Temperature fault",
+"donor 0205"
+],
+"Polski": [
+"High Temperature fault",
+"donor 0205"
+]
+}
+},
+{
+"id": 349,
+"texts": {
+"English": [
+"Sensor fault",
+"image"
+],
+"Deutsch": [
+"Sensor fault",
+"image"
+],
+"Türkçe": [
+"Sensor fault",
+"donor 0205"
+],
+"Polski": [
+"Sensor fault",
+"donor 0205"
+]
+}
+},
+{
+"id": 350,
+"texts": {
+"English": [
+"System error",
+"image"
+],
+"Deutsch": [
+"System error",
+"image"
+],
+"Türkçe": [
+"System error",
+"donor 0205"
+],
+"Polski": [
+"System error",
+"donor 0205"
+]
+}
+},
+{
+"id": 351,
+"texts": {
+"English": [
+"Calibration Reset to default",
+"image"
+],
+"Deutsch": [
+"Calibration Reset to default",
+"image"
+],
+"Türkçe": [
+"Calibration Reset to default",
+"donor 0205"
+],
+"Polski": [
+"Calibration Reset to default",
+"donor 0205"
+]
+}
+},
+{
+"id": 352,
+"texts": {
+"English": [
+"Settings Reset to default",
+"image"
+],
+"Deutsch": [
+"Settings Reset to default",
+"image"
+],
+"Türkçe": [
+"Settings Reset to default",
+"donor 0205"
+],
+"Polski": [
+"Settings Reset to default",
+"donor 0205"
+]
+}
+},
+{
+"id": 353,
+"texts": {
+"English": [
+"Over voltage fault",
+"image"
+],
+"Deutsch": [
+"Over voltage fault",
+"image"
+],
+"Türkçe": [
+"Over voltage fault",
+"donor 0205"
+],
+"Polski": [
+"Over voltage fault",
+"donor 0205"
+]
+}
+},
+{
+"id": 354,
+"texts": {
+"English": [
+"Alarm Unit fault",
+"image"
+],
+"Deutsch": [
+"Alarm Unit fault",
+"image"
+],
+"Türkçe": [
+"Alarm Unit fault",
+"donor 0205"
+],
+"Polski": [
+"Alarm Unit fault",
+"donor 0205"
+]
+}
+},
+{
+"id": 355,
+"texts": {
+"English": [
+"Humidifier tub/endcap Open",
+"image"
+],
+"Deutsch": [
+"Humidifier tub/endcap Open",
+"image"
+],
+"Türkçe": [
+"Humidifier tub/endcap Open",
+"no counterpart: English"
+],
+"Polski": [
+"Humidifier tub/endcap Open",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 356,
+"texts": {
+"English": [
+"Tube Blocked",
+"image"
+],
+"Deutsch": [
+"Tube Blocked",
+"image"
+],
+"Türkçe": [
+"Tube Blocked",
+"no counterpart: English"
+],
+"Polski": [
+"Tube Blocked",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 357,
+"texts": {
+"English": [
+"Tube Disconnected",
+"image"
+],
+"Deutsch": [
+"Tube Disconnected",
+"image"
+],
+"Türkçe": [
+"Tube Disconnected",
+"no counterpart: English"
+],
+"Polski": [
+"Tube Disconnected",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 358,
+"texts": {
+"English": [
+"High Leak",
+"image"
+],
+"Deutsch": [
+"High Leak",
+"image"
+],
+"Türkçe": [
+"Yüksek Kaçak",
+"donor 0205 (matched by the English text only) (one of 2)"
+],
+"Polski": [
+"Duża nieszcz.",
+"donor 0205 (matched by the English text only) (one of 2)"
+]
+}
+},
+{
+"id": 359,
+"texts": {
+"English": [
+"Non Vented Mask",
+"image"
+],
+"Deutsch": [
+"Non Vented Mask",
+"image"
+],
+"Türkçe": [
+"Non Vented Mask",
+"no counterpart: English"
+],
+"Polski": [
+"Non Vented Mask",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 360,
+"texts": {
+"English": [
+"Low Min Ventilation",
+"image"
+],
+"Deutsch": [
+"Low Min Ventilation",
+"image"
+],
+"Türkçe": [
+"Low Min Ventilation",
+"no counterpart: English"
+],
+"Polski": [
+"Low Min Ventilation",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 361,
+"texts": {
+"English": [
+"Apnoea Alarm",
+"image"
+],
+"Deutsch": [
+"Apnoea Alarm",
+"image"
+],
+"Türkçe": [
+"Apnoea Alarm",
+"no counterpart: English"
+],
+"Polski": [
+"Apnoea Alarm",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 362,
+"texts": {
+"English": [
+"Low SpO2",
+"image"
+],
+"Deutsch": [
+"Low SpO2",
+"image"
+],
+"Türkçe": [
+"Düşük SpO2",
+"donor 0205 (matched by the English text only) (one of 2)"
+],
+"Polski": [
+"Nis. SpO2",
+"donor 0205 (matched by the English text only)"
+]
+}
+},
+{
+"id": 363,
+"texts": {
+"English": [
+"SpO2 Disconnected",
+"image"
+],
+"Deutsch": [
+"SpO2 Disconnected",
+"image"
+],
+"Türkçe": [
+"SpO2 Disconnected",
+"no counterpart: English"
+],
+"Polski": [
+"SpO2 Disconnected",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 364,
+"texts": {
+"English": [
+"Invalid SpO2 Data",
+"image"
+],
+"Deutsch": [
+"Invalid SpO2 Data",
+"image"
+],
+"Türkçe": [
+"Invalid SpO2 Data",
+"no counterpart: English"
+],
+"Polski": [
+"Invalid SpO2 Data",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 28084,
+"texts": {
+"English": [
+"Flow",
+"image"
+],
+"Deutsch": [
+"Durchfluss",
+"image"
+],
+"Türkçe": [
+"Akış",
+"this project"
+],
+"Polski": [
+"Przepływ",
+"this project"
+]
+}
+},
+{
+"id": 28104,
+"texts": {
+"English": [
+"CPAP",
+"image"
+],
+"Deutsch": [
+"CPAP",
+"image"
+],
+"Türkçe": [
+"CPAP",
+"donor 0205"
+],
+"Polski": [
+"CPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 28105,
+"texts": {
+"English": [
+"AutoSet",
+"image"
+],
+"Deutsch": [
+"AutoSet",
+"image"
+],
+"Türkçe": [
+"AutoSet",
+"donor 0205"
+],
+"Polski": [
+"AutoSet",
+"donor 0205"
+]
+}
+},
+{
+"id": 28106,
+"texts": {
+"English": [
+"APAP Löw",
+"image"
+],
+"Deutsch": [
+"APAP Löw",
+"image"
+],
+"Türkçe": [
+"APAP Löw",
+"no counterpart: English"
+],
+"Polski": [
+"APAP Löw",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 28107,
+"texts": {
+"English": [
+"S",
+"image"
+],
+"Deutsch": [
+"S",
+"image"
+],
+"Türkçe": [
+"S",
+"donor 0205"
+],
+"Polski": [
+"S",
+"donor 0205"
+]
+}
+},
+{
+"id": 28108,
+"texts": {
+"English": [
+"ST",
+"image"
+],
+"Deutsch": [
+"ST",
+"image"
+],
+"Türkçe": [
+"ST",
+"donor 0205"
+],
+"Polski": [
+"ST",
+"donor 0205"
+]
+}
+},
+{
+"id": 28109,
+"texts": {
+"English": [
+"T",
+"image"
+],
+"Deutsch": [
+"T",
+"image"
+],
+"Türkçe": [
+"T",
+"donor 0205"
+],
+"Polski": [
+"T",
+"donor 0205"
+]
+}
+},
+{
+"id": 28110,
+"texts": {
+"English": [
+"VAuto",
+"image"
+],
+"Deutsch": [
+"VAuto",
+"image"
+],
+"Türkçe": [
+"VAuto",
+"donor 0205"
+],
+"Polski": [
+"VAuto",
+"donor 0205"
+]
+}
+},
+{
+"id": 28111,
+"texts": {
+"English": [
+"ASV",
+"image"
+],
+"Deutsch": [
+"ASV",
+"image"
+],
+"Türkçe": [
+"ASV",
+"donor 0205"
+],
+"Polski": [
+"ASV",
+"donor 0205"
+]
+}
+},
+{
+"id": 28112,
+"texts": {
+"English": [
+"ASVAuto",
+"image"
+],
+"Deutsch": [
+"ASVAuto",
+"image"
+],
+"Türkçe": [
+"ASVAuto",
+"donor 0205"
+],
+"Polski": [
+"ASVAuto",
+"donor 0205"
+]
+}
+},
+{
+"id": 28113,
+"texts": {
+"English": [
+"iVAPS",
+"image"
+],
+"Deutsch": [
+"iVAPS",
+"image"
+],
+"Türkçe": [
+"iVAPS",
+"donor 0205"
+],
+"Polski": [
+"iVAPS",
+"donor 0205"
+]
+}
+},
+{
+"id": 28114,
+"texts": {
+"English": [
+"PAC",
+"image"
+],
+"Deutsch": [
+"APCV",
+"image"
+],
+"Türkçe": [
+"PAC",
+"donor 0205"
+],
+"Polski": [
+"PAC",
+"donor 0205"
+]
+}
+},
+{
+"id": 28115,
+"texts": {
+"English": [
+"AutoSet for Her",
+"image"
+],
+"Deutsch": [
+"AutoSet for Her",
+"image"
+],
+"Türkçe": [
+"AutoSet for Her",
+"donor 0205"
+],
+"Polski": [
+"AutoSet for Her",
+"donor 0205"
+]
+}
+},
+{
+"id": 28116,
+"texts": {
+"English": [
+"PCV",
+"image"
+],
+"Deutsch": [
+"PCV",
+"image"
+],
+"Türkçe": [
+"PCV",
+"no counterpart: English"
+],
+"Polski": [
+"PCV",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 28117,
+"texts": {
+"English": [
+"APAP F&P",
+"image"
+],
+"Deutsch": [
+"APAP F&P",
+"image"
+],
+"Türkçe": [
+"APAP F&P",
+"no counterpart: English"
+],
+"Polski": [
+"APAP F&P",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 28118,
+"texts": {
+"English": [
+"HFT",
+"image"
+],
+"Deutsch": [
+"HFT",
+"image"
+],
+"Türkçe": [
+"HFT",
+"no counterpart: English"
+],
+"Polski": [
+"HFT",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 28532,
+"texts": {
+"English": [
+"SensAwake",
+"image"
+],
+"Deutsch": [
+"SensAwake",
+"image"
+],
+"Türkçe": [
+"SensAwake",
+"no counterpart: English"
+],
+"Polski": [
+"SensAwake",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 28564,
+"texts": {
+"English": [
+"CPAP",
+"image"
+],
+"Deutsch": [
+"CPAP",
+"image"
+],
+"Türkçe": [
+"CPAP",
+"donor 0205"
+],
+"Polski": [
+"CPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 28565,
+"texts": {
+"English": [
+"AutoSet",
+"image"
+],
+"Deutsch": [
+"AutoSet",
+"image"
+],
+"Türkçe": [
+"AutoSet",
+"donor 0205"
+],
+"Polski": [
+"AutoSet",
+"donor 0205"
+]
+}
+},
+{
+"id": 28566,
+"texts": {
+"English": [
+"APAP Löw",
+"image"
+],
+"Deutsch": [
+"APAP Löw",
+"image"
+],
+"Türkçe": [
+"APAP Löw",
+"no counterpart: English"
+],
+"Polski": [
+"APAP Löw",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 28567,
+"texts": {
+"English": [
+"S",
+"image"
+],
+"Deutsch": [
+"S",
+"image"
+],
+"Türkçe": [
+"S",
+"donor 0205"
+],
+"Polski": [
+"S",
+"donor 0205"
+]
+}
+},
+{
+"id": 28568,
+"texts": {
+"English": [
+"ST",
+"image"
+],
+"Deutsch": [
+"ST",
+"image"
+],
+"Türkçe": [
+"ST",
+"donor 0205"
+],
+"Polski": [
+"ST",
+"donor 0205"
+]
+}
+},
+{
+"id": 28569,
+"texts": {
+"English": [
+"T",
+"image"
+],
+"Deutsch": [
+"T",
+"image"
+],
+"Türkçe": [
+"T",
+"donor 0205"
+],
+"Polski": [
+"T",
+"donor 0205"
+]
+}
+},
+{
+"id": 28570,
+"texts": {
+"English": [
+"VAuto",
+"image"
+],
+"Deutsch": [
+"VAuto",
+"image"
+],
+"Türkçe": [
+"VAuto",
+"donor 0205"
+],
+"Polski": [
+"VAuto",
+"donor 0205"
+]
+}
+},
+{
+"id": 28571,
+"texts": {
+"English": [
+"ASV",
+"image"
+],
+"Deutsch": [
+"ASV",
+"image"
+],
+"Türkçe": [
+"ASV",
+"donor 0205"
+],
+"Polski": [
+"ASV",
+"donor 0205"
+]
+}
+},
+{
+"id": 28572,
+"texts": {
+"English": [
+"ASVAuto",
+"image"
+],
+"Deutsch": [
+"ASVAuto",
+"image"
+],
+"Türkçe": [
+"ASVAuto",
+"donor 0205"
+],
+"Polski": [
+"ASVAuto",
+"donor 0205"
+]
+}
+},
+{
+"id": 28573,
+"texts": {
+"English": [
+"iVAPS",
+"image"
+],
+"Deutsch": [
+"iVAPS",
+"image"
+],
+"Türkçe": [
+"iVAPS",
+"donor 0205"
+],
+"Polski": [
+"iVAPS",
+"donor 0205"
+]
+}
+},
+{
+"id": 28574,
+"texts": {
+"English": [
+"PAC",
+"image"
+],
+"Deutsch": [
+"APCV",
+"image"
+],
+"Türkçe": [
+"PAC",
+"donor 0205"
+],
+"Polski": [
+"PAC",
+"donor 0205"
+]
+}
+},
+{
+"id": 28575,
+"texts": {
+"English": [
+"AutoSet for Her",
+"image"
+],
+"Deutsch": [
+"AutoSet for Her",
+"image"
+],
+"Türkçe": [
+"AutoSet for Her",
+"donor 0205"
+],
+"Polski": [
+"AutoSet for Her",
+"donor 0205"
+]
+}
+},
+{
+"id": 28576,
+"texts": {
+"English": [
+"PCV",
+"image"
+],
+"Deutsch": [
+"PCV",
+"image"
+],
+"Türkçe": [
+"PCV",
+"no counterpart: English"
+],
+"Polski": [
+"PCV",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 28577,
+"texts": {
+"English": [
+"APAP F&P",
+"image"
+],
+"Deutsch": [
+"APAP F&P",
+"image"
+],
+"Türkçe": [
+"APAP F&P",
+"no counterpart: English"
+],
+"Polski": [
+"APAP F&P",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 29300,
+"texts": {
+"English": [
+"Run Hours Reseted",
+"image"
+],
+"Deutsch": [
+"Betriebsstunden zurückgesetzt.",
+"image"
+],
+"Türkçe": [
+"Çalışma saatleri sıfırlandı",
+"this project"
+],
+"Polski": [
+"Godziny pracy wyzerowane",
+"this project"
+]
+}
+},
+{
+"id": 29364,
+"texts": {
+"English": [
+"APAP",
+"image"
+],
+"Deutsch": [
+"APAP",
+"image"
+],
+"Türkçe": [
+"APAP",
+"donor 0205"
+],
+"Polski": [
+"APAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 29365,
+"texts": {
+"English": [
+"dyn",
+"image"
+],
+"Deutsch": [
+"dyn",
+"image"
+],
+"Türkçe": [
+"dyn",
+"no counterpart: English"
+],
+"Polski": [
+"dyn",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 29366,
+"texts": {
+"English": [
+"std",
+"image"
+],
+"Deutsch": [
+"std",
+"image"
+],
+"Türkçe": [
+"std",
+"no counterpart: English"
+],
+"Polski": [
+"std",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 29367,
+"texts": {
+"English": [
+"softPAP",
+"image"
+],
+"Deutsch": [
+"softPAP",
+"image"
+],
+"Türkçe": [
+"softPAP",
+"no counterpart: English"
+],
+"Polski": [
+"softPAP",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 29368,
+"texts": {
+"English": [
+"On",
+"image"
+],
+"Deutsch": [
+"Ein",
+"image"
+],
+"Türkçe": [
+"Açık",
+"donor 0205"
+],
+"Polski": [
+"Wł.",
+"donor 0205"
+]
+}
+},
+{
+"id": 29369,
+"texts": {
+"English": [
+"Off",
+"image"
+],
+"Deutsch": [
+"Aus",
+"image"
+],
+"Türkçe": [
+"Kplı",
+"donor 0205"
+],
+"Polski": [
+"Wył.",
+"donor 0205"
+]
+}
+},
+{
+"id": 29370,
+"texts": {
+"English": [
+"softPAP Level",
+"image"
+],
+"Deutsch": [
+"softPAP-Stufe",
+"image"
+],
+"Türkçe": [
+"softPAP düzeyi",
+"this project"
+],
+"Polski": [
+"Poziom softPAP",
+"this project"
+]
+}
+},
+{
+"id": 29371,
+"texts": {
+"English": [
+"1",
+"image"
+],
+"Deutsch": [
+"1",
+"image"
+],
+"Türkçe": [
+"1",
+"no counterpart: English"
+],
+"Polski": [
+"1",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 29372,
+"texts": {
+"English": [
+"2",
+"image"
+],
+"Deutsch": [
+"2",
+"image"
+],
+"Türkçe": [
+"2",
+"no counterpart: English"
+],
+"Polski": [
+"2",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 29373,
+"texts": {
+"English": [
+"3",
+"image"
+],
+"Deutsch": [
+"3",
+"image"
+],
+"Türkçe": [
+"3",
+"no counterpart: English"
+],
+"Polski": [
+"3",
+"no counterpart: English"
+]
+}
+},
+{
+"id": 29430,
+"texts": {
+"English": [
+"Target Vt",
+"image"
+],
+"Deutsch": [
+"Ziel-Vt",
+"image"
+],
+"Türkçe": [
+"Hedef Vt",
+"this project"
+],
+"Polski": [
+"Docelowa Vt",
+"this project"
+]
+}
+},
+{
+"id": 29460,
+"texts": {
+"English": [
+"CPAP",
+"image"
+],
+"Deutsch": [
+"CPAP",
+"image"
+],
+"Türkçe": [
+"CPAP",
+"donor 0205"
+],
+"Polski": [
+"CPAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 29461,
+"texts": {
+"English": [
+"AutoSet",
+"image"
+],
+"Deutsch": [
+"AutoSet",
+"image"
+],
+"Türkçe": [
+"AutoSet",
+"donor 0205"
+],
+"Polski": [
+"AutoSet",
+"donor 0205"
+]
+}
+},
+{
+"id": 29462,
+"texts": {
+"English": [
+"APAP",
+"image"
+],
+"Deutsch": [
+"APAP",
+"image"
+],
+"Türkçe": [
+"APAP",
+"donor 0205"
+],
+"Polski": [
+"APAP",
+"donor 0205"
+]
+}
+},
+{
+"id": 29463,
+"texts": {
+"English": [
+"S",
+"image"
+],
+"Deutsch": [
+"S",
+"image"
+],
+"Türkçe": [
+"S",
+"donor 0205"
+],
+"Polski": [
+"S",
+"donor 0205"
+]
+}
+},
+{
+"id": 29464,
+"texts": {
+"English": [
+"ST",
+"image"
+],
+"Deutsch": [
+"ST",
+"image"
+],
+"Türkçe": [
+"ST",
+"donor 0205"
+],
+"Polski": [
+"ST",
+"donor 0205"
+]
+}
+},
+{
+"id": 29465,
+"texts": {
+"English": [
+"T",
+"image"
+],
+"Deutsch": [
+"T",
+"image"
+],
+"Türkçe": [
+"T",
+"donor 0205"
+],
+"Polski": [
+"T",
+"donor 0205"
+]
+}
+},
+{
+"id": 29466,
+"texts": {
+"English": [
+"VAuto",
+"image"
+],
+"Deutsch": [
+"VAuto",
+"image"
+],
+"Türkçe": [
+"VAuto",
+"donor 0205"
+],
+"Polski": [
+"VAuto",
+"donor 0205"
+]
+}
+},
+{
+"id": 29467,
+"texts": {
+"English": [
+"ASV",
+"image"
+],
+"Deutsch": [
+"ASV",
+"image"
+],
+"Türkçe": [
+"ASV",
+"donor 0205"
+],
+"Polski": [
+"ASV",
+"donor 0205"
+]
+}
+},
+{
+"id": 29468,
+"texts": {
+"English": [
+"ASVAuto",
+"image"
+],
+"Deutsch": [
+"ASVAuto",
+"image"
+],
+"Türkçe": [
+"ASVAuto",
+"donor 0205"
+],
+"Polski": [
+"ASVAuto",
+"donor 0205"
+]
+}
+},
+{
+"id": 29469,
+"texts": {
+"English": [
+"iVAPS",
+"image"
+],
+"Deutsch": [
+"iVAPS",
+"image"
+],
+"Türkçe": [
+"iVAPS",
+"donor 0205"
+],
+"Polski": [
+"iVAPS",
+"donor 0205"
+]
+}
+},
+{
+"id": 29470,
+"texts": {
+"English": [
+"PAC",
+"image"
+],
+"Deutsch": [
+"APCV",
+"image"
+],
+"Türkçe": [
+"PAC",
+"donor 0205"
+],
+"Polski": [
+"PAC",
+"donor 0205"
+]
+}
+},
+{
+"id": 29471,
+"texts": {
+"English": [
+"AutoSet for Her",
+"image"
+],
+"Deutsch": [
+"AutoSet for Her",
+"image"
+],
+"Türkçe": [
+"AutoSet for Her",
+"donor 0205"
+],
+"Polski": [
+"AutoSet for Her",
+"donor 0205"
+]
+}
+},
+{
+"id": 29472,
+"texts": {
+"English": [
+"PCV",
+"image"
+],
+"Deutsch": [
+"PCV",
+"image"
+],
+"Türkçe": [
+"PCV",
+"no counterpart: English"
+],
+"Polski": [
+"PCV",
+"no counterpart: English"
+]
+}
+}
+]
+}

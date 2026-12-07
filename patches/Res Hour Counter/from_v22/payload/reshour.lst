@@ -1,0 +1,122 @@
+
+rh_08064E8C.elf:     file format elf32-littlearm
+
+Contents of section .text:
+ 803fb00 30b50546 89b040f2 3e2027f0 5cfa0128  0..F..@.> '.\..(
+ 803fb10 044625d1 0021bd20 27f0cbf9 0021be20  .F%..!. '....!. 
+ 803fb20 27f0c7f9 0021bf20 27f0c3f9 002140f2  '....!. '....!@.
+ 803fb30 3e2027f0 a4f90022 092101a8 2ff0b4fc  > '....".!../...
+ 803fb40 2ff0d5fc 00220321 01a82ff0 26fd01a8  /....".!../.&...
+ 803fb50 23462246 00212bf0 70f901a8 2ff0c0fc  #F"F.!+.p.../...
+ 803fb60 284609b0 bde83040 26f042b8 38b50568  (F....0@&.B.8..h
+ 803fb70 04462b6d 98476b6b 20469847 054b0649  .F+m.Gkk F.G.K.I
+ 803fb80 00229042 18bf1946 2046bde8 38402ef0  .".B...F F..8@..
+ 803fb90 2bbc00bf 80520f08 543e0f08 2de9f041  +....R..T>..-..A
+ 803fba0 06460f46 40f23e20 002126f0 d3f80446  .F.F@.> .!&....F
+ 803fbb0 b0b1d0f8 00800d4b 98450dd1 7c2024f0  .......K.E..| $.
+ 803fbc0 cdf80546 40b17c22 414628f0 affc084b  ...F@.|"AF(....K
+ 803fbd0 2b66084b eb642560 21463046 25f056f9  +f.K.d%`!F0F%.V.
+ 803fbe0 39463046 bde8f041 25f050b9 14370f08  9F0F...A%.P..7..
+ 803fbf0 6dfb0308 01fb0308                    m.......        
+
+Disassembly of section .text:
+
+0803fb00 <rh_leave_edit>:
+ 803fb00:	b530      	push	{r4, r5, lr}
+ 803fb02:	4605      	mov	r5, r0
+ 803fb04:	b089      	sub	sp, #36	@ 0x24
+ 803fb06:	f240 203e 	movw	r0, #574	@ 0x23e
+ 803fb0a:	f027 fa5c 	bl	8066fc6 <fw_numeric_set+0x113>
+ 803fb0e:	2801      	cmp	r0, #1
+ 803fb10:	4604      	mov	r4, r0
+ 803fb12:	d125      	bne.n	803fb60 <rh_leave_edit+0x60>
+ 803fb14:	2100      	movs	r1, #0
+ 803fb16:	20bd      	movs	r0, #189	@ 0xbd
+ 803fb18:	f027 f9cb 	bl	8066eb2 <fw_variable_set+0x33>
+ 803fb1c:	2100      	movs	r1, #0
+ 803fb1e:	20be      	movs	r0, #190	@ 0xbe
+ 803fb20:	f027 f9c7 	bl	8066eb2 <fw_variable_set+0x33>
+ 803fb24:	2100      	movs	r1, #0
+ 803fb26:	20bf      	movs	r0, #191	@ 0xbf
+ 803fb28:	f027 f9c3 	bl	8066eb2 <fw_variable_set+0x33>
+ 803fb2c:	2100      	movs	r1, #0
+ 803fb2e:	f240 203e 	movw	r0, #574	@ 0x23e
+ 803fb32:	f027 f9a4 	bl	8066e7e <fw_text_or_float+0x1129>
+ 803fb36:	2200      	movs	r2, #0
+ 803fb38:	2109      	movs	r1, #9
+ 803fb3a:	a801      	add	r0, sp, #4
+ 803fb3c:	f02f fcb4 	bl	806f4a8 <fw_draw_icon_right+0x10bf>
+ 803fb40:	f02f fcd5 	bl	806f4ee <fw_bitvar_close+0xd>
+ 803fb44:	2200      	movs	r2, #0
+ 803fb46:	2103      	movs	r1, #3
+ 803fb48:	a801      	add	r0, sp, #4
+ 803fb4a:	f02f fd26 	bl	806f59a <fw_bitvar_lock+0xab>
+ 803fb4e:	a801      	add	r0, sp, #4
+ 803fb50:	4623      	mov	r3, r4
+ 803fb52:	4622      	mov	r2, r4
+ 803fb54:	2100      	movs	r1, #0
+ 803fb56:	f02b f970 	bl	806ae3a <fw_memcpy+0x290d>
+ 803fb5a:	a801      	add	r0, sp, #4
+ 803fb5c:	f02f fcc0 	bl	806f4e0 <fw_bitvar_open+0x37>
+ 803fb60:	4628      	mov	r0, r5
+ 803fb62:	b009      	add	sp, #36	@ 0x24
+ 803fb64:	e8bd 4030 	ldmia.w	sp!, {r4, r5, lr}
+ 803fb68:	f026 b842 	b.w	8065bf0 <fw_add_item+0xd63>
+
+0803fb6c <rh_draw_value>:
+ 803fb6c:	b538      	push	{r3, r4, r5, lr}
+ 803fb6e:	6805      	ldr	r5, [r0, #0]
+ 803fb70:	4604      	mov	r4, r0
+ 803fb72:	6d2b      	ldr	r3, [r5, #80]	@ 0x50
+ 803fb74:	4798      	blx	r3
+ 803fb76:	6b6b      	ldr	r3, [r5, #52]	@ 0x34
+ 803fb78:	4620      	mov	r0, r4
+ 803fb7a:	4798      	blx	r3
+ 803fb7c:	4b05      	ldr	r3, [pc, #20]	@ (803fb94 <rh_draw_value+0x28>)
+ 803fb7e:	4906      	ldr	r1, [pc, #24]	@ (803fb98 <rh_draw_value+0x2c>)
+ 803fb80:	2200      	movs	r2, #0
+ 803fb82:	4290      	cmp	r0, r2
+ 803fb84:	bf18      	it	ne
+ 803fb86:	4619      	movne	r1, r3
+ 803fb88:	4620      	mov	r0, r4
+ 803fb8a:	e8bd 4038 	ldmia.w	sp!, {r3, r4, r5, lr}
+ 803fb8e:	f02e bc2b 	b.w	806e3e8 <fw_var_notify+0x35ad>
+ 803fb92:	bf00      	nop
+ 803fb94:	080f5280 	.word	0x080f5280
+ 803fb98:	080f3e54 	.word	0x080f3e54
+
+0803fb9c <rh_menu_hook>:
+ 803fb9c:	e92d 41f0 	stmdb	sp!, {r4, r5, r6, r7, r8, lr}
+ 803fba0:	4606      	mov	r6, r0
+ 803fba2:	460f      	mov	r7, r1
+ 803fba4:	f240 203e 	movw	r0, #574	@ 0x23e
+ 803fba8:	2100      	movs	r1, #0
+ 803fbaa:	f026 f8d3 	bl	8065d54 <fw_option_leave_edit+0x163>
+ 803fbae:	4604      	mov	r4, r0
+ 803fbb0:	b1b0      	cbz	r0, 803fbe0 <rh_menu_hook+0x44>
+ 803fbb2:	f8d0 8000 	ldr.w	r8, [r0]
+ 803fbb6:	4b0d      	ldr	r3, [pc, #52]	@ (803fbec <rh_menu_hook+0x50>)
+ 803fbb8:	4598      	cmp	r8, r3
+ 803fbba:	d10d      	bne.n	803fbd8 <rh_menu_hook+0x3c>
+ 803fbbc:	207c      	movs	r0, #124	@ 0x7c
+ 803fbbe:	f024 f8cd 	bl	8063d5c <rh_menu_hook+0x241c0>
+ 803fbc2:	4605      	mov	r5, r0
+ 803fbc4:	b140      	cbz	r0, 803fbd8 <rh_menu_hook+0x3c>
+ 803fbc6:	227c      	movs	r2, #124	@ 0x7c
+ 803fbc8:	4641      	mov	r1, r8
+ 803fbca:	f028 fcaf 	bl	806852c <fw_variable_get+0x1565>
+ 803fbce:	4b08      	ldr	r3, [pc, #32]	@ (803fbf0 <rh_menu_hook+0x54>)
+ 803fbd0:	662b      	str	r3, [r5, #96]	@ 0x60
+ 803fbd2:	4b08      	ldr	r3, [pc, #32]	@ (803fbf4 <rh_menu_hook+0x58>)
+ 803fbd4:	64eb      	str	r3, [r5, #76]	@ 0x4c
+ 803fbd6:	6025      	str	r5, [r4, #0]
+ 803fbd8:	4621      	mov	r1, r4
+ 803fbda:	4630      	mov	r0, r6
+ 803fbdc:	f025 f956 	bl	8064e8c <fw_malloc+0x112f>
+ 803fbe0:	4639      	mov	r1, r7
+ 803fbe2:	4630      	mov	r0, r6
+ 803fbe4:	e8bd 41f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, lr}
+ 803fbe8:	f025 b950 	b.w	8064e8c <fw_malloc+0x112f>
+ 803fbec:	080f3714 	.word	0x080f3714
+ 803fbf0:	0803fb6d 	.word	0x0803fb6d
+ 803fbf4:	0803fb01 	.word	0x0803fb01
