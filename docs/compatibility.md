@@ -17,9 +17,9 @@ Generated from packaged `patch.json` files. Each row is one transformation, not 
 | [patches/All languages](../patches/All%20languages/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `290620af35544f5b361e8ac9d2d2291b24800da8` |
 | [patches/APAP F&P/from_v26](../patches/APAP%20F%26P/from_v26/patch.json) | ASV | `f0d75233acd7d6611d4553d1f400f58fd327ba1f` | `20c7dbaf5345af4e0c9835489508cb6cb6d19987` |
 | [patches/APAP F&P](../patches/APAP%20F%26P/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `2802bbcd1b15be34977ad988c0aa0c8dbe94c51f` |
-| [patches/APAP Lowenstein/from_v22h](../patches/APAP%20Lowenstein/from_v22h/patch.json) | ASV | `08131c45dc44e6ab4eb1b7a4f9b6507855ca8578` | `04714e20d4df5f52123cffa52c4f4acef035ad0b` |
-| [patches/APAP Lowenstein/from_v23h](../patches/APAP%20Lowenstein/from_v23h/patch.json) | ASV | `2542f7dc082622f06edd74123699c535d47332a8` | `56f53fb6f8bd3ff663922389d32f5cf2f983f113` |
-| [patches/APAP Lowenstein](../patches/APAP%20Lowenstein/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `416343ed9696ae6786d1188637f324308b890524` |
+| [patches/APAP Lowenstein/from_v22h](../patches/APAP%20Lowenstein/from_v22h/patch.json) | ASV | `08131c45dc44e6ab4eb1b7a4f9b6507855ca8578` | `0b60ea0639f913ac2293a45c5c46959a08b36d78` |
+| [patches/APAP Lowenstein/from_v23h](../patches/APAP%20Lowenstein/from_v23h/patch.json) | ASV | `7f4367e678a75cef298c406f17bb1fc274dffdd6` | `38799a16e40b6aba6e1b0ef055af209bd3c292f0` |
+| [patches/APAP Lowenstein](../patches/APAP%20Lowenstein/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `ab50faab25952420a207082d8a317325155accf2` |
 | [patches/Auto Light/from_v21](../patches/Auto%20Light/from_v21/patch.json) | ASV | `f5a8eb36fcfa5b746776f6fa0879e964f489d0d6` | `015b8e5a80c3a0e7ad6dbeb5b661b22e91696df6` |
 | [patches/Auto Light](../patches/Auto%20Light/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `bb082c982889f313670a8d21fc32e6725654848d` |
 | [patches/Base iVAPS+AutoEPAP](../patches/Base%20iVAPS%2BAutoEPAP/patch.json) | ASV | `a348127fe65613e53b9f88a719a8a60c1ba4767d` | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |

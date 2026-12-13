@@ -26,7 +26,8 @@ Scenarios (pressures in hPa in the comments; the code works in cmH2O, 1 hPa = 1.
   softPAP   sine-like breathing at fixed pressure, levels 1, 2, 3 (stored as option 0, 1, 2), On and Off, and an
             out-of-range stored value
 Exit code 0 only if every expectation holds."""
-import math, struct, sys
+import math
+import numpy as np, struct, sys
 from unicorn import Uc, UC_ARCH_ARM, UC_MODE_THUMB, UC_MODE_MCLASS, UC_HOOK_CODE, UC_HOOK_MEM_WRITE
 from unicorn.arm_const import *
 
@@ -112,22 +113,32 @@ class RefTitration:
 
 
 class RefSoftPap:
-    """Python model of lw_softpap()."""
-    def __init__(self): self.phase = 0; self.t = 0; self.te = 250; self.noflow = 0; self.dwell = 0
+    """Python model of lw_softpap() (2026-11-29: the inspiratory increase of level 3 follows the flow; phase 3 = pause after an
+    expiration; an inspiration is accepted only with a flow above 0.3 x the peak of the last wave of inspiratory flow)."""
+    def __init__(self): self.phase = 0; self.t = 0; self.te = 250; self.noflow = 0; self.dwell = 0; self.xpk = 0; self.qlast = 0; self.xq = 0
     def step(self, level, flow, p, pmax, prev, now=0):
+        q64 = float(np.float32(flow) * np.float32(64.0))
         if self.t < 0x1FF: self.t += 1
         self.dwell = min(self.dwell + 1, 15) if flow > 7.0 else 0
+        if flow > 1.3:
+            q = 0x1FFF if q64 > 8191.0 else int(q64)
+            if q > self.xpk: self.xpk = q
+        elif flow < -1.3:
+            if self.xq: self.qlast = self.xpk
+            self.xpk = 0; self.xq = 0
+        if self.dwell >= 15: self.xq = 1
         if abs(flow) > 1.3: self.noflow = 0
         elif (now & 3) == 0 and self.noflow < 0x7F: self.noflow += 1
-        if self.noflow >= 68: self.phase = 0
-        elif self.dwell >= 15 and self.phase != 1 and (self.phase == 0 or self.t >= 30):
-            if self.phase == 2:
+        if self.noflow >= 68 and self.phase != 3: self.phase = 3 if self.phase == 2 else 0
+        elif self.dwell >= 15 and q64 > 0.3 * self.qlast and self.phase != 1 and (self.phase != 2 or self.t >= 30):
+            if self.phase >= 2:
                 e = self.te + int((self.t - self.te) * 3 / 10)        # C division truncates toward zero
                 self.te = min(max(e, 35), 400)
             self.phase = 1; self.t = 1
-        elif self.phase != 2 and ((flow < -1.3) if self.phase == 0 else (flow < 2.0 and self.t >= 30)):
-            self.phase = 2; self.t = 1
-        target = 0.0
+        elif self.phase != 2 and ((flow < -1.3) if self.phase != 1 else (flow < 2.0 and self.t >= 30)):
+            if self.phase != 3: self.t = 1
+            self.phase = 2
+        target = 0.0; up = dn = 0.66 * HPA
         if self.phase == 2:
             band = 0 if p < 8.0 * HPA else 1 if p < 12.0 * HPA else 2
             depth = [[1.0, 1.3, 1.6], [2.0, 2.5, 3.0]][1 if level >= 2 else 0][band] * HPA
@@ -141,12 +152,9 @@ class RefSoftPap:
             target = -r
         elif self.phase == 1 and level >= 3:
             u = max(min(1.0 * HPA, CEILING - p), 0.0)                 # not limited by the Max Pressure setting
-            if self.t <= 80: target = min(0.05 * HPA * self.t, u)
-            else:
-                band = 0 if p < 8.0 * HPA else 1 if p < 12.0 * HPA else 2
-                depth = max(min([2.0, 2.5, 3.0][band] * HPA, p - 4.0), 0.0)
-                target = max(u - (u + depth) * (self.t - 80) / 269.0, -depth)
-        d = max(min(target - prev, 0.66 * HPA), -0.66 * HPA)
+            if flow > 0.0 and self.xpk: target = min(u * q64 / self.xpk, u)
+            up = dn = 0.05 * HPA
+        d = max(min(target - prev, up), -dn)
         return prev + d
 
 
@@ -213,18 +221,19 @@ def titration_run(img, seconds, dyn, pmin_hpa=6.0, pmax_hpa=16.0, oa_at=(), hyp_
     return changes, worst, s.calls
 
 
-def softpap_run(img, level, on, p_hpa, seconds=24.0, bpm=15.0, pmax_hpa=20.0):
+def softpap_run(img, level, on, p_hpa, seconds=24.0, bpm=15.0, pmax_hpa=20.0, ti_s=None, pause_s=0.0):
     s = Sim(img); ref = RefSoftPap()
     p = p_hpa * HPA
     s.vars = {MOP: 2, V_TYPE: 1, V_SOFT: 0 if on else 1, V_LVL: level - 1}      # the setting stores option 0, 1, 2 for level 1, 2, 3
     s.sfv(0x2D, p); s.sfv(0x09, pmax_hpa * HPA); s.sfv(0x29, 0.0)
     s.uc.mem_write(MODULE + 0x15, b'\x01')
     s.effect = {'epr': lambda q: q.sfv(0x29, 0.0) if q.uc.mem_read(MODULE + 0x15, 1)[0] == 0 else q.sfv(0x29, -9.0)}
-    period = 60.0 / bpm; ti = period * 0.4
+    period = 60.0 / bpm; ti = ti_s or period * 0.4; te = period - ti - pause_s          # pause_s: no flow at the end of the expiration
+    s.uc.mem_write(FV + 4 * 0xB2, struct.pack('<I', 0x5A5A5A5A))                          # the second state word starts with garbage
     out = []; worst = 0.0; prev = 0.0
     for n in range(int(seconds * 100)):
         t = (n / 100.0) % period
-        flow = 35.0 * math.sin(math.pi * t / ti) if t < ti else -23.0 * math.sin(math.pi * (t - ti) / (period - ti))
+        flow = 35.0 * math.sin(math.pi * t / ti) if t < ti else -23.0 * math.sin(math.pi * (t - ti) / te) if t < ti + te else 0.0
         s.sfv(0x25, flow); s.siv(0x00, 30 + n)
         s.call('epr')
         got = s.fv(0x29)
@@ -320,19 +329,31 @@ def main():
     out, worst = softpap_run(img, 3, True, 20.0 / HPA)
     room = (CEILING - 20.0) / HPA
     check('softPAP level 3 at 20.0 cmH2O: increase held to the room below 21 cmH2O (%+.2f hPa)' % room, abs(max(r for (t, f, r) in out if t >= 8.0) - room) < 0.01 and worst < 2e-3)
-    # level 3, shape of the inspiration (15 breaths a minute: inspiration 1.6 s): raised until 0.8 s, then falling
+    # level 3, shape of the inspiration: the increase FOLLOWS THE FLOW of the breath (no hold time)
     out, worst = softpap_run(img, 3, True, 10.0)
     cyc = [(round(t - 8.0, 2), f, r) for (t, f, r) in out if 8.0 <= t < 12.0]
     t_in = next(c[0] for c in cyc if c[1] > 7.0) + 0.14              # inspiration is taken 15 passes after the flow passes 7 L/min
-    at = lambda x: min(cyc, key=lambda c: abs(c[0] - t_in - x))[2]
-    slope = (at(1.3) - at(0.9)) / 0.4
+    pk = max(cyc, key=lambda c: c[1]); late = next(c for c in cyc if c[0] > pk[0] and 0.0 < c[1] <= 0.5 * pk[1])
+    check('softPAP level 3 shape (inspiration 1.6 s): taken %.2f s after the flow starts ; +1.0 at the peak of the flow ; half of it when the flow has fallen to half' % t_in,
+          0.20 <= t_in <= 0.30 and abs(pk[2] - 1.0) < 0.02 and abs(late[2] - late[1] / pk[1]) < 0.06 and worst < 2e-3,
+          'at the peak %+.2f ; with the flow at %.0f %% of the peak %+.2f' % (pk[2], 100.0 * late[1] / pk[1], late[2]))
     t_ex = next(c[0] for c in cyc if c[0] > t_in + 0.5 and c[1] < 2.0)
-    check('softPAP level 3 shape: inspiration taken %.2f s after the flow starts, +1.0 at 0.4 and 0.8 s of it, then falling 3.5 hPa in 2.69 s' % t_in,
-          0.20 <= t_in <= 0.30 and abs(at(0.4) - 1.0) < 0.01 and abs(at(0.8) - 1.0) < 0.03 and abs(slope + 3.5 / 2.69) < 0.02 and worst < 2e-3,
-          'at 0.4 s %+.2f, at 0.8 s %+.2f, at 1.3 s %+.2f, slope %.2f hPa/s' % (at(0.4), at(0.8), at(1.3), slope))
     check('softPAP: expiration is taken when the flow falls below +2 L/min, before it crosses zero', next(c[1] for c in cyc if c[0] >= t_ex) > 0.0 and
-          min(c[2] for c in cyc if t_ex <= c[0] <= t_ex + 0.3) < at(1.3) - 0.3, 'flow at that pass %+.1f L/min ; relief 0.3 s later %+.2f hPa' % (
+          min(c[2] for c in cyc if t_ex <= c[0] <= t_ex + 0.3) < -2.0, 'flow at that pass %+.1f L/min ; relief 0.3 s later %+.2f hPa' % (
               next(c[1] for c in cyc if c[0] >= t_ex), min(c[2] for c in cyc if t_ex <= c[0] <= t_ex + 0.3)))
+    # a long inspiration (3.2 s, 8 breaths a minute): the support stays with the breath (it used to start down 0.8 s after the start)
+    out, worst = softpap_run(img, 3, True, 10.0, seconds=45.0, bpm=8.0, ti_s=3.2)
+    cyc = [(round(t - 30.0, 2), f, r) for (t, f, r) in out if 30.0 <= t < 37.5]
+    t_in = next(c[0] for c in cyc if c[1] > 7.0) + 0.14
+    at = lambda x: min(cyc, key=lambda c: abs(c[0] - t_in - x))[2]
+    check('softPAP level 3, inspiration of 3.2 s: the support is still there 1.4 s and 2.0 s into it (%+.2f, %+.2f) and is gone only when the flow is' % (at(1.4), at(2.0)),
+          at(1.4) > 0.9 and at(2.0) > 0.7 and worst < 2e-3 and min(c[2] for c in cyc if c[1] > 10.0 and c[0] > t_in + 0.4) > 0.25, 'max diff to the model %.5f' % worst)
+    # an expiration that ends in a pause without flow (3 s): its whole length is learned, so the return of the relief gets slower, not faster
+    out, worst = softpap_run(img, 2, True, 13.0, seconds=70.0, bpm=8.0, ti_s=1.8, pause_s=3.0)
+    cyc = [(round(t - 60.0, 2), f, r) for (t, f, r) in out if 60.0 <= t < 67.5]
+    t_ex = next(c[0] for c in cyc if c[0] > 1.0 and c[1] < 2.0); back = next(c[0] for c in cyc if c[0] > t_ex + 0.8 and c[2] > -0.05)
+    check('softPAP level 2, expirations that end in a 3 s pause: the relief is given back over %.1f s (the learned expiration is the whole 5.7 s, limited to 4 s)' % (back - t_ex),
+          3.4 <= back - t_ex <= 3.9 and worst < 2e-3, 'max diff to the model %.5f' % worst)
     print('RESULT: %s' % ('ALL OK' if ok else 'FAILURES'))
     return 0 if ok else 1
 

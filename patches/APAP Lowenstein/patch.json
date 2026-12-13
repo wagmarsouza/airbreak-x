@@ -1,7 +1,7 @@
 {
  "format": "s10-patch-1",
  "name": "APAP Löwenstein for SX567-0401 ASV (airbreak-plus base image)",
- "description": "Gives Mode APAP (the copy of AutoSet in these images; it keeps its name) the behaviour of a Löwenstein APAP. Only in that mode: the pressure response to apneas, hypopneas, snoring and flow limitation follows the step tables read from the Löwenstein P28 firmware, with the two variants std and dyn (new row 'APAP'); EPR is replaced by the softPAP expiratory relief (new rows 'softPAP' On / Off and 'softPAP Level' 1 to 3, shown while softPAP is On; level 3 also raises the pressure during inspiration, as measured on a prisma 20A); the factory EPR rows are hidden. Every other mode, AutoSet included, is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the ASV base image produced by the Base iVAPS+AutoEPAP patch.",
+ "description": "Gives Mode APAP (the copy of AutoSet in these images; it keeps its name) the behaviour of a Löwenstein APAP. Only in that mode: the pressure response to apneas, hypopneas, snoring and flow limitation follows the step tables read from the Löwenstein P28 firmware, with the two variants std and dyn (new row 'APAP'); EPR is replaced by the softPAP expiratory relief (new rows 'softPAP' On / Off and 'softPAP Level' 1 to 3, shown while softPAP is On; level 3 also raises the pressure during inspiration, as measured on a prisma 20A); the factory EPR rows are hidden. Every other mode, AutoSet included, is unchanged. Since 2026-11-29 the inspiratory increase of level 3 follows the inspiratory flow of the breath in course, and the pressure line of the SD card record goes up only while that increase acts. On an image that has the KairosPAP package, softPAP and KPAP never act together in Mode APAP and the last setting wins (this acts once a later package offers KPAP in Mode APAP). No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the ASV base image produced by the Base iVAPS+AutoEPAP patch.",
  "base_address": "0x08000000",
  "image_size": 1048576,
  "crc_blocks": [
@@ -23,7 +23,7 @@
    "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
    "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
    "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-APAPLowenstein.bin",
-   "output_sha1": "416343ed9696ae6786d1188637f324308b890524"
+   "output_sha1": "ab50faab25952420a207082d8a317325155accf2"
   }
  },
  "regions": [
@@ -136,6 +136,20 @@
    "new": "00"
   },
   {
+   "id": "payload_third_area",
+   "address": "0x08023000",
+   "length": 1228,
+   "kind": "payload",
+   "title": "Injected code (apaplow.c), third area: lw_softpap (the softPAP relief and, at level 3, the inspiratory increase that follows the flow), in factory-erased flash of the configuration block",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/apaplow_third_area.bin",
+    "sha1": "c64258495010344d89711766b6a046bcc2cae879"
+   }
+  },
+  {
    "id": "payload_second_area",
    "address": "0x0803BA00",
    "length": 676,
@@ -146,7 +160,7 @@
    },
    "new": {
     "file": "payload/apaplow_second_area.bin",
-    "sha1": "86525c0e38d442ec478453633244b80ca175ff34"
+    "sha1": "5e33e248c2cb76771e59f70467ce915a98765936"
    }
   },
   {
@@ -163,7 +177,7 @@
   {
    "id": "payload_code",
    "address": "0x0803E000",
-   "length": 2536,
+   "length": 1636,
    "kind": "payload",
    "title": "Injected code (apaplow.c): menu rows, pressure response and softPAP, in factory-erased flash of the configuration block",
    "old": {
@@ -171,7 +185,7 @@
    },
    "new": {
     "file": "payload/apaplow_code.bin",
-    "sha1": "d6f7dfbf534d6f516c3a8db2022f32eae510e6cd"
+    "sha1": "80cdb469c9ad720bd3ac4b505333670f1d8d6b2b"
    }
   },
   {
@@ -190,7 +204,7 @@
    "kind": "hook",
    "title": "Clinical Settings list: the call that appends the Mask item, bl airbreak's therapy-section hook -> bl lw_hook_mask",
    "old": "9cf008ff",
-   "new": "d9f7b6fb"
+   "new": "d9f7b4fb"
   },
   {
    "id": "hook_epr",
@@ -199,7 +213,7 @@
    "kind": "hook",
    "title": "Clinical Settings list: the call that appends the EPR item, bl scrollbar_add_item -> bl lw_hook_epr",
    "old": "02f089fc",
-   "new": "d9f713fb"
+   "new": "d9f711fb"
   },
   {
    "id": "hook_eprlevel",
@@ -208,7 +222,7 @@
    "kind": "hook",
    "title": "Clinical Settings list: the call that appends the EPR Level item, bl scrollbar_add_item -> bl lw_hook_eprlevel",
    "old": "02f071fc",
-   "new": "d9f709fb"
+   "new": "d9f707fb"
   },
   {
    "id": "menu_registry_records",
@@ -220,6 +234,15 @@
     "fill": "ff"
    },
    "new": "7f003902040000007f003a02040000007f003b0204000000"
+  },
+  {
+   "id": "hook_card_pressure",
+   "address": "0x080D0726",
+   "length": 4,
+   "kind": "hook",
+   "title": "SD card record routine (0x080D06F8): the call that asks for the address of the therapy pressure (float variable 0x2D), bl 0x080A082A -> bl lw_card_pressure (which calls it first)",
+   "old": "d0f780f8",
+   "new": "6df7f1fe"
   },
   {
    "id": "step_epr",
@@ -237,7 +260,7 @@
    "kind": "data",
    "title": "Method table of the factory flow-limitation response: step routine 0x080B7231 -> lw_flat_step",
    "old": "31720b08",
-   "new": "01e00308"
+   "new": "13e00308"
   },
   {
    "id": "step_apnea",

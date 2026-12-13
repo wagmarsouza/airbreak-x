@@ -81,19 +81,19 @@
     "path": "patches/APAP Lowenstein/from_v22h",
     "model": "ASV",
     "input_sha1": "08131c45dc44e6ab4eb1b7a4f9b6507855ca8578",
-    "output_sha1": "04714e20d4df5f52123cffa52c4f4acef035ad0b"
+    "output_sha1": "0b60ea0639f913ac2293a45c5c46959a08b36d78"
   },
   {
     "path": "patches/APAP Lowenstein/from_v23h",
     "model": "ASV",
-    "input_sha1": "2542f7dc082622f06edd74123699c535d47332a8",
-    "output_sha1": "56f53fb6f8bd3ff663922389d32f5cf2f983f113"
+    "input_sha1": "7f4367e678a75cef298c406f17bb1fc274dffdd6",
+    "output_sha1": "38799a16e40b6aba6e1b0ef055af209bd3c292f0"
   },
   {
     "path": "patches/APAP Lowenstein",
     "model": "ASV",
     "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
-    "output_sha1": "416343ed9696ae6786d1188637f324308b890524"
+    "output_sha1": "ab50faab25952420a207082d8a317325155accf2"
   },
   {
     "path": "patches/Auto Light/from_v21",

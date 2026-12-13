@@ -28,7 +28,17 @@
  * the same firmware; level 3 adds a pressure increase during inspiration (three levels: inspiration, early
  * expiration, end of expiration), which that firmware does not contain - its size, ceiling and shape were measured
  * on recordings of a prisma 20A running APAP with softPAP 3. The pace of the pressure decrease comes from the same
- * recordings.
+ * recordings. Since 2026-11-29 the inspiratory increase of level 3 follows the inspiratory flow of the breath in
+ * course instead of a fixed time (on the prisma it is held 0.8 s and then falls, whatever the breath does): it is a
+ * support of the breath, so it comes with the inspiration and leaves with it.
+ *
+ * One comfort layer at a time, and the last setting wins (owner's rule, 2026-12-05 and 2026-12-08: "KPAP On forces
+ * softPAP Off, and the menu must show it" ; "turning softPAP On puts KPAP at Off"). On an image that has the
+ * KairosPAP package, once the KPAP row is offered in Mode APAP (a later package, APAP F&P, brings KPAP to this
+ * Mode): setting KPAP On puts softPAP at Off (its row shows Off the next time the list is refreshed, right after
+ * the KPAP row is stored); setting softPAP On puts KPAP at Off, at the moment the softPAP row is stored; if both
+ * are found On without either row having been stored, KPAP stays, softPAP goes to Off and gives nothing meanwhile.
+ * On an image where KPAP is not offered in Mode APAP nothing of this acts.
  *
  * Firmware addresses come from airbreak's patches/s10_0401_stubs.S and common_code.h and from this project's decode.
  */
@@ -42,11 +52,13 @@ extern void *fw_inplace_ctor(void *obj, int var_id, int flag);           /* 0x08
 extern int fw_item_update_visible(void *item);                           /* 0x0806E4C8 method 12 of a variable row */
 extern void fw_item_set_flag(void *item, int mask, int on);              /* 0x0806E4B2 */
 extern int fw_variable_get(int var_id);                                  /* 0x08066FC6 variable_get_by_id */
+extern void fw_variable_set(int var_id, int value);                      /* 0x08066E7E variable_set_by_id */
 extern void fw_flat_step(void *module);                                  /* 0x080B7230 */
 extern void fw_snore_step(void *module);                                 /* 0x080B2F88 */
 extern void fw_apnea_step(void *module);                                 /* 0x080B96F4 */
 extern void fw_epr_step(void *module);                                   /* 0x080BC080 */
 extern void lw_chain_mask(void *list, void *item);                       /* previous target of the hooked Mask call */
+extern void fw_fvar_ptr(float **out, int id);                            /* 0x080A082A: *out = address of a therapy float variable */
 extern int fw_ivars[];                                                   /* 0x2000E750 therapy integer variables; the floats start 0x7E words above */
 
 #define IV (fw_ivars)
@@ -61,6 +73,26 @@ extern int fw_ivars[];                                                   /* 0x20
 #define VAR_OA_COUNT    0x0121   /* CAC: obstructive apneas counted by the firmware */
 #define VAR_HYP_COUNT   0x0117   /* HYC: hypopneas counted by the firmware */
 #define MODE_APAP       2
+#define VAR_KPAP        0x023D   /* KPAP of the KairosPAP package: 1 = On */
+
+/* KPAP is in charge of Mode APAP: its setting is On and its row is offered in this Mode. The second part is read
+ * from the record of the KPAP row in the menu registry of the input image (not word aligned; byte 4 = Modes 0 to 7,
+ * one bit each): the package that brings KPAP to Mode APAP sets that bit, and until then this is never true. */
+#if HAS_KPAP
+extern const volatile unsigned char lw_kpap_registry[8];
+__attribute__((noinline)) static int lw_kpap_in_charge(void)
+{
+	return ((lw_kpap_registry[4] >> MODE_APAP) & 1) && fw_variable_get(VAR_KPAP) == 1;
+}
+#else
+#define lw_kpap_in_charge() 0
+#endif
+
+/* softPAP as the therapy takes it: the setting, and never while KPAP is in charge. */
+__attribute__((noinline)) static int lw_softpap_on(void)
+{
+	return fw_variable_get(VAR_SOFTPAP) == 0 && !lw_kpap_in_charge();
+}
 
 /* therapy variables */
 #define IV_TIME     0x00   /* pass counter of the therapy loop, 10 ms per count */
@@ -81,6 +113,9 @@ extern int fw_ivars[];                                                   /* 0x20
 #define IV_W0       0x08
 #define IV_W1       0x41
 #define FV_W2       0x21
+#define FV_W3       0xB2   /* a working word of the iVAPS servo, which does not run in the AutoSet running mode (softPAP) */
+#define FV_CARD     0xAD   /* another one: the pressure the SD card record is given while the increase of softPAP 3 acts.
+                            * (KairosPAP keeps a word of its state here, but only in Mode CPAP and AutoSet.) */
 
 #define HPA 1.0197f        /* cmH2O per hPa: the Lowenstein tables are in hPa */
 
@@ -117,16 +152,54 @@ const void *const lw_level_vtable[2 + 31] = {
 	(void *)0x080664AB, (void *)0x080664B7,
 };
 
+#if HAS_KPAP
+/* The softPAP row and KPAP: the last setting wins.
+ * Entry 12 (called for every row each time the list is refreshed): if KPAP is in charge of Mode APAP and the
+ * softPAP setting is On, softPAP is put at Off, with the routine the menu itself stores a setting with, and then
+ * the factory routine runs: the row shows Off, and the softPAP Level row, which comes after this one, hides as it
+ * does whenever softPAP is Off. This acts when the KPAP row has just been stored On, and when both were On already.
+ * Entry 29 (stores the value being edited; the factory routine is the first line): if softPAP was stored On while
+ * KPAP is in charge, the KPAP setting goes to Off. The row is not locked in any way. */
+static int softpap_update_visible(void *item)
+{
+	if (lw_kpap_in_charge() && fw_variable_get(VAR_MODE) == MODE_APAP && fw_variable_get(VAR_SOFTPAP) == 0)
+		fw_variable_set(VAR_SOFTPAP, 1);
+	return fw_item_update_visible(item);
+}
+
+static void softpap_store(void *item)
+{
+	fw_variable_set(VAR_SOFTPAP, *(int *)((u8 *)item + 0x18));
+	if (fw_variable_get(VAR_SOFTPAP) == 0 && fw_variable_get(VAR_MODE) == MODE_APAP && lw_kpap_in_charge())
+		fw_variable_set(VAR_KPAP, 0);
+}
+
+/* Method table of the softPAP row: the factory table 0x080F2BB8 with the entries 12 and 29 replaced. The build
+ * compares every other word with the image. */
+const void *const lw_softpap_vtable[2 + 31] = {
+	0, 0,
+	0, 0, (void *)0x0806D389, (void *)0x0806D437, (void *)0x0806E605, (void *)0x0806D381, (void *)0x080662F5, 0, 0,
+	(void *)0x08066301, (void *)0x0806D387, (void *)0x0806E4C3, (void *)softpap_update_visible, (void *)0x0806E501,
+	(void *)0x0806E50B, (void *)0x0806D5C7, (void *)0x0806629D, (void *)0x0806D543, (void *)0x080662BB,
+	(void *)0x080662D9, (void *)0x0806E5C3, (void *)0x08066499, (void *)0x0806E585, (void *)0x0806E621,
+	(void *)0x0806E689, (void *)0x08066501, (void *)0x0806E75D, (void *)0x0806632D, (void *)0x08066489,
+	(void *)softpap_store, (void *)0x080664B7,
+};
+#define SOFTPAP_TABLE (lw_softpap_vtable + 2)
+#else
+#define SOFTPAP_TABLE 0
+#endif
+
 /* The menu routines below live in the second area, after the card record routine (moved 2026-11-22: the first area
  * ends where the PCV package begins). */
-__attribute__((section(".lwtail2"))) static void add_row(void *list, int var_id, int level_row)
+__attribute__((section(".lwtail2"))) static void add_row(void *list, int var_id, const void *const *table)
 {
 	void **item = (void **)fw_malloc(0x1C);
 
 	if (item) {
 		fw_inplace_ctor(item, var_id, 0);
-		if (level_row)
-			item[0] = (void *)(lw_level_vtable + 2);
+		if (table)
+			item[0] = (void *)table;
 		fw_add_item(list, item);
 	}
 }
@@ -139,13 +212,13 @@ __attribute__((section(".lwtail2"))) void lw_hook_mask(void *list, void *mask_it
 
 __attribute__((section(".lwtail2"))) void lw_hook_epr(void *list, void *epr_item)
 {
-	add_row(list, VAR_SOFTPAP, 0);
+	add_row(list, VAR_SOFTPAP, SOFTPAP_TABLE);
 	fw_add_item(list, epr_item);
 }
 
 __attribute__((section(".lwtail2"))) void lw_hook_eprlevel(void *list, void *eprlevel_item)
 {
-	add_row(list, VAR_SOFTPAP_LVL, 1);
+	add_row(list, VAR_SOFTPAP_LVL, lw_level_vtable + 2);
 	fw_add_item(list, eprlevel_item);
 }
 
@@ -408,12 +481,12 @@ __attribute__((section(".lwtail"))) void lw_apnea_step(void *module)
 #define RELIEF_FLOOR    4.0f            /* the pressure is never taken below this by the relief */
 /* level 3, measured on a prisma 20A (97.9 h of APAP with softPAP 3; pressure sampled at 5 Hz) */
 #define BOOST           (1.0f * HPA)    /* inspiratory increase, the same at every pressure */
-#define BOOST_RATE      (0.05f * HPA)   /* its rise per pass (reaches the level within 0.2 to 0.4 s) */
-#define BOOST_HOLD      80              /* passes from the start of inspiration until the pressure starts down */
-#define INSP_FALL       269             /* passes the fall from the raised pressure to the expiratory low would take */
+#define BOOST_RATE      (0.05f * HPA)   /* its largest change per pass (reaches the level within 0.2 to 0.4 s) */
+#define INSP_SHARE      0.3f            /* an inspiration is accepted with a flow above this share of the peak of the last wave
+                                         * of inspiratory flow: the return of the relief pushes air in, and that is not a breath */
 #define CEILING         21.0f           /* cmH2O: the raised pressure never passes the highest pressure of the mode + 1 */
 
-enum { PH_UNKNOWN, PH_INSP, PH_EXP };
+enum { PH_UNKNOWN, PH_INSP, PH_EXP, PH_PAUSE };   /* PH_PAUSE: no flow after an expiration (its length is still learned) */
 
 /* depth of the expiratory drop, P28 firmware: level 1 -1.0 / -1.3 / -1.6 hPa, level 2 -2.0 / -2.5 / -3.0 hPa for a
  * therapy pressure below 8, below 12 and from 12 hPa. Level 3 uses the level 2 depths. */
@@ -441,18 +514,23 @@ static float boost_size(float p)
 	return u > 0.0f ? u : 0.0f;
 }
 
-/* One pass. State in one scratch word:
- *   w1  bits 0-1 phase | 2-10 passes in the phase | 11-19 predicted expiration time | 20-26 time without flow, in
- *       units of 4 passes | 27-30 passes in a row with inspiratory flow | 31 set when the word holds a state of
- *       this routine */
-static float lw_softpap(int level)
+/* One pass. State in two scratch words:
+ *   w1  bits 0-1 phase | 2-10 passes in the phase (in PH_PAUSE: since the expiration began) | 11-19 predicted
+ *       expiration time | 20-26 time without flow, in units of 4 passes | 27-30 passes in a row with inspiratory
+ *       flow | 31 set when the two words hold a state of this routine
+ *   w3  bits 0-12 largest flow of the wave of inspiratory flow in course, 1/64 L/min | 13-25 the same of the last
+ *       wave | 26 the wave in course has lasted INSP_DWELL passes above INSP_FLOW */
+__attribute__((section(".lwpre"))) __attribute__((noinline)) static float lw_softpap(int level)
 {
-	u32 w1 = (u32)IV[IV_W1];
+	u32 w1 = (u32)IV[IV_W1], w3 = FW[FV_W3];
 	u32 phase = w1 & 3, t = (w1 >> 2) & 0x1FF, te = (w1 >> 11) & 0x1FF, noflow = (w1 >> 20) & 0x7F, dwell = (w1 >> 27) & 0xF;
-	float flow = FV[FV_FLOW], p = FV[FV_BASE], target = 0.0f, prev = FV[FV_RELIEF], d;
+	u32 xpk = w3 & 0x1FFF, qlast = (w3 >> 13) & 0x1FFF, xq = (w3 >> 26) & 1;
+	float flow = FV[FV_FLOW], p = FV[FV_BASE], target = 0.0f, prev = FV[FV_RELIEF], d, up = SLEW, dn = SLEW;
+	float q64 = flow * 64.0f;
 
-	if (!(w1 >> 31) || phase > PH_EXP || te < TE_MIN || te > TE_MAX) {
+	if (!(w1 >> 31) || te < TE_MIN || te > TE_MAX) {
 		phase = PH_UNKNOWN; t = 0; te = TE_INITIAL; noflow = 0; dwell = 0;
+		xpk = 0; qlast = 0; xq = 0;
 	}
 	if (t < 0x1FF)
 		t++;
@@ -460,21 +538,35 @@ static float lw_softpap(int level)
 		dwell = 0;
 	else if (dwell < INSP_DWELL)
 		dwell++;
+	if (flow > FLOW_THRESHOLD) {                                  /* the wave of inspiratory flow in course */
+		u32 q = q64 > 8191.0f ? 0x1FFF : (u32)q64;
+
+		if (q > xpk)
+			xpk = q;
+	} else if (flow < -FLOW_THRESHOLD) {                          /* it is over */
+		if (xq)
+			qlast = xpk;
+		xpk = 0; xq = 0;
+	}
+	if (dwell >= INSP_DWELL)
+		xq = 1;
 	if (flow > FLOW_THRESHOLD || flow < -FLOW_THRESHOLD)
 		noflow = 0;
 	else if (((u32)IV[IV_TIME] & 3) == 0 && noflow < 0x7F)
 		noflow++;
-	if (noflow >= NO_FLOW_TIMEOUT) {
-		phase = PH_UNKNOWN;
-	} else if (dwell >= INSP_DWELL && phase != PH_INSP && (phase == PH_UNKNOWN || t >= MIN_PHASE)) {
-		if (phase == PH_EXP) {                                    /* an expiration has ended: learn its length */
+	if (noflow >= NO_FLOW_TIMEOUT && phase != PH_PAUSE) {
+		phase = phase == PH_EXP ? PH_PAUSE : PH_UNKNOWN;
+	} else if (dwell >= INSP_DWELL && q64 > INSP_SHARE * (float)qlast && phase != PH_INSP && (phase != PH_EXP || t >= MIN_PHASE)) {
+		if (phase >= PH_EXP) {                                    /* an expiration has ended: learn its length */
 			int e = (int)te + ((int)t - (int)te) * 3 / 10;
 
 			te = e < TE_MIN ? TE_MIN : e > TE_MAX ? TE_MAX : (u32)e;
 		}
 		phase = PH_INSP; t = 1;
-	} else if (phase != PH_EXP && (phase == PH_UNKNOWN ? flow < -FLOW_THRESHOLD : (flow < EXP_FLOW && t >= MIN_PHASE))) {
-		phase = PH_EXP; t = 1;                    /* from no phase only with real expiratory flow */
+	} else if (phase != PH_EXP && (phase != PH_INSP ? flow < -FLOW_THRESHOLD : (flow < EXP_FLOW && t >= MIN_PHASE))) {
+		if (phase != PH_PAUSE)                    /* after a pause the expiration goes on: its clock is kept */
+			t = 1;
+		phase = PH_EXP;                           /* from no phase only with real expiratory flow */
 	}
 	if (phase == PH_EXP) {
 		float depth = relief_depth(level, p);
@@ -500,28 +592,24 @@ static float lw_softpap(int level)
 		}
 		target = -r;
 	} else if (phase == PH_INSP && level >= 3) {
-		/* up to the raised pressure, held until 0.8 s into the inspiration, then a straight fall towards the
-		 * expiratory low at the rate that would cover the whole way in 2.69 s */
+		/* the increase follows the breath: its size times the flow of the moment over the largest flow of this
+		 * inspiration. No hold time: it rises with the inspiratory flow and goes as the flow goes. */
 		float u = boost_size(p);
 
-		if (t <= BOOST_HOLD) {
-			target = BOOST_RATE * (float)t;
+		if (flow > 0.0f && xpk) {
+			target = u * q64 / (float)xpk;
 			if (target > u)
 				target = u;
-		} else {
-			float depth = relief_depth(level, p);
-
-			target = u - (u + depth) * (float)(t - BOOST_HOLD) / (float)INSP_FALL;
-			if (target < -depth)
-				target = -depth;
 		}
+		up = dn = BOOST_RATE;
 	}
 	d = target - prev;
-	if (d > SLEW)
-		d = SLEW;
-	if (d < -SLEW)
-		d = -SLEW;
+	if (d > up)
+		d = up;
+	if (d < -dn)
+		d = -dn;
 	IV[IV_W1] = (int)(0x80000000u | phase | (t << 2) | (te << 11) | (noflow << 20) | (dwell << 27));
+	FW[FV_W3] = xpk | (qlast << 13) | (xq << 26);
 	return prev + d;
 }
 
@@ -538,12 +626,34 @@ void lw_epr_step(void *module)
 	((u8 *)module)[0x15] = 0;                /* factory EPR state: off */
 	fw_epr_step(module);                     /* its "off" branch: relief term 0 */
 	level = fw_variable_get(VAR_SOFTPAP_LVL) + 1;        /* option 0 is level 1 */
-	if (fw_variable_get(VAR_SOFTPAP) != 0 || level < 1 || level > 3) {
+	if (!lw_softpap_on() || level < 1 || level > 3) {    /* Off, or held off while KPAP is in charge */
 		IV[IV_W1] = 0;
 		return;
 	}
 	FV[FV_RELIEF] = prev;
 	FV[FV_RELIEF] = lw_softpap(level);
+}
+
+/* SD card record, pressure line. The record routine (0x080D06F8) asks for the therapy pressure (float 0x2D) with the
+ * call at 0x080D0726; only that call comes here. In every case but one it is given that same variable. While the
+ * inspiratory increase of softPAP 3 is acting (Mode APAP, softPAP On, level 3, inspiration recognised, relief term
+ * above zero) it is given the pressure of the moment instead: therapy pressure + the increase of this pass. So the
+ * line goes up only while the support is there, by as much as it is there, and is the therapy pressure the rest of
+ * the time (the owner chose this over a line held 1 hPa up). The variable 0x2D itself is not touched: this is what
+ * the card shows, nothing of the therapy reads it. */
+void lw_card_pressure(float **out, int id)
+{
+	u32 w;
+
+	fw_fvar_ptr(out, id);
+	if (IV[IV_RUNMODE] != 2 || !lw_active())
+		return;
+	w = (u32)IV[IV_W1];
+	if ((w >> 31) && (w & 3) == PH_INSP && FV[FV_RELIEF] > 0.0f && lw_softpap_on() &&
+	    fw_variable_get(VAR_SOFTPAP_LVL) == 2) {
+		FV[FV_CARD] = FV[FV_BASE] + FV[FV_RELIEF];
+		*out = &FV[FV_CARD];
+	}
 }
 
 /* Pass routine of the factory expiratory relief (EPR) module as the pointer at 0x080F886C calls it. lw_epr_step runs
@@ -564,7 +674,7 @@ __attribute__((section(".lwtail"))) void lw_epr_record(void *module)
 		return;
 	w = (u32)IV[IV_W1];
 	level = fw_variable_get(VAR_SOFTPAP_LVL) + 1;
-	if ((w >> 31) && (w & 3) != PH_UNKNOWN && level >= 1 && level <= 3 && fw_variable_get(VAR_SOFTPAP) == 0) {
+	if ((w >> 31) && ((w & 3) == PH_INSP || (w & 3) == PH_EXP) && level >= 1 && level <= 3 && lw_softpap_on()) {   /* not in a pause: there the pressure is the therapy pressure */
 		float p = FV[FV_BASE], e = p - relief_depth(level, p);
 
 		if (e < FV[FV_EXP])

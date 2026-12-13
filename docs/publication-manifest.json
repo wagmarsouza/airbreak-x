@@ -1794,44 +1794,51 @@
     },
     {
       "path": "patches/APAP Lowenstein/from_v22h/patch.json",
-      "bytes": 8803,
-      "source_sha256": "5ba3de623ad335eecd55b9dc2645c91c584327af1b8eae9ff35de74f242bea02",
-      "sha256": "5ba3de623ad335eecd55b9dc2645c91c584327af1b8eae9ff35de74f242bea02",
+      "bytes": 9975,
+      "source_sha256": "b2acfc8ce6de6223e48945b7ac1f2f025e13977bae6f9a6a545e89442de30f13",
+      "sha256": "b2acfc8ce6de6223e48945b7ac1f2f025e13977bae6f9a6a545e89442de30f13",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v22h/payload/apaplow.lst",
-      "bytes": 58149,
-      "source_sha256": "4f13f1e6415bb1a3de9cca8b6b8fd3c89afddc036ef4b154f29b2b92a41644f3",
-      "sha256": "4f13f1e6415bb1a3de9cca8b6b8fd3c89afddc036ef4b154f29b2b92a41644f3",
+      "bytes": 64584,
+      "source_sha256": "b909a3fb13f64cdc973ab6d674f77c0f293610858a0b1214fbf320c3de4137c1",
+      "sha256": "b909a3fb13f64cdc973ab6d674f77c0f293610858a0b1214fbf320c3de4137c1",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v22h/payload/apaplow.sym",
-      "bytes": 487,
-      "source_sha256": "fe764ea2e7846bfd1e2d7fbef31d98f3a8b4ae0d7f147e092938f36501d9b5f9",
-      "sha256": "fe764ea2e7846bfd1e2d7fbef31d98f3a8b4ae0d7f147e092938f36501d9b5f9",
+      "bytes": 562,
+      "source_sha256": "1f9b8cb2e0ac391bb720c46715fa5d305724f27c256cd1b259459ebd8351c6e9",
+      "sha256": "1f9b8cb2e0ac391bb720c46715fa5d305724f27c256cd1b259459ebd8351c6e9",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v22h/payload/apaplow_code.bin",
-      "bytes": 2536,
-      "source_sha256": "1c5b7c4fc9e4de27d92627d9a16eebd6ff77647a572529f301375ec0b2c59ee3",
-      "sha256": "1c5b7c4fc9e4de27d92627d9a16eebd6ff77647a572529f301375ec0b2c59ee3",
+      "bytes": 1636,
+      "source_sha256": "3a963d0550e045eb707da13d28a4d48443a3be795b2d068637e8d7f42e66e0ac",
+      "sha256": "3a963d0550e045eb707da13d28a4d48443a3be795b2d068637e8d7f42e66e0ac",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v22h/payload/apaplow_second_area.bin",
       "bytes": 676,
-      "source_sha256": "9fc1707d131e26dc07d6cd0ee549f1d34fa001e63edefe62227865d98683e982",
-      "sha256": "9fc1707d131e26dc07d6cd0ee549f1d34fa001e63edefe62227865d98683e982",
+      "source_sha256": "149aaaee91828bbd3e17c4f5b253bc8c37dbacb6b985159553eaa7bbf9b0f91e",
+      "sha256": "149aaaee91828bbd3e17c4f5b253bc8c37dbacb6b985159553eaa7bbf9b0f91e",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/from_v22h/payload/apaplow_third_area.bin",
+      "bytes": 1228,
+      "source_sha256": "43a0a3680c096bbd393d3e754f658964c8cc00efd5a1b9e717dfe8d2840928f5",
+      "sha256": "43a0a3680c096bbd393d3e754f658964c8cc00efd5a1b9e717dfe8d2840928f5",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v22h/tools/annotations.json",
-      "bytes": 6432,
-      "source_sha256": "a8a5fcce0dee5d49f57a42654164441613bd09a9e4c66db43a0f69d3cebdd064",
-      "sha256": "46b969883c08db28fd676a0d3757e8231ba877fc9acfd9f732c12be67a547366",
+      "bytes": 7451,
+      "source_sha256": "37aa45a1b979d90b2d9e83afcbf1a5bddf3e0f29c2ab88c75bbec79f5e60766c",
+      "sha256": "5ac2621e00e8f7256bca35b4ddfe78f2362ab7d294b73d89d8791cc8fed80fb2",
       "workstation_path_redacted": true
     },
     {
@@ -1843,86 +1850,100 @@
     },
     {
       "path": "patches/APAP Lowenstein/from_v23h/patch.json",
-      "bytes": 8822,
-      "source_sha256": "75ad6a2460d19277867d4f4fcba9e7e7caa237dd068ccac3b47f4c0d2ee03f97",
-      "sha256": "75ad6a2460d19277867d4f4fcba9e7e7caa237dd068ccac3b47f4c0d2ee03f97",
+      "bytes": 9994,
+      "source_sha256": "378d115366e11e97a0d240959745e3f70f176afc20d38a2e197831c6068a487c",
+      "sha256": "378d115366e11e97a0d240959745e3f70f176afc20d38a2e197831c6068a487c",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v23h/payload/apaplow.lst",
-      "bytes": 58159,
-      "source_sha256": "90349fd6dff7e1c40a9dece135deedb3492c849a3cd84b26ffdc16952bfe4430",
-      "sha256": "90349fd6dff7e1c40a9dece135deedb3492c849a3cd84b26ffdc16952bfe4430",
+      "bytes": 69027,
+      "source_sha256": "2011f120d284c065334c453092642d96f0cb771431abc6ad066b124933086d09",
+      "sha256": "2011f120d284c065334c453092642d96f0cb771431abc6ad066b124933086d09",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v23h/payload/apaplow.sym",
-      "bytes": 487,
-      "source_sha256": "b01da6fd7f273092576425a9da984cfee46cbfb89b202e1414be1c000f027984",
-      "sha256": "b01da6fd7f273092576425a9da984cfee46cbfb89b202e1414be1c000f027984",
+      "bytes": 707,
+      "source_sha256": "77b84fb01e5300f5f701ec61fc0245a25c459e050faae5861a44e136753fc572",
+      "sha256": "77b84fb01e5300f5f701ec61fc0245a25c459e050faae5861a44e136753fc572",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v23h/payload/apaplow_code.bin",
-      "bytes": 2536,
-      "source_sha256": "b6e620a4421deb7434b1d5083cea2ba5cfe1a69e5d37a49ff6789ec137f55daa",
-      "sha256": "b6e620a4421deb7434b1d5083cea2ba5cfe1a69e5d37a49ff6789ec137f55daa",
+      "bytes": 1924,
+      "source_sha256": "5e4343e1b341484d90b3a258b41f98f71f37dd20f638f0e5843e3744d289aa08",
+      "sha256": "5e4343e1b341484d90b3a258b41f98f71f37dd20f638f0e5843e3744d289aa08",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v23h/payload/apaplow_second_area.bin",
-      "bytes": 676,
-      "source_sha256": "f14fea104b978f181480a8f83d24d1e95e494031d5549d2712b8f94ddf34217b",
-      "sha256": "f14fea104b978f181480a8f83d24d1e95e494031d5549d2712b8f94ddf34217b",
+      "bytes": 680,
+      "source_sha256": "bb89f5ba35d4149b3d46d300f15af7d4d7c3d73d6dc3e7b8574019d4f85aa45b",
+      "sha256": "bb89f5ba35d4149b3d46d300f15af7d4d7c3d73d6dc3e7b8574019d4f85aa45b",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/from_v23h/payload/apaplow_third_area.bin",
+      "bytes": 1228,
+      "source_sha256": "b8f0c0698556ecd25355eabe6e97eac62b0fc87bab958110817481ea670dd099",
+      "sha256": "b8f0c0698556ecd25355eabe6e97eac62b0fc87bab958110817481ea670dd099",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/from_v23h/tools/annotations.json",
-      "bytes": 6451,
-      "source_sha256": "f79732fd72a666cd93fb67cdbe0f7386319607e2cb0972b7c04b381ad51401e7",
-      "sha256": "f82030737054c859c046d53eb74d120133a5ed8b77c2ec310d3e9522d9c5d75c",
+      "bytes": 7470,
+      "source_sha256": "c9a860fb0ed859e93e097dca492507f26248e6becb469b5d0ba32488d682d294",
+      "sha256": "2e0f8db7a896ec9b313790ca13992a461e2e6960e1eac8cc49b928bb02a97a83",
       "workstation_path_redacted": true
     },
     {
       "path": "patches/APAP Lowenstein/patch.json",
-      "bytes": 8594,
-      "source_sha256": "caa60bbfdb12447637ad6c9a2eb17476bf9316f40e9e75ab74d9c8cda321a128",
-      "sha256": "caa60bbfdb12447637ad6c9a2eb17476bf9316f40e9e75ab74d9c8cda321a128",
+      "bytes": 9766,
+      "source_sha256": "7e0e01d4a8551ec2bf65ac26d76da4c43ca6ba5d329ceff25fa866cf56f1c710",
+      "sha256": "7e0e01d4a8551ec2bf65ac26d76da4c43ca6ba5d329ceff25fa866cf56f1c710",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/payload/apaplow.lst",
-      "bytes": 58148,
-      "source_sha256": "8fd45f299ea77a0b458b7da8d6e5600e6b5e161cc2b4359c46efda3409b873b1",
-      "sha256": "8fd45f299ea77a0b458b7da8d6e5600e6b5e161cc2b4359c46efda3409b873b1",
+      "bytes": 64583,
+      "source_sha256": "332bca251c04932fd965426af8e6002b1b9b3240195fbaa976a20fb6e6ef7a14",
+      "sha256": "332bca251c04932fd965426af8e6002b1b9b3240195fbaa976a20fb6e6ef7a14",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/payload/apaplow.sym",
-      "bytes": 487,
-      "source_sha256": "bd7520419afb1d7e04c7b1d6ff6170b10ae4ad9dc27be985c01ef4c3fc186304",
-      "sha256": "bd7520419afb1d7e04c7b1d6ff6170b10ae4ad9dc27be985c01ef4c3fc186304",
+      "bytes": 562,
+      "source_sha256": "4865077c3aaa290c87c46b60ebf194f1aa31b0ea27aa7d9fc37f553603dd47af",
+      "sha256": "4865077c3aaa290c87c46b60ebf194f1aa31b0ea27aa7d9fc37f553603dd47af",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/payload/apaplow_code.bin",
-      "bytes": 2536,
-      "source_sha256": "1c5b7c4fc9e4de27d92627d9a16eebd6ff77647a572529f301375ec0b2c59ee3",
-      "sha256": "1c5b7c4fc9e4de27d92627d9a16eebd6ff77647a572529f301375ec0b2c59ee3",
+      "bytes": 1636,
+      "source_sha256": "3a963d0550e045eb707da13d28a4d48443a3be795b2d068637e8d7f42e66e0ac",
+      "sha256": "3a963d0550e045eb707da13d28a4d48443a3be795b2d068637e8d7f42e66e0ac",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/payload/apaplow_second_area.bin",
       "bytes": 676,
-      "source_sha256": "48c269e57c71c2fb7553cb1ce0dd82e2a8dd0a7095df2f64c220e2e3f1e4a4d0",
-      "sha256": "48c269e57c71c2fb7553cb1ce0dd82e2a8dd0a7095df2f64c220e2e3f1e4a4d0",
+      "source_sha256": "7c9d531e1f20297d7a372b4ac4bd4162fae3b320c4f585e76d08e85a7588a16f",
+      "sha256": "7c9d531e1f20297d7a372b4ac4bd4162fae3b320c4f585e76d08e85a7588a16f",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/payload/apaplow_third_area.bin",
+      "bytes": 1228,
+      "source_sha256": "43a0a3680c096bbd393d3e754f658964c8cc00efd5a1b9e717dfe8d2840928f5",
+      "sha256": "43a0a3680c096bbd393d3e754f658964c8cc00efd5a1b9e717dfe8d2840928f5",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/README.md",
-      "bytes": 85836,
-      "source_sha256": "420b3b2ba0499454628b8210de9a3e298aa730c32755421ff1630698bf0218a8",
-      "sha256": "420b3b2ba0499454628b8210de9a3e298aa730c32755421ff1630698bf0218a8",
+      "bytes": 94993,
+      "source_sha256": "d2c617b20525a801e0d258899e70763f1b52195d9dc21060a75e45d177ee1f29",
+      "sha256": "d2c617b20525a801e0d258899e70763f1b52195d9dc21060a75e45d177ee1f29",
       "workstation_path_redacted": false
     },
     {
@@ -2088,9 +2109,44 @@
     },
     {
       "path": "patches/APAP Lowenstein/src/apaplow.c",
-      "bytes": 27624,
-      "source_sha256": "c1724eedcb7cb99eb8daec874efd7608baacf03ea8fdc9f5a3bc5e440a73879b",
-      "sha256": "c1724eedcb7cb99eb8daec874efd7608baacf03ea8fdc9f5a3bc5e440a73879b",
+      "bytes": 34512,
+      "source_sha256": "f3ed881c857ce367b44513836d5dd37f336bba3c55dd8797319742bbb9ecddcc",
+      "sha256": "f3ed881c857ce367b44513836d5dd37f336bba3c55dd8797319742bbb9ecddcc",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/src/build/apaplow_0803F9B6.bin",
+      "bytes": 1924,
+      "source_sha256": "5e4343e1b341484d90b3a258b41f98f71f37dd20f638f0e5843e3744d289aa08",
+      "sha256": "5e4343e1b341484d90b3a258b41f98f71f37dd20f638f0e5843e3744d289aa08",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/src/build/apaplow_0803F9B6.elf",
+      "bytes": 12256,
+      "source_sha256": "9322138cedcd14529038308c25cfa85976869ca29eb97c509d085649344e7f0e",
+      "sha256": "9322138cedcd14529038308c25cfa85976869ca29eb97c509d085649344e7f0e",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/src/build/apaplow_0803F9B6.ld",
+      "bytes": 225,
+      "source_sha256": "46cc4a11940e31d11e9d74114f68023d7d98237eb9fe1dffffa3c414bf9f7508",
+      "sha256": "46cc4a11940e31d11e9d74114f68023d7d98237eb9fe1dffffa3c414bf9f7508",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/src/build/apaplow_0803F9B6_pre.bin",
+      "bytes": 1228,
+      "source_sha256": "b8f0c0698556ecd25355eabe6e97eac62b0fc87bab958110817481ea670dd099",
+      "sha256": "b8f0c0698556ecd25355eabe6e97eac62b0fc87bab958110817481ea670dd099",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/src/build/apaplow_0803F9B6_tail.bin",
+      "bytes": 680,
+      "source_sha256": "bb89f5ba35d4149b3d46d300f15af7d4d7c3d73d6dc3e7b8574019d4f85aa45b",
+      "sha256": "bb89f5ba35d4149b3d46d300f15af7d4d7c3d73d6dc3e7b8574019d4f85aa45b",
       "workstation_path_redacted": false
     },
     {
@@ -2123,72 +2179,86 @@
     },
     {
       "path": "patches/APAP Lowenstein/src/build/apaplow_0805FB54.bin",
-      "bytes": 2536,
-      "source_sha256": "1c5b7c4fc9e4de27d92627d9a16eebd6ff77647a572529f301375ec0b2c59ee3",
-      "sha256": "1c5b7c4fc9e4de27d92627d9a16eebd6ff77647a572529f301375ec0b2c59ee3",
+      "bytes": 1636,
+      "source_sha256": "3a963d0550e045eb707da13d28a4d48443a3be795b2d068637e8d7f42e66e0ac",
+      "sha256": "3a963d0550e045eb707da13d28a4d48443a3be795b2d068637e8d7f42e66e0ac",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/src/build/apaplow_0805FB54.elf",
-      "bytes": 8292,
-      "source_sha256": "26b7d3a34943c2332a79d1d6ce9ec572dd19ab0c2a16fa06a4adaa4a3401a987",
-      "sha256": "26b7d3a34943c2332a79d1d6ce9ec572dd19ab0c2a16fa06a4adaa4a3401a987",
+      "bytes": 11732,
+      "source_sha256": "c9e8dcab5adb8f8e64648772c63b4f5c9c93fa74ae407d47fcb9a37c85d1205a",
+      "sha256": "c9e8dcab5adb8f8e64648772c63b4f5c9c93fa74ae407d47fcb9a37c85d1205a",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/src/build/apaplow_0805FB54.ld",
-      "bytes": 186,
-      "source_sha256": "3889f6addca5a1e35d5acaafe8f423f91beae1b9a7c1f1a42c2249b93c3d5090",
-      "sha256": "3889f6addca5a1e35d5acaafe8f423f91beae1b9a7c1f1a42c2249b93c3d5090",
+      "bytes": 225,
+      "source_sha256": "46cc4a11940e31d11e9d74114f68023d7d98237eb9fe1dffffa3c414bf9f7508",
+      "sha256": "46cc4a11940e31d11e9d74114f68023d7d98237eb9fe1dffffa3c414bf9f7508",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/src/build/apaplow_0805FB54_pre.bin",
+      "bytes": 1228,
+      "source_sha256": "43a0a3680c096bbd393d3e754f658964c8cc00efd5a1b9e717dfe8d2840928f5",
+      "sha256": "43a0a3680c096bbd393d3e754f658964c8cc00efd5a1b9e717dfe8d2840928f5",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/src/build/apaplow_0805FB54_tail.bin",
       "bytes": 676,
-      "source_sha256": "9fc1707d131e26dc07d6cd0ee549f1d34fa001e63edefe62227865d98683e982",
-      "sha256": "9fc1707d131e26dc07d6cd0ee549f1d34fa001e63edefe62227865d98683e982",
+      "source_sha256": "149aaaee91828bbd3e17c4f5b253bc8c37dbacb6b985159553eaa7bbf9b0f91e",
+      "sha256": "149aaaee91828bbd3e17c4f5b253bc8c37dbacb6b985159553eaa7bbf9b0f91e",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/src/build/apaplow_080FF228.bin",
-      "bytes": 2536,
-      "source_sha256": "1c5b7c4fc9e4de27d92627d9a16eebd6ff77647a572529f301375ec0b2c59ee3",
-      "sha256": "1c5b7c4fc9e4de27d92627d9a16eebd6ff77647a572529f301375ec0b2c59ee3",
+      "bytes": 1636,
+      "source_sha256": "3a963d0550e045eb707da13d28a4d48443a3be795b2d068637e8d7f42e66e0ac",
+      "sha256": "3a963d0550e045eb707da13d28a4d48443a3be795b2d068637e8d7f42e66e0ac",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/src/build/apaplow_080FF228.elf",
-      "bytes": 8292,
-      "source_sha256": "b54bcf0c6d11882e948d674ba6bb87e55fdcdc3e00607daa7f1844ce0b602247",
-      "sha256": "b54bcf0c6d11882e948d674ba6bb87e55fdcdc3e00607daa7f1844ce0b602247",
+      "bytes": 11732,
+      "source_sha256": "3ea1cb267ee2d88652dc36089ad42f631c4ce104e039b818588591ff96ec610e",
+      "sha256": "3ea1cb267ee2d88652dc36089ad42f631c4ce104e039b818588591ff96ec610e",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/src/build/apaplow_080FF228.ld",
-      "bytes": 186,
-      "source_sha256": "3889f6addca5a1e35d5acaafe8f423f91beae1b9a7c1f1a42c2249b93c3d5090",
-      "sha256": "3889f6addca5a1e35d5acaafe8f423f91beae1b9a7c1f1a42c2249b93c3d5090",
+      "bytes": 225,
+      "source_sha256": "46cc4a11940e31d11e9d74114f68023d7d98237eb9fe1dffffa3c414bf9f7508",
+      "sha256": "46cc4a11940e31d11e9d74114f68023d7d98237eb9fe1dffffa3c414bf9f7508",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP Lowenstein/src/build/apaplow_080FF228_pre.bin",
+      "bytes": 1228,
+      "source_sha256": "43a0a3680c096bbd393d3e754f658964c8cc00efd5a1b9e717dfe8d2840928f5",
+      "sha256": "43a0a3680c096bbd393d3e754f658964c8cc00efd5a1b9e717dfe8d2840928f5",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/src/build/apaplow_080FF228_tail.bin",
       "bytes": 676,
-      "source_sha256": "48c269e57c71c2fb7553cb1ce0dd82e2a8dd0a7095df2f64c220e2e3f1e4a4d0",
-      "sha256": "48c269e57c71c2fb7553cb1ce0dd82e2a8dd0a7095df2f64c220e2e3f1e4a4d0",
+      "source_sha256": "7c9d531e1f20297d7a372b4ac4bd4162fae3b320c4f585e76d08e85a7588a16f",
+      "sha256": "7c9d531e1f20297d7a372b4ac4bd4162fae3b320c4f585e76d08e85a7588a16f",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/src/build_payload.py",
-      "bytes": 5849,
-      "source_sha256": "26a4dd240a92c03535a58e082ed80123471776494bb3fcb27419214855eea8cc",
-      "sha256": "26a4dd240a92c03535a58e082ed80123471776494bb3fcb27419214855eea8cc",
+      "bytes": 7272,
+      "source_sha256": "fb71a185d7c460970a62769ba1b1a3fb09fc8b0d03cc7ec5459ce0568a4b6165",
+      "sha256": "fb71a185d7c460970a62769ba1b1a3fb09fc8b0d03cc7ec5459ce0568a4b6165",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP Lowenstein/tools/annotations.json",
-      "bytes": 6217,
-      "source_sha256": "93e3f985ba6f4e8cc4ecbe08b461ff62173cbd86fd01913b34e39434e8304a79",
-      "sha256": "7b86ad40de74dce1042c9e850a8bd171e803b5e7b6cb7fb051194e053a68ee26",
+      "bytes": 7236,
+      "source_sha256": "bb36889d7b4df2447e10258b61a28746249de61f948a49db63ca013f5bf584e9",
+      "sha256": "e0969afbfbe9e217248758ccb4eacca2d91399bc433634152e5e082a714c9546",
       "workstation_path_redacted": true
     },
     {
@@ -2200,9 +2270,9 @@
     },
     {
       "path": "patches/APAP Lowenstein/tools/check_stack.py",
-      "bytes": 6195,
-      "source_sha256": "fdf7286e6cb06276606db081de5ef82d2e58b787cd4fd02b486801e73cab98bc",
-      "sha256": "fdf7286e6cb06276606db081de5ef82d2e58b787cd4fd02b486801e73cab98bc",
+      "bytes": 6152,
+      "source_sha256": "1e59a2b06db159285733e0257a3adfc57b3b0ee5cd2a1bdafa18f0ed0d627cb1",
+      "sha256": "1e59a2b06db159285733e0257a3adfc57b3b0ee5cd2a1bdafa18f0ed0d627cb1",
       "workstation_path_redacted": false
     },
     {
@@ -2214,9 +2284,9 @@
     },
     {
       "path": "patches/APAP Lowenstein/tools/unit_test_apaplow.py",
-      "bytes": 23010,
-      "source_sha256": "919eaed35ec659b088abea77aa13fb044f8ed4bd8071b01c904d99f841b9eb64",
-      "sha256": "919eaed35ec659b088abea77aa13fb044f8ed4bd8071b01c904d99f841b9eb64",
+      "bytes": 25252,
+      "source_sha256": "123d5c9149bdc9745a6262dc23978c1f96e4506f76966a68afd07c2eff5d948e",
+      "sha256": "123d5c9149bdc9745a6262dc23978c1f96e4506f76966a68afd07c2eff5d948e",
       "workstation_path_redacted": false
     },
     {

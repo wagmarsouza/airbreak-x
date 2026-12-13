@@ -13,7 +13,7 @@ one behind that, down to the stock image) among every patch.json found in the pa
      that airbreak-plus lists for firmware 0401, or in the ranges reserved for this project's packages
      (airbreak-plus_code_caves_0401.diff);
   3. the injected code only replaces erased flash (0xFF) of the input image;
-  4. the three hook instructions branch into the injected code (the four method-table pointers are checked by
+  4. the four hook instructions branch into the injected code (the four method-table pointers are checked by
      src/build_payload.py);
   5. sites that a package of the chain also wrote are listed (they are expected: descriptor bytes that the base
      package cleared when it reclaimed the three variables, the Mask call that the base, Learn Targets, Roof
@@ -94,14 +94,14 @@ def main():
                 for a, e, what in FORBIDDEN:
                     if ma < e and a < me: bad.append('%s at 0x%08X lies in %s' % (mr['id'], ma, what))
             for ma, me, mr, new in mine:
-                if mr['id'] in ('payload_code', 'payload_second_area', 'texts'):
+                if mr['kind'] == 'payload' or mr['id'] == 'texts':
                     old = mod.region_bytes(p, mr, 'old', model)
                     if set(old) != {0xFF}: bad.append('%s does not replace erased flash only' % mr['id'])
             code = [(ma, me) for ma, me, mr, _ in mine if mr['id'] == 'payload_code'][0]
             for ma, me, mr, new in mine:
                 if mr['kind'] == 'hook':
                     t = bl_target(new, ma)
-                    if t is None or not any(a <= t < e for a, e, r, _ in mine if r['id'] in ('payload_code', 'payload_second_area')): bad.append('%s does not branch into the injected code' % mr['id'])
+                    if t is None or not any(a <= t < e for a, e, r, _ in mine if r['kind'] == 'payload'): bad.append('%s does not branch into the injected code' % mr['id'])
             for s in sorted(set(shared)): print('    shared site  ' + s)
             for b in bad: print('    PROBLEM      ' + b)
             print('    injected code 0x%08X-0x%08X; %d regions; %s' % (code[0], code[1] - 1, len(mine), 'OK' if not bad else 'FAILED'))

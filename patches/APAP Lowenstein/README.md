@@ -1,5 +1,122 @@
 # APAP Löwenstein (Löwenstein pressure response and softPAP in Mode APAP) for SX567-0401 ASV
 
+## Revision 2026-12-12: softPAP 3 follows the breath, the SD card pressure line, softPAP against KPAP
+
+This revision replaces the builds of 2026-11-22. `patch.json`, `payload/`, `src/` and `tools/` of the three variants
+are those of this revision. The pressure law (the step tables and the rules of the revisions below) is unchanged.
+
+### What changed
+
+1. **The inspiratory increase of softPAP 3 follows the inspiratory flow (2026-11-29).** On the prisma the increase
+   of level 3 is held 0.8 s and then falls, whatever the breath does. Here it is a support of the breath: it comes
+   with the inspiration and leaves with it (with a long inspiration of 3.2 s the increase is still there at 1.6 s
+   and at 2.2 s, where the earlier build was already falling from 0.8 s on). Size (1 hPa), the depths of the
+   expiratory relief of the three levels and everything else of softPAP mirror the prisma as before. The raised
+   pressure never passes 21 cmH2O. `lw_softpap` grew and moved to a third block of factory-erased flash,
+   `0x08023000`–`0x080234CB`.
+2. **The pressure line of the SD card goes up only while that increase acts (2026-11-29).** The card record routine
+   (`0x080D06F8`) asks for the address of the therapy pressure (float variable 0x2D) with the call at `0x080D0726`;
+   that call now goes to `lw_card_pressure`, which gives the same variable in every case but one: in Mode APAP, with
+   softPAP On at level 3, while inspiration is recognised and the relief term is above zero, it gives the pressure
+   of the moment (therapy pressure + the increase of this pass). Variable 0x2D itself is not touched and nothing of
+   the therapy reads the value given to the card. The expiratory line (float variable 0x91) is, as since
+   2026-11-22, the lowest pressure softPAP reaches in a breath, and the therapy pressure during a pause.
+3. **softPAP and KPAP never act together in Mode APAP, and the last setting wins (2026-12-08).** softPAP 3 raises
+   the pressure in inspiration and KPAP lowers it in the same inspiration, and each reads the flow the other
+   causes. On an image that has the KairosPAP package, once KPAP is offered in Mode APAP (the *APAP F&P* package
+   does that; until then nothing of this acts):
+   * storing **KPAP On** puts **softPAP** at Off: the softPAP row shows Off as soon as the list is refreshed and the
+     softPAP Level row hides;
+   * storing **softPAP On** puts **KPAP** at Off;
+   * if both are found On without either row having been stored, KPAP stays, softPAP goes to Off the next time the
+     Settings list is shown, and until then softPAP gives nothing.
+   No row is locked. "KPAP is offered in Mode APAP" is read from the Mode mask of the KPAP row's record in the menu
+   registry. Only the variant `from_v23h` carries this rule (its input has the KairosPAP package): there the softPAP
+   row gets a copy of the factory method table `0x080F2BB0` with the entries 12 (refresh) and 29 (store) replaced.
+
+### Input images, and what this patch needs from airbreak-plus
+
+No variant can be applied to a factory image; `apply_patch.py` refuses any input whose SHA-1 is not the expected
+one. From a factory image the shortest path is:
+
+| Step | SHA-1 |
+|---|---|
+| factory SX567-0401 image, ASV line (not distributed here) | `a348127fe65613e53b9f88a719a8a60c1ba4767d` |
+| + package *Base iVAPS+AutoEPAP* (ASV model) | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |
+| + this patch, variant `.` | `ab50faab25952420a207082d8a317325155accf2` |
+
+The base image is the output of **airbreak-plus**
+([m-kozlowski/airbreak-plus](https://github.com/m-kozlowski/airbreak-plus), MIT licence), which builds on
+**Airbreak** ([osresearch/airbreak](https://github.com/osresearch/airbreak)); the *Base iVAPS+AutoEPAP* package
+repackages that output as a byte-exact patch and lists the option set that produces it. What this patch uses of it:
+
+| From airbreak-plus | Used here for |
+|---|---|
+| `patch-custom-settings`: the custom-menu registry (records of 8 bytes from `0x0806377E`) | three new records show the rows APAP, softPAP and softPAP Level only in Mode APAP |
+| `patch-custom-settings`: the reclaimed Reminder option variables | the three settings are stored in RPO (`0x0239`), RPH (`0x023A`) and RPW (`0x023B`) |
+| `patch-custom-settings`: the hook at the Mask call of the Settings list (`0x08062414`) | the APAP row is appended there and the routine that was there is then called |
+| the Mode entry "APAP" of the base image (Mode setting 2, a copy of AutoSet) | the mode this patch gives its own behaviour to |
+
+Note that airbreak-plus has since assigned RPO, RPH and RPW to features of its own (Custom VAuto and the ASV backup
+rate control): this patch and those features cannot be on the same image. A factory image patched with a smaller
+airbreak-plus option set was not tried. All the other routines called are factory code of SX567-0401.
+
+### Changes to the image in this revision
+
+26 regions in each variant: 4129 bytes in `.` and `from_v22h/`, 4421 in `from_v23h/`. New since 2026-11-22: the third
+code block and the hook in the card record routine.
+
+| Address | Bytes | Region | Before | After |
+|---|---|---|---|---|
+| `0x08023000` | 1228 | `payload_third_area` | erased flash | `payload/apaplow_third_area.bin` (**new**) |
+| `0x0803BA00` | 676 (680 in `from_v23h`) | `payload_second_area` | erased flash | `payload/apaplow_second_area.bin` |
+| `0x0803E000` | 1636 (1924 in `from_v23h`) | `payload_code` | erased flash | `payload/apaplow_code.bin` |
+| `0x080D0726` | 4 | `hook_card_pressure` | `d0f780f8` = `bl 0x080A082A` | `bl lw_card_pressure` (**new**) |
+| `0x080F886C` | 4 | `step_epr` | the factory routine, or `kp_epr_step` of KairosPAP | `81ba0308` = `lw_epr_record` |
+
+The other 21 regions (descriptors, visibility table, strings, list capacity, the three menu hooks, registry
+records, three method pointers) are those of section 6, with the bytes of this build in `patch.json`.
+
+| Variant | Input → output | Output SHA-1 |
+|---|---|---|
+| `.` | base → base + APAP Löwenstein | `ab50faab25952420a207082d8a317325155accf2` |
+| `from_v22h/` | v22h `08131c45…` → **v24** | `0b60ea0639f913ac2293a45c5c46959a08b36d78` |
+| `from_v23h/` | v23h `7f4367e6…` → **v25** | `38799a16e40b6aba6e1b0ef055af209bd3c292f0` |
+
+(v23h changed because the KairosPAP package before it was revised; v22h did not.)
+
+### What was run on this revision
+
+* `apply_patch.py`: apply and revert give the output and the input image of each variant, byte for byte.
+* `src/build_payload.py`: the three blocks of each variant rebuilt from `src/apaplow.c` equal the stored ones; the
+  four hook instructions and the four method pointers equal `patch.json`.
+* `tools/check_stack.py`: no injected byte shared with any package of the chain behind each variant.
+* `tools/unit_test_apaplow.py` (Unicorn) on the three output images: ALL OK.
+* softPAP 3 end to end, in Unicorn with the factory EPR routine and the factory final-pressure routine running, on
+  the images that follow this one in the author's chain: at 7, 10, 13 and 16 hPa the command is the therapy pressure
+  + 1 hPa in inspiration, minus the depth of the level at the start of expiration, and the therapy pressure at its
+  end; with a lung in the loop at three breathing patterns the increase is there during 71 to 76 % of the time the
+  patient draws air and one inspiration is seen per breath. 15 of 15 checks.
+* The SD card lines, same conditions: 18 of 18 checks (expiratory line at the lowest pressure of the breath while
+  breathing and at the therapy pressure in a pause; pressure line up only while the increase of level 3 acts, never
+  above 21 cmH2O).
+* The rule of point 3, same conditions: with KPAP On, softPAP On (levels 1, 2, 3) and softPAP Off give the same
+  command, relief term and card line on every pass; with KPAP Off softPAP acts as in the previous build on every
+  pass; the row routines store what the rule says and nothing else. On v25 itself (KPAP not yet offered in Mode
+  APAP) the test shows that nothing changes: 88 of 88 checks.
+* In the emulator, without a window, on an image of the author's own build that carries every later package (and
+  one step that is not part of this collection): in Mode APAP, softPAP On shows the softPAP Level row; storing KPAP
+  On puts softPAP at Off and hides that row; storing softPAP On again puts KPAP at Off.
+* The scripts of the last four points use the test harness of another package and are not part of this folder.
+  `tools/check_readme.py` does not pass on this file: it also checks the byte listings written for earlier builds.
+
+Not tested: any device. Nothing here shows what pressure a device delivers. The behaviour is a reconstruction from
+a Löwenstein firmware file and from recordings of one prisma 20A; it is not the proprietary algorithm.
+
+> **State of this document.** Everything below this section was written for the builds of 2026-11-22 and earlier.
+> Where it gives the SHA-1 of an output image, checksums, region counts, sizes or byte listings of the payload, or
+> describes the inspiratory increase of level 3 as held for a fixed time, this section is the one that holds.
+
 ## Revision 2026-11-22 c: three more rules of the dYn law, read from the device's decisions
 
 The law of revision b was scored decision by decision against the card of a prisma 20A, with the model's pressure put
