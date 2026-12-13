@@ -183,13 +183,13 @@
     "path": "patches/KairosPAP/from_v22",
     "model": "ASV",
     "input_sha1": "015b8e5a80c3a0e7ad6dbeb5b661b22e91696df6",
-    "output_sha1": "eefebdda0e549adcedc3691aad44a44a00af5623"
+    "output_sha1": "a45a982f00099a54f56c83e67814659e9f183fde"
   },
   {
     "path": "patches/KairosPAP",
     "model": "ASV",
     "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
-    "output_sha1": "49ddd7492a9a90330909c8b817c5e5519d5b1f91"
+    "output_sha1": "0e6d4604fa093dc1a6ccec96d03accf5cc7de69c"
   },
   {
     "path": "patches/Learn Targets",

@@ -1,7 +1,7 @@
 {
  "format": "s10-patch-1",
  "name": "KPAP comfort layer for SX567-0401 ASV (airbreak-plus base image)",
- "description": "Adds the setting 'KPAP' (Off / On) to the clinical Settings list, shown only in the modes CPAP and AutoSet, right before Mask, and the comfort layer it switches: with KPAP On in those two modes the final pressure command is lowered within each breath (two drops during inspiration, given back before the end of expiration), following the reference model of the KPAP study package; the therapy pressure itself (the CPAP setting, the AutoSet algorithm) is not changed. With KPAP Off, or in any other mode, the pressure command is the factory one. Default Off. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the ASV base image produced by the Base iVAPS+AutoEPAP patch.",
+ "description": "Adds the setting 'KPAP' (Off / On) to the clinical Settings list, shown only in the modes CPAP and AutoSet, right before Mask, and the comfort layer it switches: with KPAP On in those two modes the final pressure command is lowered within each breath (two drops during inspiration, given back before the end of expiration), following the reference model of the KPAP study package; the therapy pressure itself (the CPAP setting, the AutoSet algorithm) is not changed. With KPAP Off, or in any other mode, the pressure command is the factory one. Default Off. Since 2026-11-29 the shape of the relief follows the flow and the volume of the breath in course, with no clock. KPAP and the factory EPR never act together and the last setting wins: storing KPAP On puts EPR at Off, storing EPR On puts KPAP at Off. While KPAP follows the breathing the expiratory pressure line of the SD card record is the lowest pressure of the breath. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the ASV base image produced by the Base iVAPS+AutoEPAP patch.",
  "base_address": "0x08000000",
  "image_size": 1048576,
  "crc_blocks": [
@@ -23,7 +23,7 @@
    "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
    "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
    "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-KPAP.bin",
-   "output_sha1": "49ddd7492a9a90330909c8b817c5e5519d5b1f91"
+   "output_sha1": "0e6d4604fa093dc1a6ccec96d03accf5cc7de69c"
   }
  },
  "regions": [
@@ -55,9 +55,23 @@
    "new": "7bff030876ff030871ff03086cff030867ff030862ff03085dff0308"
   },
   {
+   "id": "comfort_rule_code",
+   "address": "0x08022C00",
+   "length": 576,
+   "kind": "payload",
+   "title": "Injected code and tables (kpap.c): the rule \"one comfort layer at a time, the last setting wins\" between KPAP and the factory EPR - kp_in_charge, the two routines of the EPR row, kp_hook_epr, and copies of three factory method tables (EPR row edited in place, EPR row with a page, its option set) with the entries named in the README replaced; in factory-erased flash of the configuration block",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/kpap_comfort_rule.bin",
+    "sha1": "f7e9bf991a12114e646db41a57f0ce0fe93e043f"
+   }
+  },
+  {
    "id": "card_record_code",
    "address": "0x0803BD00",
-   "length": 132,
+   "length": 176,
    "kind": "payload",
    "title": "Injected code (kpap.c): kp_epr_step, which lowers the expiratory pressure the SD card records while KPAP gives relief; in factory-erased flash of the configuration block",
    "old": {
@@ -65,13 +79,13 @@
    },
    "new": {
     "file": "payload/kpap_card_record.bin",
-    "sha1": "007168b330066b2764dc331996ac3815463bc2b4"
+    "sha1": "db6b6aaaddb1797ab134f26f4f0209af9c23d01f"
    }
   },
   {
    "id": "payload_code",
    "address": "0x0803F400",
-   "length": 1692,
+   "length": 1512,
    "kind": "payload",
    "title": "Injected code (kpap.c): kp_pressure_final, kp_menu_hook and their helpers, in factory-erased flash of the configuration block",
    "old": {
@@ -79,7 +93,7 @@
    },
    "new": {
     "file": "payload/kpap_code.bin",
-    "sha1": "05549605e265830c448271c4aeaa2098b5f854e8"
+    "sha1": "b5bcbae44c7cafc2a69b18405f3a2cc8e3cebeb1"
    }
   },
   {
@@ -109,7 +123,16 @@
    "kind": "hook",
    "title": "Clinical Settings list: the call that appends the Mask item, bl airbreak's therapy-section hook -> bl kp_menu_hook",
    "old": "9cf008ff",
-   "new": "ddf728fb"
+   "new": "ddf7cffa"
+  },
+  {
+   "id": "hook_epr_row",
+   "address": "0x0806256E",
+   "length": 4,
+   "kind": "hook",
+   "title": "Clinical Settings list: the call that creates the EPR row, bl 0x08065D54 -> bl kp_hook_epr (which calls it first)",
+   "old": "03f0f1fb",
+   "new": "c0f79dfb"
   },
   {
    "id": "menu_registry_record",
@@ -138,7 +161,7 @@
    "kind": "data",
    "title": "Method table of the final-pressure module: entry 0x080BC993 (pressure_limit_max_difference) -> kp_pressure_final",
    "old": "93c90b08",
-   "new": "3df40308"
+   "new": "33f40308"
   }
  ]
 }

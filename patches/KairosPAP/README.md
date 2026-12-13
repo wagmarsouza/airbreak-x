@@ -1,5 +1,149 @@
 # KPAP comfort layer (KairosPAP-style) for SX567-0401 ASV
 
+## Revision 2026-12-12: no clock, the SD card line, and KPAP against EPR
+
+This revision replaces the build of 2026-11-22. `patch.json`, `payload/`, `src/` and `tools/` of both variants are
+those of this revision. Three things changed in the function, and the input images are now stated in full.
+
+### What changed
+
+1. **The shape of the relief follows the breath, with no clock (2026-11-29).** The study model times every piece
+   (ramps in seconds, an expiration time predicted from the breaths before). In closed loop, on a lung model, the
+   return of the pressure at the end of expiration was taken by the layer for a new inspiration, and the layer
+   cycled by itself (up to 11 "inspirations" counted for one real breath). The sizes of the two drops are unchanged
+   (6 → 1 + 0, 7 → 1 + 1, 8 → 2 + 1, 9 → 2 + 2, 10 and above → 2 + 3 cmH2O, never more than min(5, pressure − 5),
+   none at 5 cmH2O and below). What times them is now the breath in course:
+   * inspiration is recognised when 17.5 ml have been breathed in without interruption; the first drop is complete
+     at 60 ml; the second starts once the flow has fallen to 85 % of its peak and is complete 100 ml later;
+   * expiration is recognised at 15 ml out, after at least 50 ml in; the relief is held until 60 % of the inspired
+     volume has been breathed out and is given back, linearly with the volume, until 95 %;
+   * the only limit "per pass" is how far the command may move from one pass of 10 ms to the next (0.66 cmH2O).
+   Sections 3.3, 6.2, 6.3 and 6.4 below describe the timed model of the earlier builds and no longer describe the
+   code; `src/kpap.c` (`kp_step`) is the reference.
+2. **The expiratory line of the SD card is continuous (2026-12-05).** The card samples the expiratory pressure
+   (float variable 0x91) every 2 s. From 2026-11-29 the routine lowered it only on the passes with relief above
+   zero, so consecutive samples fell now in inspiration, now in expiration, and the line drawn was a sawtooth.
+   `kp_epr_step` now lowers it on every pass while KPAP is following the breathing (a phase of the breath known,
+   the state not older than 0.5 s), by the largest relief KPAP gives at that pressure. Nothing reads that variable
+   to control pressure.
+3. **KPAP and the factory EPR never act together, and the last setting wins (2026-12-08).** Until this revision the
+   two reliefs were simply added (seen on an SD card: with EPR 3 and KPAP On the mask pressure never reached the
+   therapy pressure). Now, in a Mode in which the KPAP row is offered:
+   * storing **KPAP On** puts the **EPR** setting at Off: the EPR row shows Off as soon as the list is refreshed,
+     and the EPR Type / EPR Level rows hide as they do whenever EPR is Off;
+   * storing **EPR On** puts the **KPAP** setting at Off;
+   * if both are found On without either row having been stored (a device that was already set so), KPAP stays and
+     EPR goes to Off the next time the Settings list is shown; until then the factory EPR is kept idle on every
+     pass, so the two do not add up from the first therapy on.
+   No row is locked. "KPAP is offered" is read from the Mode mask of this patch's own record in the menu registry,
+   so a later package that brings KPAP to more Modes extends the rule without touching this code.
+
+### Input images, and what this patch needs from airbreak-plus
+
+Neither variant can be applied to a factory image, and `apply_patch.py` refuses any input whose SHA-1 is not the
+one below. The path from a factory image is:
+
+| Step | Image | SHA-1 |
+|---|---|---|
+| factory SX567-0401 image, ASV line (not distributed here) | `S10-ASV-SX567-0401_All.bin` | `a348127fe65613e53b9f88a719a8a60c1ba4767d` |
+| + package *Base iVAPS+AutoEPAP* (ASV model) | the base image | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |
+| + this patch, variant `.` | base + KPAP | `0e6d4604fa093dc1a6ccec96d03accf5cc7de69c` |
+
+The base image is not the work of this collection. It is the output of **airbreak-plus**
+([m-kozlowski/airbreak-plus](https://github.com/m-kozlowski/airbreak-plus), MIT licence), which builds on
+**Airbreak** ([osresearch/airbreak](https://github.com/osresearch/airbreak)); the *Base iVAPS+AutoEPAP* package
+only repackages that output as a byte-exact patch and lists, in its section 4, the airbreak-plus option set that
+produces it. What this patch uses of it:
+
+| From airbreak-plus | Used here for |
+|---|---|
+| `patch-custom-settings`: the custom-menu registry (records of 8 bytes from `0x0806377E`) | one new record makes the KPAP row visible per Mode; the same record is read by the rule of point 3 |
+| `patch-custom-settings`: the reclaimed Reminder option variables | the setting is stored in RXM (id `0x023D`), which that patch had freed |
+| `patch-custom-settings`: the hook at the Mask call of the Settings list (`0x08062414` → `0x080FF228`) | the KPAP row is appended there and the airbreak-plus hook is then called, unchanged |
+
+Nothing of the iVAPS, AutoEPAP or ASV range patches of the base is called by the KPAP code. Only the base image
+itself was used as input: a factory image patched with a smaller airbreak-plus option set was not tried.
+All the other routines called are factory code of SX567-0401 (addresses from airbreak's `s10_0401_stubs.S` and
+from this project's own reading of the image).
+
+### Changes to the image in this revision
+
+13 regions, 2355 bytes in each variant. New since 2026-11-22: the third code block and the second hook.
+
+| Address | Bytes | Region | Before | After |
+|---|---|---|---|---|
+| `0x0800894A` | 1 | `var_name_string` | `de` | `7d` |
+| `0x08008954` | 2 | `var_option_strings` | `de00` | `3e01` |
+| `0x08020994` | 28 | `string_125_pointers` | 7 pointers to the factory texts | 7 pointers to the new text (differs per variant) |
+| `0x08022C00` | 576 | `comfort_rule_code` | erased flash | `payload/kpap_comfort_rule.bin` (**new**) |
+| `0x0803BD00` | 176 | `card_record_code` | erased flash | `payload/kpap_card_record.bin` (was 132 bytes) |
+| `0x0803F400` | 1512 | `payload_code` | erased flash | `payload/kpap_code.bin` (was 1692 bytes) |
+| `0x0803FF5D` (`.`) / `0x0803FD5A` (`from_v22`) | 35 | `texts` | erased flash | "KPAP" in the seven languages |
+| `0x08061FBA` | 1 | `list_capacity` | 79 (`.`) / 80 (`from_v22`) | one more |
+| `0x08062414` | 4 | `hook_mask_item` | `9cf008ff` (`.`) / `fdf79efb` (`from_v22`) | `ddf7cffa` = `bl kp_menu_hook` |
+| `0x0806256E` | 4 | `hook_epr_row` | `03f0f1fb` = `bl 0x08065D54` | `c0f79dfb` = `bl kp_hook_epr` (**new**) |
+| `0x080637C6` (`.`) / `0x080637CE` (`from_v22`) | 8 | `menu_registry_record` | erased flash | `7f003d0203000000` |
+| `0x080F886C` | 4 | `epr_step_pointer` | `81c00b08` | `01bd0308` |
+| `0x080F93D0` | 4 | `pressure_final_pointer` | `93c90b08` | `33f40308` |
+
+The new block at `0x08022C00`–`0x08022E3F` (factory-erased flash of the configuration block, free in every image of
+this collection) holds:
+
+* `kp_in_charge` (`0x08022C00`): KPAP On and the Mode in use in the mask of this patch's registry record;
+* the routines of the EPR row: entry 12 (refresh; stores EPR = Off while KPAP is in charge), the store routine of a
+  row edited in place (entry 29) and of a row with a page (entry 3 of its option set), both followed by "EPR stored
+  On while KPAP is in charge → KPAP = Off";
+* `kp_hook_epr` (`0x08022CAC`), on the call at `0x0806256E` that creates the EPR row (the only place in the image
+  that creates a row for variable `0x0232`): the row is created by the factory routine as before and then gets,
+  according to its class, one of the tables below;
+* copies of three factory method tables with only the entries named replaced: row edited in place (`0x080F2BB0`,
+  entries 12 and 29), row with a page (`0x080F370C`, entry 12), option set (`0x080F5674`, entry 3). No factory
+  routine and no factory table is modified.
+
+`kp_epr_step` (`0x0803BD00`) also sets byte `0x15` of the factory EPR module to 0 before calling the factory pass
+routine while KPAP is in charge: that byte is the module's state (0 off, 1 acting, 2 leaving), and with 0 the
+factory routine takes its own "off" branch (relief term 0, expiratory pressure = therapy pressure).
+
+Output images and checksums (configuration block / application block):
+
+| Variant | Output SHA-1 | Checksums |
+|---|---|---|
+| `.` | `0e6d4604fa093dc1a6ccec96d03accf5cc7de69c` | `d691` / `9213` |
+| `from_v22/` (v23) | `a45a982f00099a54f56c83e67814659e9f183fde` | `75dd` / `ad92` |
+
+### What was run on this revision
+
+* `apply_patch.py`: apply and revert give the output and the input image of each variant, byte for byte.
+* `src/build_payload.py`: the three blocks rebuilt from `src/kpap.c` equal the stored ones (the 78 table words that
+  hold factory entries are listed, not compared); hook instructions and method pointers equal `patch.json`.
+* `tools/check_stack.py`: no injected byte shared with any package of the chain behind each variant.
+* `tools/unit_test_kpap.py` (Unicorn, the factory final-pressure routine running), on base → base + KPAP and on
+  v22 → v23: ALL PASSED. It includes the closed loop with a lung model at four breathing patterns and four
+  pressures (one inspiration seen per real breath everywhere) and, as a control, the build of 2026-11-22 in the same
+  loop (up to 11 inspirations seen per breath).
+* The rule of point 3, in Unicorn with the factory EPR routine running (prepared by the factory routine
+  `0x080BC370`) and the factory final-pressure routine running: with KPAP On, EPR On and EPR Off give the same
+  command, the same relief term and the same SD card line on every one of 3200 passes; with KPAP Off, EPR acts as
+  in the previous build on every pass; the row routines store what the rule says and nothing else, in every case
+  tried (Modes with and without KPAP, both classes of row). 71 of 71 checks on v23. On base + KPAP 69 of 71: the
+  two that differ compare the relief of KPAP itself with the build of 2026-11-22, whose shape was the timed one.
+  As a control, in the build of 2026-12-05 the same test shows the two reliefs adding up (lowest command 6.28
+  against 9.28 cmH2O at 14 hPa).
+* In the emulator, without a window, on an image of the author's own build that carries every later package of
+  this collection (and one step that is not part of it): in Mode AutoSet, EPR On shows the EPR Type row; storing
+  KPAP On puts EPR at Off and hides that row; storing EPR On again puts KPAP at Off. The base + KPAP image and v23
+  themselves were not run in the emulator in this revision.
+* The scripts of the last two points use the test harness of another package and are not part of this folder.
+* `tools/check_readme.py` does not pass on this file: it also checks the byte listings of the sections written for
+  the earlier builds.
+
+Not tested: any device. Nothing here shows what pressure a device delivers, and the comfort layer remains a
+reconstruction of a study, not a validated algorithm.
+
+> **State of this document.** Everything below this section was written for earlier builds (2026-11-15 and
+> 2026-11-22). Where it gives the SHA-1 of an output image, checksums, region counts, sizes, byte listings of the
+> payload, or the timing of the relief, this section is the one that holds.
+
 ## Revision 2026-11-22: the relief on the SD card
 
 With KPAP On the detail file of the SD card showed the same value on its two pressure lines (`Press.2s` and
@@ -57,8 +201,8 @@ There are two variants of the same patch, for two input images (ASV line only):
 
 | Folder | Input → output | SHA-1 in → out |
 |---|---|---|
-| `.` | base → base + KPAP (`…-0401-KPAP.bin`) | `60d7846b…` → `97156f16f2e6d3fb3ff5fe5dd2424253ff73ad0f` |
-| `from_v22/` | v22 → **v23** (`…_v23_…_RampAuto_AutoLight_KPAP.bin`) | `015b8e5a…` → `4d0d1802ecee87ac7452ece66496593e47d8c703` |
+| `.` | base → base + KPAP (`…-0401-KPAP.bin`) | `60d7846b…` → `0e6d4604fa093dc1a6ccec96d03accf5cc7de69c` |
+| `from_v22/` | v22 → **v23** (`…_v23_…_RampAuto_AutoLight_KPAP.bin`) | `015b8e5a…` → `a45a982f00099a54f56c83e67814659e9f183fde` |
 
 The base image is the ASV output of the *Base iVAPS+AutoEPAP* package. The v22 image is the output
 of the *Auto Light* package (`from_v21/`). This file describes the base variant; section 11 lists

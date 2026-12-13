@@ -3621,86 +3621,100 @@
     },
     {
       "path": "patches/KairosPAP/from_v22/patch.json",
-      "bytes": 4930,
-      "source_sha256": "2a766ac98f1e62cbfac89623f5d4d493201dddcd725725c44f7af4d9c40c25fc",
-      "sha256": "2a766ac98f1e62cbfac89623f5d4d493201dddcd725725c44f7af4d9c40c25fc",
+      "bytes": 6242,
+      "source_sha256": "e4cadac88ff9295feac6b86ccd299d080de2c96874bbbdf4ca9ee5a9cfb0d1c4",
+      "sha256": "e4cadac88ff9295feac6b86ccd299d080de2c96874bbbdf4ca9ee5a9cfb0d1c4",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/from_v22/payload/kpap.lst",
-      "bytes": 33501,
-      "source_sha256": "dfcf945ea235b48ddfb608081f6bfb39ba100494636ad470eaa3d58861afcc7c",
-      "sha256": "dfcf945ea235b48ddfb608081f6bfb39ba100494636ad470eaa3d58861afcc7c",
+      "bytes": 36813,
+      "source_sha256": "fe960d2ee93f3ccfc832344b509ac4d156940810fcb653ce44a3fc33ac0af599",
+      "sha256": "fe960d2ee93f3ccfc832344b509ac4d156940810fcb653ce44a3fc33ac0af599",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/from_v22/payload/kpap.sym",
-      "bytes": 137,
-      "source_sha256": "6f9b24c76d5f0c3ff0510ec4fda414328749a39853c3b3e25d33ba29fe56b6d2",
-      "sha256": "6f9b24c76d5f0c3ff0510ec4fda414328749a39853c3b3e25d33ba29fe56b6d2",
+      "bytes": 407,
+      "source_sha256": "d7d834b2e7e12ff8ca110678bc58d2edebdf5b1af21b2191e86439f8dae20981",
+      "sha256": "d7d834b2e7e12ff8ca110678bc58d2edebdf5b1af21b2191e86439f8dae20981",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/from_v22/payload/kpap_card_record.bin",
-      "bytes": 132,
-      "source_sha256": "2463392bd2d6e47ffeb006081860fb742f0e57a747a3bced1f32f0843d3e239b",
-      "sha256": "2463392bd2d6e47ffeb006081860fb742f0e57a747a3bced1f32f0843d3e239b",
+      "bytes": 176,
+      "source_sha256": "19041b38d88cc425a4156964bcc47c0ee57cf2d5904fff3fbac4b0aaf85e08dc",
+      "sha256": "19041b38d88cc425a4156964bcc47c0ee57cf2d5904fff3fbac4b0aaf85e08dc",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/from_v22/payload/kpap_code.bin",
-      "bytes": 1692,
-      "source_sha256": "9a554570e3e13b3e4eefc342fd54c0347ee40c15f590350d49018bac26e9e92a",
-      "sha256": "9a554570e3e13b3e4eefc342fd54c0347ee40c15f590350d49018bac26e9e92a",
+      "bytes": 1512,
+      "source_sha256": "48b4df40068d5a459459fd19198d7668e5946c84d2bbab1d8bffb202cee14e46",
+      "sha256": "48b4df40068d5a459459fd19198d7668e5946c84d2bbab1d8bffb202cee14e46",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/KairosPAP/from_v22/payload/kpap_comfort_rule.bin",
+      "bytes": 576,
+      "source_sha256": "86625b6c8cd48c245d3dfc5361b44674265acebb8add50d6e63db1703fb71ab7",
+      "sha256": "86625b6c8cd48c245d3dfc5361b44674265acebb8add50d6e63db1703fb71ab7",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/from_v22/tools/annotations.json",
-      "bytes": 3925,
-      "source_sha256": "b582d9f34819311f5b7b69812424205690584879d31ca49b7d8d6a0837387edc",
-      "sha256": "f59216f4796affd5495dd3114c2931276de7e7fb82149fbfb6702edfa7406b10",
+      "bytes": 5084,
+      "source_sha256": "606bbc45fb987bf0deaef763de6cd7ea281b1631c790611ed243132b56536085",
+      "sha256": "9dd0f9c5377faf1c575cf89626d0179696d21359b2ceb224fe63708a63db8c13",
       "workstation_path_redacted": true
     },
     {
       "path": "patches/KairosPAP/patch.json",
-      "bytes": 4712,
-      "source_sha256": "b90a338f1551e5d29fd130269a1b0a7d1113980876f0d70ef28500753bda64b0",
-      "sha256": "b90a338f1551e5d29fd130269a1b0a7d1113980876f0d70ef28500753bda64b0",
+      "bytes": 6024,
+      "source_sha256": "2eb0c15f421855ce650719a62ff6546a2f124ff36229b5f3277408cf518015ad",
+      "sha256": "2eb0c15f421855ce650719a62ff6546a2f124ff36229b5f3277408cf518015ad",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/payload/kpap.lst",
-      "bytes": 33511,
-      "source_sha256": "b83edbeb321f6f8d7ad7fb12f6becad35e308e2761d4beae2894f8b314acea6b",
-      "sha256": "b83edbeb321f6f8d7ad7fb12f6becad35e308e2761d4beae2894f8b314acea6b",
+      "bytes": 36823,
+      "source_sha256": "1604076380a18e5d4be7aef3d7b44d2e605db79b02a713848c9e3fa07fb7946c",
+      "sha256": "1604076380a18e5d4be7aef3d7b44d2e605db79b02a713848c9e3fa07fb7946c",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/payload/kpap.sym",
-      "bytes": 137,
-      "source_sha256": "51ba2fcc6f376bc4c50a78ee2a08b8b56c1c96cfe0e82be37ac5c3b36a5682d6",
-      "sha256": "51ba2fcc6f376bc4c50a78ee2a08b8b56c1c96cfe0e82be37ac5c3b36a5682d6",
+      "bytes": 407,
+      "source_sha256": "d4a799cb9adef3b032ca19d71b8e39a7973140dc72274df4589630571c76892f",
+      "sha256": "d4a799cb9adef3b032ca19d71b8e39a7973140dc72274df4589630571c76892f",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/payload/kpap_card_record.bin",
-      "bytes": 132,
-      "source_sha256": "2463392bd2d6e47ffeb006081860fb742f0e57a747a3bced1f32f0843d3e239b",
-      "sha256": "2463392bd2d6e47ffeb006081860fb742f0e57a747a3bced1f32f0843d3e239b",
+      "bytes": 176,
+      "source_sha256": "19041b38d88cc425a4156964bcc47c0ee57cf2d5904fff3fbac4b0aaf85e08dc",
+      "sha256": "19041b38d88cc425a4156964bcc47c0ee57cf2d5904fff3fbac4b0aaf85e08dc",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/payload/kpap_code.bin",
-      "bytes": 1692,
-      "source_sha256": "0cbd01c39c1673656d44a9f24edd7520cf08b6eea974fa64d86a15328ac67c7e",
-      "sha256": "0cbd01c39c1673656d44a9f24edd7520cf08b6eea974fa64d86a15328ac67c7e",
+      "bytes": 1512,
+      "source_sha256": "25582ce04ade0e37615edb633df863bcf434f6914c8b58a04f1861dcf8519281",
+      "sha256": "25582ce04ade0e37615edb633df863bcf434f6914c8b58a04f1861dcf8519281",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/KairosPAP/payload/kpap_comfort_rule.bin",
+      "bytes": 576,
+      "source_sha256": "983ad80dbbd98f78202a1ab15dff3387dc06a40d6a8b61ce6883877f16d1ad5b",
+      "sha256": "983ad80dbbd98f78202a1ab15dff3387dc06a40d6a8b61ce6883877f16d1ad5b",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/README.md",
-      "bytes": 36951,
-      "source_sha256": "37e3579003f36a3d4072bfcc0b34b6263bbf1c050b0cad6f72b6ca31436bf775",
-      "sha256": "37e3579003f36a3d4072bfcc0b34b6263bbf1c050b0cad6f72b6ca31436bf775",
+      "bytes": 48192,
+      "source_sha256": "f62caf4f30096ea842da0896ffed6ba2ffe3cb2bfe356a057e7c2f0883055f5c",
+      "sha256": "f62caf4f30096ea842da0896ffed6ba2ffe3cb2bfe356a057e7c2f0883055f5c",
       "workstation_path_redacted": false
     },
     {
@@ -3838,79 +3852,93 @@
     },
     {
       "path": "patches/KairosPAP/src/build/kpap_0805FB54.bin",
-      "bytes": 1692,
-      "source_sha256": "9a554570e3e13b3e4eefc342fd54c0347ee40c15f590350d49018bac26e9e92a",
-      "sha256": "9a554570e3e13b3e4eefc342fd54c0347ee40c15f590350d49018bac26e9e92a",
+      "bytes": 1512,
+      "source_sha256": "48b4df40068d5a459459fd19198d7668e5946c84d2bbab1d8bffb202cee14e46",
+      "sha256": "48b4df40068d5a459459fd19198d7668e5946c84d2bbab1d8bffb202cee14e46",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/build/kpap_0805FB54.elf",
-      "bytes": 7680,
-      "source_sha256": "18a8fe12cd2228fb437170b47e2e2d71d60669c73b91ec3a0be2684321ee8292",
-      "sha256": "18a8fe12cd2228fb437170b47e2e2d71d60669c73b91ec3a0be2684321ee8292",
+      "bytes": 12100,
+      "source_sha256": "ca46c8832326f1265211fbb89c72133a4bb04bac86414c9a2e72afbfbc813964",
+      "sha256": "ca46c8832326f1265211fbb89c72133a4bb04bac86414c9a2e72afbfbc813964",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/build/kpap_0805FB54.ld",
-      "bytes": 163,
-      "source_sha256": "c504d9bb54c454a2c9105f2172d6ff256f4462676fa6ae25a2adc078764e21bb",
-      "sha256": "c504d9bb54c454a2c9105f2172d6ff256f4462676fa6ae25a2adc078764e21bb",
+      "bytes": 216,
+      "source_sha256": "f2b42e625c1a5c7b33d7107f07cf8bb9f93a1dce820aff5a19d828f8a166af53",
+      "sha256": "f2b42e625c1a5c7b33d7107f07cf8bb9f93a1dce820aff5a19d828f8a166af53",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/KairosPAP/src/build/kpap_0805FB54_menu.bin",
+      "bytes": 576,
+      "source_sha256": "5233f515d66de94007043c9705502573998fd1cee360c3f0a825ace38bd75b1b",
+      "sha256": "5233f515d66de94007043c9705502573998fd1cee360c3f0a825ace38bd75b1b",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/build/kpap_0805FB54_tail.bin",
-      "bytes": 132,
-      "source_sha256": "2463392bd2d6e47ffeb006081860fb742f0e57a747a3bced1f32f0843d3e239b",
-      "sha256": "2463392bd2d6e47ffeb006081860fb742f0e57a747a3bced1f32f0843d3e239b",
+      "bytes": 176,
+      "source_sha256": "19041b38d88cc425a4156964bcc47c0ee57cf2d5904fff3fbac4b0aaf85e08dc",
+      "sha256": "19041b38d88cc425a4156964bcc47c0ee57cf2d5904fff3fbac4b0aaf85e08dc",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/build/kpap_080FF228.bin",
-      "bytes": 1692,
-      "source_sha256": "0cbd01c39c1673656d44a9f24edd7520cf08b6eea974fa64d86a15328ac67c7e",
-      "sha256": "0cbd01c39c1673656d44a9f24edd7520cf08b6eea974fa64d86a15328ac67c7e",
+      "bytes": 1512,
+      "source_sha256": "25582ce04ade0e37615edb633df863bcf434f6914c8b58a04f1861dcf8519281",
+      "sha256": "25582ce04ade0e37615edb633df863bcf434f6914c8b58a04f1861dcf8519281",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/build/kpap_080FF228.elf",
-      "bytes": 7680,
-      "source_sha256": "058c9d849bf103dda82ad71561246899dc0f2b7d7825c409e637ad16c317e0d4",
-      "sha256": "058c9d849bf103dda82ad71561246899dc0f2b7d7825c409e637ad16c317e0d4",
+      "bytes": 12100,
+      "source_sha256": "b58786cff5ac0a2082d8314bbc98e4eba32cac2d89cf26ab41cce2c346542e8b",
+      "sha256": "b58786cff5ac0a2082d8314bbc98e4eba32cac2d89cf26ab41cce2c346542e8b",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/build/kpap_080FF228.ld",
-      "bytes": 163,
-      "source_sha256": "c504d9bb54c454a2c9105f2172d6ff256f4462676fa6ae25a2adc078764e21bb",
-      "sha256": "c504d9bb54c454a2c9105f2172d6ff256f4462676fa6ae25a2adc078764e21bb",
+      "bytes": 216,
+      "source_sha256": "f2b42e625c1a5c7b33d7107f07cf8bb9f93a1dce820aff5a19d828f8a166af53",
+      "sha256": "f2b42e625c1a5c7b33d7107f07cf8bb9f93a1dce820aff5a19d828f8a166af53",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/KairosPAP/src/build/kpap_080FF228_menu.bin",
+      "bytes": 576,
+      "source_sha256": "0bd5fbff90d70578f41e3ae53d03ea43a0fcc91f7cd28c275bb3f97886969c97",
+      "sha256": "0bd5fbff90d70578f41e3ae53d03ea43a0fcc91f7cd28c275bb3f97886969c97",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/build/kpap_080FF228_tail.bin",
-      "bytes": 132,
-      "source_sha256": "2463392bd2d6e47ffeb006081860fb742f0e57a747a3bced1f32f0843d3e239b",
-      "sha256": "2463392bd2d6e47ffeb006081860fb742f0e57a747a3bced1f32f0843d3e239b",
+      "bytes": 176,
+      "source_sha256": "19041b38d88cc425a4156964bcc47c0ee57cf2d5904fff3fbac4b0aaf85e08dc",
+      "sha256": "19041b38d88cc425a4156964bcc47c0ee57cf2d5904fff3fbac4b0aaf85e08dc",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/build_payload.py",
-      "bytes": 5870,
-      "source_sha256": "9c498d500b51a72c93a12c391b91b6e6a09b980b36ce110e085391d104f82283",
-      "sha256": "9c498d500b51a72c93a12c391b91b6e6a09b980b36ce110e085391d104f82283",
+      "bytes": 8451,
+      "source_sha256": "63932418ebab8b13eb3f8ad5258bf10a62970e1cfe8132f05860fb1223cca0cc",
+      "sha256": "63932418ebab8b13eb3f8ad5258bf10a62970e1cfe8132f05860fb1223cca0cc",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/src/kpap.c",
-      "bytes": 13228,
-      "source_sha256": "b839e93740058484339424e6a8fb7daa0836b5b4ec282a4220bb6145d89bb75f",
-      "sha256": "b839e93740058484339424e6a8fb7daa0836b5b4ec282a4220bb6145d89bb75f",
+      "bytes": 20209,
+      "source_sha256": "1a16fcd67046eb01e766c82159944341727d18eec49f8e1b755e3edfae144380",
+      "sha256": "1a16fcd67046eb01e766c82159944341727d18eec49f8e1b755e3edfae144380",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/KairosPAP/tools/annotations.json",
-      "bytes": 3701,
-      "source_sha256": "8b684ace82514d69a43d8194360c47aabe3774741b7d5731fcdb37f6bd03d9d2",
-      "sha256": "552d17be3b8b50a07e5ad7823022b14cb1a5fa69f592087707f0f2c8e7439758",
+      "bytes": 4860,
+      "source_sha256": "988d6d83b56f867f13e38aa5ea3e7ada18cca89abed3aa80142e746b4690277c",
+      "sha256": "2ef17ace634327f94b12a477f1bfe7ceef16aed987d5329a8b79afbfba18ed4d",
       "workstation_path_redacted": true
     },
     {
@@ -3922,9 +3950,9 @@
     },
     {
       "path": "patches/KairosPAP/tools/check_stack.py",
-      "bytes": 6008,
-      "source_sha256": "e8da3fb5fba7ee323a79d904d6ef931380324308feefb8dff844cdac41ba8b5d",
-      "sha256": "e8da3fb5fba7ee323a79d904d6ef931380324308feefb8dff844cdac41ba8b5d",
+      "bytes": 6110,
+      "source_sha256": "8c0b2fb3f5dbca0e62630579e8229965fed70b8ac057e3920f56d616c951c82b",
+      "sha256": "8c0b2fb3f5dbca0e62630579e8229965fed70b8ac057e3920f56d616c951c82b",
       "workstation_path_redacted": false
     },
     {
@@ -3957,9 +3985,9 @@
     },
     {
       "path": "patches/KairosPAP/tools/unit_test_kpap.py",
-      "bytes": 12200,
-      "source_sha256": "a25606a8ae73fe0434dc596313ce3db4a7fe2b127c51cfd1d78f66be47fc1541",
-      "sha256": "a25606a8ae73fe0434dc596313ce3db4a7fe2b127c51cfd1d78f66be47fc1541",
+      "bytes": 18205,
+      "source_sha256": "74dd52e4b4ed1683e8a959f816bb3bed6048f8f3fc36cafa14a3036d9591b2d1",
+      "sha256": "74dd52e4b4ed1683e8a959f816bb3bed6048f8f3fc36cafa14a3036d9591b2d1",
       "workstation_path_redacted": false
     },
     {

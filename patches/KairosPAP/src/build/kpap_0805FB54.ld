@@ -1,1 +1,1 @@
-SECTIONS { . = 0x0803F400; .text : { *(.text*) *(.rodata*) *(.data*) } . = 0x0803BD00; .kptail : { *(.kptail*) } /DISCARD/ : { *(.ARM.*) *(.comment) *(.note*) } }
+SECTIONS { . = 0x0803F400; .text : { *(.text*) *(.rodata*) *(.data*) } . = 0x0803BD00; .kptail : { *(.kptail*) } . = 0x08022C00; .kpmenu : { *(.kpmenu) *(.kpmenud) } /DISCARD/ : { *(.ARM.*) *(.comment) *(.note*) } }

@@ -34,8 +34,8 @@ Generated from packaged `patch.json` files. Each row is one transformation, not 
 | [patches/Full iVAPS+AutoEPAP](../patches/Full%20iVAPS%2BAutoEPAP/patch.json) | ForHer | `9b102de94cf89526c13b378a76b1572d61f1d0f7` | `7d1261b40196cbfda373687267a78cfae97406db` |
 | [patches/HFT/from_v27](../patches/HFT/from_v27/patch.json) | ASV | `20c7dbaf5345af4e0c9835489508cb6cb6d19987` | `348b494187a66c66932bf8c52ec941d58fc4befd` |
 | [patches/HFT](../patches/HFT/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `787b282103d1f5ecb3bed87bfb730fd5f473855d` |
-| [patches/KairosPAP/from_v22](../patches/KairosPAP/from_v22/patch.json) | ASV | `015b8e5a80c3a0e7ad6dbeb5b661b22e91696df6` | `eefebdda0e549adcedc3691aad44a44a00af5623` |
-| [patches/KairosPAP](../patches/KairosPAP/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `49ddd7492a9a90330909c8b817c5e5519d5b1f91` |
+| [patches/KairosPAP/from_v22](../patches/KairosPAP/from_v22/patch.json) | ASV | `015b8e5a80c3a0e7ad6dbeb5b661b22e91696df6` | `a45a982f00099a54f56c83e67814659e9f183fde` |
+| [patches/KairosPAP](../patches/KairosPAP/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `0e6d4604fa093dc1a6ccec96d03accf5cc7de69c` |
 | [patches/Learn Targets](../patches/Learn%20Targets/patch.json) | ASV | `d219d3672f55cd3adb11b3bc166d2a9705339a8f` | `644a5f0333fd639e8288bdcc4399e7d3c86e010b` |
 | [patches/Learn Targets](../patches/Learn%20Targets/patch.json) | ForHer | `7d1261b40196cbfda373687267a78cfae97406db` | `6e888e6633360b8c2b4aa6f7dbccc58aa3dbd3a5` |
 | [patches/PCV/from_v25](../patches/PCV/from_v25/patch.json) | ASV | `56f53fb6f8bd3ff663922389d32f5cf2f983f113` | `f0d75233acd7d6611d4553d1f400f58fd327ba1f` |
