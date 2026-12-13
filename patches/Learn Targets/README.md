@@ -1,5 +1,10 @@
 # Learn Targets for the AirCurve 10 SX567-0401 iVAPS menu
 
+> **One patch for the whole block.** This patch needs the menu of the *Full iVAPS+AutoEPAP* package and is meant to go
+> with it. The folder [`../Full iVAPS+AutoEPAP/with_learn_targets/`](../Full%20iVAPS%2BAutoEPAP/with_learn_targets/README.md)
+> holds the two put together as a single patch, from the base image straight to the image with the menu, the block,
+> the live preview and Learn Targets; its output is byte for byte the one of the two patches applied in sequence.
+
 This patch adds the **Learn Targets** function to the iVAPS settings menu of the two modified
 SX567-0401 firmware images of this project (the *ASV* image and the *AutoSet For Her* image), the way
 the function exists on the SX584 firmwares 0202 / 0204 / 0205:

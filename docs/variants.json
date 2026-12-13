@@ -168,6 +168,18 @@
     "output_sha1": "7d1261b40196cbfda373687267a78cfae97406db"
   },
   {
+    "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets",
+    "model": "ASV",
+    "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
+    "output_sha1": "644a5f0333fd639e8288bdcc4399e7d3c86e010b"
+  },
+  {
+    "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets",
+    "model": "ForHer",
+    "input_sha1": "9b102de94cf89526c13b378a76b1572d61f1d0f7",
+    "output_sha1": "6e888e6633360b8c2b4aa6f7dbccc58aa3dbd3a5"
+  },
+  {
     "path": "patches/HFT/from_v27",
     "model": "ASV",
     "input_sha1": "737f78435a1dd2b5c766b8b111d2efc03999698a",

@@ -1,9 +1,9 @@
 {
   "scope": "offline apply/revert, expected region bytes, image hashes and block CRCs; no emulation or hardware",
   "stock_sha1": "a348127fe65613e53b9f88a719a8a60c1ba4767d",
-  "total_transitions": 56,
+  "total_transitions": 58,
   "summary": {
-    "passed": 55,
+    "passed": 57,
     "failed": 0,
     "not_tested": 1
   },
@@ -48,6 +48,20 @@
       "model": "ForHer",
       "input_sha1": "9b102de94cf89526c13b378a76b1572d61f1d0f7",
       "output_sha1": "7d1261b40196cbfda373687267a78cfae97406db",
+      "status": "passed"
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets",
+      "model": "ASV",
+      "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
+      "output_sha1": "644a5f0333fd639e8288bdcc4399e7d3c86e010b",
+      "status": "passed"
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets",
+      "model": "ForHer",
+      "input_sha1": "9b102de94cf89526c13b378a76b1572d61f1d0f7",
+      "output_sha1": "6e888e6633360b8c2b4aa6f7dbccc58aa3dbd3a5",
       "status": "passed"
     },
     {

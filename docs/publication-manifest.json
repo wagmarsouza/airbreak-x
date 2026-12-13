@@ -3271,9 +3271,9 @@
     },
     {
       "path": "patches/Full iVAPS+AutoEPAP/README.md",
-      "bytes": 42211,
-      "source_sha256": "c4ff93b8613d6130927d7289011e5d730c83ac9652c7a4ce63b98283faa49509",
-      "sha256": "c4ff93b8613d6130927d7289011e5d730c83ac9652c7a4ce63b98283faa49509",
+      "bytes": 42630,
+      "source_sha256": "760c06e5df5432700a95bf32ce4f69efb850fe224c177a3ce8c871d61d09eed1",
+      "sha256": "760c06e5df5432700a95bf32ce4f69efb850fe224c177a3ce8c871d61d09eed1",
       "workstation_path_redacted": false
     },
     {
@@ -3411,9 +3411,9 @@
     },
     {
       "path": "patches/Full iVAPS+AutoEPAP/tools/README.template.md",
-      "bytes": 27909,
-      "source_sha256": "3280c8f9fef46e8ceb022078bdb33691e41727bb0eb8a2e849c3fda706ec05f8",
-      "sha256": "3280c8f9fef46e8ceb022078bdb33691e41727bb0eb8a2e849c3fda706ec05f8",
+      "bytes": 28328,
+      "source_sha256": "9eea660763435298ea07dc1ddab2bdf4396a61a475bc6e090e29225bc40e6f34",
+      "sha256": "9eea660763435298ea07dc1ddab2bdf4396a61a475bc6e090e29225bc40e6f34",
       "workstation_path_redacted": false
     },
     {
@@ -3421,6 +3421,104 @@
       "bytes": 15404,
       "source_sha256": "5da7b5727cdd68e3f096dca88fe84d846bc51fea36fca32de7cd5a88e24a54fb",
       "sha256": "5da7b5727cdd68e3f096dca88fe84d846bc51fea36fca32de7cd5a88e24a54fb",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/apply_patch.py",
+      "bytes": 8604,
+      "source_sha256": "d48f4198a84e501affbd1067151e491ea8c41af652ef0f80f9e6397c4d4c4b9a",
+      "sha256": "d48f4198a84e501affbd1067151e491ea8c41af652ef0f80f9e6397c4d4c4b9a",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/patch.json",
+      "bytes": 11742,
+      "source_sha256": "e4fd9004124a8625227e86c170ca5b7c8ddbae6b08850763061dc7145a1ccb31",
+      "sha256": "e4fd9004124a8625227e86c170ca5b7c8ddbae6b08850763061dc7145a1ccb31",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/block_selection.bin",
+      "bytes": 260,
+      "source_sha256": "27be5cd32567120804fc8373e5b71d9d99711be382461614e0832f160b004e7a",
+      "sha256": "27be5cd32567120804fc8373e5b71d9d99711be382461614e0832f160b004e7a",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/copy_mv.bin",
+      "bytes": 126,
+      "source_sha256": "be08f823985e4b8ee78ed733d6defea2cf55af213aa0eb340badb7e949a12924",
+      "sha256": "be08f823985e4b8ee78ed733d6defea2cf55af213aa0eb340badb7e949a12924",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/copy_vt.bin",
+      "bytes": 140,
+      "source_sha256": "604c97e75c889d82a2063d4991b90b35afb7ca33040890e70097446e745d529a",
+      "sha256": "604c97e75c889d82a2063d4991b90b35afb7ca33040890e70097446e745d529a",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/copy_vtkg.bin",
+      "bytes": 276,
+      "source_sha256": "3323b42ca0f7ae82655706172fb2afaf887ff09e1871e5e81013b6f5b22b0d4e",
+      "sha256": "3323b42ca0f7ae82655706172fb2afaf887ff09e1871e5e81013b6f5b22b0d4e",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/divider_bottom_gate.bin",
+      "bytes": 42,
+      "source_sha256": "357b7b99dabca5af2882e3942ae0a534850c860c5e5f9f2419d2297db93d9180",
+      "sha256": "357b7b99dabca5af2882e3942ae0a534850c860c5e5f9f2419d2297db93d9180",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/divider_top_gate.bin",
+      "bytes": 16,
+      "source_sha256": "7da35ada8bc70b735892ef95e189d41e6c9dd736f0b5e7cc779c02fe9e0903ac",
+      "sha256": "7da35ada8bc70b735892ef95e189d41e6c9dd736f0b5e7cc779c02fe9e0903ac",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/height_section5_stub.bin",
+      "bytes": 6,
+      "source_sha256": "741ef7148a0601a8c24a262d5da05602433a55306fce4292fa78de099a4f838c",
+      "sha256": "741ef7148a0601a8c24a262d5da05602433a55306fce4292fa78de099a4f838c",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/live_preview.bin",
+      "bytes": 316,
+      "source_sha256": "8dac7c26ed8466d513290960b583763ce1eb0d9b764bf8dc4da5ae81f7ef707a",
+      "sha256": "8dac7c26ed8466d513290960b583763ce1eb0d9b764bf8dc4da5ae81f7ef707a",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/payload/lt_pages.bin",
+      "bytes": 1616,
+      "source_sha256": "fd949bef536c64bb3c2e62298f9f69cbf5f9d6a34c77954d2b2e0c8010d1f8a6",
+      "sha256": "fd949bef536c64bb3c2e62298f9f69cbf5f9d6a34c77954d2b2e0c8010d1f8a6",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/README.md",
+      "bytes": 10346,
+      "source_sha256": "761b64daebd8f01799958182ae2914c9a7a099aab27a61dc8e6a017ef84a2818",
+      "sha256": "761b64daebd8f01799958182ae2914c9a7a099aab27a61dc8e6a017ef84a2818",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/tools/annotations.json",
+      "bytes": 9262,
+      "source_sha256": "50443426f9c5ea4586c3b13fd3510846734f678d462d4127951f96db70ee00ed",
+      "sha256": "5f0b9a7add925deeaa78cb08394799e7371a76ebe55d62667c43f35a6e35b63e",
+      "workstation_path_redacted": true
+    },
+    {
+      "path": "patches/Full iVAPS+AutoEPAP/with_learn_targets/tools/parts.json",
+      "bytes": 1217,
+      "source_sha256": "663e1a5a83162d930434f672f5d06508670d0f3be5f1f5374a4b5227b858ce56",
+      "sha256": "663e1a5a83162d930434f672f5d06508670d0f3be5f1f5374a4b5227b858ce56",
       "workstation_path_redacted": false
     },
     {
@@ -4125,9 +4223,9 @@
     },
     {
       "path": "patches/Learn Targets/README.md",
-      "bytes": 33179,
-      "source_sha256": "d38fdb7d7fca3097b1028173b4decdc4cf36407430e95ffee4f828591d8a9053",
-      "sha256": "d38fdb7d7fca3097b1028173b4decdc4cf36407430e95ffee4f828591d8a9053",
+      "bytes": 33655,
+      "source_sha256": "9873af173e10068cc799f6206fc78acb9aff6e8495dfd4aefcd7ccff206f07c3",
+      "sha256": "9873af173e10068cc799f6206fc78acb9aff6e8495dfd4aefcd7ccff206f07c3",
       "workstation_path_redacted": false
     },
     {

@@ -6,6 +6,11 @@
 > that, is the decision and the responsibility of the device owner. Everything described below was
 > exercised in a firmware emulator only; none of it has been run on hardware.
 
+> **One patch for the whole block.** The folder [`with_learn_targets/`](with_learn_targets/README.md) holds this patch
+> and the *Learn Targets* patch put together as a single patch, from the base image straight to the image with the
+> menu, the block, the live preview and Learn Targets. Its output is byte for byte the one of the two patches applied
+> in sequence. Use it unless the two steps are wanted separately.
+
 ## 1. What this patch is
 
 The patch takes one of two already-modified firmware images (the "base images") and produces the

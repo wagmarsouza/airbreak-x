@@ -4,10 +4,10 @@ Publication checks performed on 2026-12-06 and repeated on 2026-12-12, after the
 
 | Check | Result | Scope |
 |---|---|---|
-| Publication inventory / SHA-256 | 896 / 896 package files passed | Included files match the publication manifest; source hashes also retained. |
+| Publication inventory / SHA-256 | 910 / 910 package files passed | Included files match the publication manifest; source hashes also retained. |
 | Syntax and structure | Passed | Packaged Python syntax, JSON parsing, patch-region bounds and referenced payload sizes. |
-| Patch catalogue | 41 manifests, 56 model-specific transitions | Exact hashes indexed; not 56 independent features. |
-| Offline reconstruction and reversal | 55 / 56 passed; 0 failed; 1 not tested | Expected old/new bytes, output SHA-1, block CRCs and byte-exact restoration of each reachable input. |
+| Patch catalogue | 42 manifests, 58 model-specific transitions | Exact hashes indexed; not 58 independent features. |
+| Offline reconstruction and reversal | 57 / 58 passed; 0 failed; 1 not tested | Expected old/new bytes, output SHA-1, block CRCs and byte-exact restoration of each reachable input. |
 | Base/menu/Learn Targets coexistence | Passed | Scope of the existing checker only, including its Roof side-package overlap analysis. Not a whole-catalogue runtime test. |
 
 The one untested transition is the **archived `Sd_Relief` ASV package**, input SHA-1 `9baeb30874b9b67d806dba351792f78234f6a83d`. That historical input is not reachable from the supplied stock image through the packaged transitions. The package is preserved as superseded history, not reported as tested.

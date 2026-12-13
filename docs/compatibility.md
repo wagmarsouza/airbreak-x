@@ -32,6 +32,8 @@ Generated from packaged `patch.json` files. Each row is one transformation, not 
 | [patches/Col Pallete](../patches/Col%20Pallete/patch.json) | ForHer | `9b102de94cf89526c13b378a76b1572d61f1d0f7` | `dc07717f507b439f2fc1f593153a511f2d75ac01` |
 | [patches/Full iVAPS+AutoEPAP](../patches/Full%20iVAPS%2BAutoEPAP/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `d219d3672f55cd3adb11b3bc166d2a9705339a8f` |
 | [patches/Full iVAPS+AutoEPAP](../patches/Full%20iVAPS%2BAutoEPAP/patch.json) | ForHer | `9b102de94cf89526c13b378a76b1572d61f1d0f7` | `7d1261b40196cbfda373687267a78cfae97406db` |
+| [patches/Full iVAPS+AutoEPAP/with_learn_targets](../patches/Full%20iVAPS%2BAutoEPAP/with_learn_targets/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `644a5f0333fd639e8288bdcc4399e7d3c86e010b` |
+| [patches/Full iVAPS+AutoEPAP/with_learn_targets](../patches/Full%20iVAPS%2BAutoEPAP/with_learn_targets/patch.json) | ForHer | `9b102de94cf89526c13b378a76b1572d61f1d0f7` | `6e888e6633360b8c2b4aa6f7dbccc58aa3dbd3a5` |
 | [patches/HFT/from_v27](../patches/HFT/from_v27/patch.json) | ASV | `737f78435a1dd2b5c766b8b111d2efc03999698a` | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` |
 | [patches/HFT](../patches/HFT/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `3299f777d4411447edcf0b97e1ad76f4454f51b5` |
 | [patches/KairosPAP/from_v22](../patches/KairosPAP/from_v22/patch.json) | ASV | `015b8e5a80c3a0e7ad6dbeb5b661b22e91696df6` | `a45a982f00099a54f56c83e67814659e9f183fde` |

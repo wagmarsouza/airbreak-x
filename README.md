@@ -32,10 +32,10 @@ Learn Targets navigation, from the package's existing emulator evidence. This is
 | [Auto Light](patches/Auto%20Light/README.md) | Persistent display/key automatic-light setting. |
 | [Base iVAPS+AutoEPAP](patches/Base%20iVAPS%2BAutoEPAP/README.md) | Byte-exact packaging of the upstream-derived base images. |
 | [Col Pallete](patches/Col%20Pallete/README.md) | Blue/Pink colour-palette selection. |
-| [Full iVAPS+AutoEPAP](patches/Full%20iVAPS%2BAutoEPAP/README.md) | iVAPS menu layout, target values and live preview. |
+| [Full iVAPS+AutoEPAP](patches/Full%20iVAPS%2BAutoEPAP/README.md) | iVAPS menu layout, target values and live preview. With Learn Targets as [one patch for the whole block](patches/Full%20iVAPS%2BAutoEPAP/with_learn_targets/README.md). |
 | [HFT](patches/HFT/README.md) | High-flow-therapy proof of concept; not a Lumis HFT conversion. |
 | [KairosPAP](patches/KairosPAP/README.md) | KPAP-inspired comfort layer and pressure-recording changes. |
-| [Learn Targets](patches/Learn%20Targets/README.md) | UI and integration for the existing factory learning engine. |
+| [Learn Targets](patches/Learn%20Targets/README.md) | UI and integration for the existing factory learning engine. Goes with the Full iVAPS menu: see the single patch there. |
 | [PCV](patches/PCV/README.md) | Experimental pressure-controlled ventilation and optional volume target. |
 | [Permode](patches/Permode/README.md) | Therapy-screen layout follows mode changes immediately. |
 | [Ramp Auto](patches/Ramp%20Auto/README.md) | Extends the automatic-ramp behaviour to additional modes. |

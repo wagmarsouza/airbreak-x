@@ -18,10 +18,10 @@ Coleção de patches do projeto: organização dos menus iVAPS, integração do 
 | [Auto Light](patches/Auto%20Light/README.md) | Controle persistente da iluminação automática da tela e dos botões. |
 | [Base iVAPS+AutoEPAP](patches/Base%20iVAPS%2BAutoEPAP/README.md) | Empacotamento das imagens-base derivadas do airbreak-plus. |
 | [Col Pallete](patches/Col%20Pallete/README.md) | Seleção da paleta de cores azul/rosa. |
-| [Full iVAPS+AutoEPAP](patches/Full%20iVAPS%2BAutoEPAP/README.md) | Organização do menu iVAPS, valores-alvo e prévia ao editar. |
+| [Full iVAPS+AutoEPAP](patches/Full%20iVAPS%2BAutoEPAP/README.md) | Organização do menu iVAPS, valores-alvo e prévia ao editar. Com o Learn Targets, em [um patch único com o bloco inteiro](patches/Full%20iVAPS%2BAutoEPAP/with_learn_targets/README.md). |
 | [HFT](patches/HFT/README.md) | Prova de conceito de alto fluxo; não equivale a converter o aparelho em Lumis HFT. |
 | [KairosPAP](patches/KairosPAP/README.md) | Camada de conforto inspirada no KPAP e ajustes dos registros de pressão. |
-| [Learn Targets](patches/Learn%20Targets/README.md) | Interface e integração para o mecanismo de aprendizado existente no firmware. |
+| [Learn Targets](patches/Learn%20Targets/README.md) | Interface e integração para o mecanismo de aprendizado existente no firmware. Vai junto com o menu Full iVAPS: veja o patch único lá. |
 | [PCV](patches/PCV/README.md) | Ventilação controlada por pressão experimental, com alvo de volume opcional. |
 | [Permode](patches/Permode/README.md) | Layout da tela acompanha a mudança de modo sem reiniciar. |
 | [Ramp Auto](patches/Ramp%20Auto/README.md) | Extensão do comportamento de rampa automática para outros modos. |

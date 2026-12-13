@@ -13,7 +13,7 @@ The stock image expected by this base package has SHA-1 `a348127fe65613e53b9f88a
 
 ## Documented initial chain
 
-The following is only the base → menu → Learn Targets chain, **not a command to combine the entire catalogue**:
+The following is only the base → menu → Learn Targets chain, **not a command to combine the entire catalogue**. The last two steps are also available as a single patch (see "Applying one package on its own" below):
 
 ```sh
 python "patches/Base iVAPS+AutoEPAP/apply_patch.py" --model ASV stock.bin base.bin
@@ -52,6 +52,10 @@ python "patches/KairosPAP/apply_patch.py" base.bin base_kpap.bin
 
 The base image is the output of [airbreak-plus](https://github.com/m-kozlowski/airbreak-plus) (MIT licence), which builds on [Airbreak](https://github.com/osresearch/airbreak); the *Base iVAPS+AutoEPAP* package repackages that output byte for byte and lists the airbreak-plus option set that produces it. Each package README states, in its first section, the path from the factory image and what the package uses of airbreak-plus. A factory image patched with a different airbreak-plus option set is not a supported input: the tools check the exact SHA-1.
 
-Two packages are exceptions. *Learn Targets* starts from the output of *Full iVAPS+AutoEPAP* (the menu it extends), so it needs that package first. *Sd_Relief* is an archived package for an input that is no longer produced.
+Two packages are exceptions. *Learn Targets* extends the menu of *Full iVAPS+AutoEPAP* and goes with it: the folder `patches/Full iVAPS+AutoEPAP/with_learn_targets/` holds the two as **one patch**, from the base image straight to the image with the menu, the block of Target Va, the live preview and Learn Targets (the same bytes as the two patches applied in sequence). *Sd_Relief* is an archived package for an input that is no longer produced.
+
+```sh
+python "patches/Full iVAPS+AutoEPAP/with_learn_targets/apply_patch.py" base.bin ivaps_complete.bin
+```
 
 The folders named `from_...` hold the same patch for an input further along the documented chain (see [compatibility](compatibility.md)); they are not needed to apply a package alone. The variants on the base image are tested one at a time: applying several of them in sequence on the same image is not supported unless a `from_...` variant exists for that input.

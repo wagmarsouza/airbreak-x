@@ -1,0 +1,277 @@
+{
+ "name": "Full iVAPS menu with Learn Targets, one patch (SX567-0401): base images -> Learn Targets images",
+ "description": "The whole iVAPS block in one patch: the menu order, the block of Target Va with its three read-only values selected as one, their format, the live preview while Target Va is edited (the Full iVAPS+AutoEPAP package) and Learn Targets (the Learn Targets package). The output images are, byte for byte, the ones those two packages give when applied one after the other; this patch goes there in one step from the base image. Input: the ASV or ForHer base image produced by the Base iVAPS+AutoEPAP patch.",
+ "models": {
+  "ASV": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets.bin"
+  },
+  "ForHer": {
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-Autoset-ForHer-safev2-permode-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v16_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets.bin"
+  }
+ },
+ "regions": [
+  {
+   "id": "fmt_target_pt_rate_decimals",
+   "address": "0x08008190",
+   "length": 1,
+   "kind": "data",
+   "title": "Target Pt Rate descriptor: decimals 1 -> 0 (shows 15 instead of 15.0)"
+  },
+  {
+   "id": "zrm_perm_mask",
+   "address": "0x080085B9",
+   "length": 1,
+   "kind": "data",
+   "title": "System-state variable ZRM: allowed-values mask 0xDFF -> 0xFFF (permits state 9 = learning)"
+  },
+  {
+   "id": "fmt_auto_epap_label",
+   "address": "0x08018934",
+   "length": 12,
+   "kind": "data",
+   "title": "Label string 'AutoEPAP' -> 'Auto EPAP' (same 12-byte slot)"
+  },
+  {
+   "id": "lt_payload",
+   "address": "0x08057A78",
+   "length": 1616,
+   "kind": "payload",
+   "file": "payload/lt_pages.bin",
+   "title": "Injected code and data (lt_pages.c) in font storage left erased by the base"
+  },
+  {
+   "id": "blocksel_stubs",
+   "address": "0x0805F770",
+   "length": 260,
+   "kind": "payload",
+   "title": "Block-selection stubs stub1/stub2/stub3 and helpers (260 bytes)",
+   "file": "payload/block_selection.bin"
+  },
+  {
+   "id": "preview_stubs",
+   "address": "0x0805F874",
+   "length": 316,
+   "kind": "payload",
+   "title": "Live-preview stubs stub_get/stub_step/stub_state and helpers (316 bytes)",
+   "file": "payload/live_preview.bin"
+  },
+  {
+   "id": "preview_copy_vt",
+   "address": "0x0805F9B2",
+   "length": 140,
+   "kind": "payload",
+   "title": "Relocated copy of the stock Vt calculation 0x080771FA with Target Va taken from r11",
+   "file": "payload/copy_vt.bin"
+  },
+  {
+   "id": "preview_copy_vtkg",
+   "address": "0x0805FA40",
+   "length": 276,
+   "kind": "payload",
+   "title": "Relocated copy of the stock Vt/kg calculation 0x080774A4 with Target Va taken from r11",
+   "file": "payload/copy_vtkg.bin"
+  },
+  {
+   "id": "height_hook_install",
+   "address": "0x0806207E",
+   "length": 4,
+   "kind": "hook",
+   "title": "Append of the hidden native Height item: bl scrollbar_add_item -> bl section-5 stub (custom Height lands second)"
+  },
+  {
+   "id": "fmt_target_va_units",
+   "address": "0x080620AC",
+   "length": 2,
+   "kind": "code",
+   "title": "Target Va item constructor flags: movs r2,#0 -> movs r2,#1 (show the unit, 5.2L/min)"
+  },
+  {
+   "id": "order_therapy_hook_install",
+   "address": "0x080620BE",
+   "length": 4,
+   "kind": "hook",
+   "title": "Append of Target Va: bl scrollbar_add_item -> bl therapy section stub (custom therapy block follows Target Va)"
+  },
+  {
+   "id": "hook_mask_item",
+   "address": "0x08062414",
+   "length": 4,
+   "kind": "hook",
+   "title": "Settings list builder: the call that adds the Mask item now goes to lt_hook_mask (adds Mask, then Learn Targets) (the menu part of this patch, applied alone, puts the factory call back at this site; here the site goes straight from the base image to the Learn Targets hook)"
+  },
+  {
+   "id": "order_config_hook_install",
+   "address": "0x0806281A",
+   "length": 4,
+   "kind": "hook",
+   "title": "Append of Temp. Units: bl scrollbar_add_item -> bl configuration section stub (Height Units follows Temp. Units)"
+  },
+  {
+   "id": "order_config_hook_restore",
+   "address": "0x080628D2",
+   "length": 4,
+   "kind": "hook",
+   "title": "Last Configuration append: bl configuration section stub -> bl scrollbar_add_item (stock call restored)"
+  },
+  {
+   "id": "height_registry_section",
+   "address": "0x0806377E",
+   "length": 1,
+   "kind": "data",
+   "title": "Custom-menu registry entry 0 (Height, var 0x030): section 0 -> 5"
+  },
+  {
+   "id": "hook_default_page",
+   "address": "0x08063C58",
+   "length": 4,
+   "kind": "hook",
+   "title": "Factory 'go to default page' action: page number comes from lt_default_page_hook (page 15 while learning)"
+  },
+  {
+   "id": "blocksel_scan_hook",
+   "address": "0x08064F5A",
+   "length": 4,
+   "kind": "hook",
+   "title": "Cursor-move scan: ldr r1,[r1,#0x2c]; blx r1 -> bl stub1 (dial skips MV, Vt, Vt/kg)"
+  },
+  {
+   "id": "blocksel_select_hook",
+   "address": "0x08064F62",
+   "length": 4,
+   "kind": "hook",
+   "title": "Cursor-move selection: ldr r2,[r4]; mov r1,r6 -> b.w stub2 (step-by-step selection, whole block kept on screen)"
+  },
+  {
+   "id": "blocksel_bar_hook",
+   "address": "0x080651BC",
+   "length": 4,
+   "kind": "hook",
+   "title": "Selection bar height: bl item_height -> bl stub3 (bar covers the item plus its derived rows)"
+  },
+  {
+   "id": "preview_reload_hook",
+   "address": "0x08066490",
+   "length": 4,
+   "kind": "hook",
+   "title": "Numeric item reload: bl variable_get_by_id -> bl stub_get (derived rows show the preview while Target Va is edited)"
+  },
+  {
+   "id": "preview_step_hook",
+   "address": "0x080664F8",
+   "length": 4,
+   "kind": "hook",
+   "title": "Numeric item edit step: bl accessor_release -> bl stub_step (derived rows reload after each dial step)"
+  },
+  {
+   "id": "preview_state_hook",
+   "address": "0x0806D524",
+   "length": 4,
+   "kind": "hook",
+   "title": "Item state setter tail: strb r5,[r4,#8]; pop -> b.w stub_state (derived rows reload when editing ends)"
+  },
+  {
+   "id": "group_top_line_hook",
+   "address": "0x0806D58A",
+   "length": 4,
+   "kind": "hook",
+   "title": "Row frame, top border: bl draw_line -> bl top gate (no top line on MV, Vt, Vt/kg)"
+  },
+  {
+   "id": "group_bottom_line_hook",
+   "address": "0x0806D5A8",
+   "length": 4,
+   "kind": "hook",
+   "title": "Row frame, bottom border: subs r2,r5,#1; pop.w (first half) -> bl bottom gate (no bottom line on Target Va, MV, Vt)"
+  },
+  {
+   "id": "hook_page_create",
+   "address": "0x0806E28C",
+   "length": 4,
+   "kind": "hook",
+   "title": "Menu controller init: the call to gui_create_menus goes to lt_create_pages (factory pages + pages 15 and 16)"
+  },
+  {
+   "id": "hook_page_var",
+   "address": "0x0806E2F6",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page sync: the read of the page variable goes to lt_page_var_hook (page 16 when valid targets await confirmation)"
+  },
+  {
+   "id": "page_limit",
+   "address": "0x0806E2FC",
+   "length": 1,
+   "kind": "code",
+   "title": "Page sync: page-count limit 15 -> 17 (immediate of cmp r7, #n)"
+  },
+  {
+   "id": "hook_item_var",
+   "address": "0x0806E314",
+   "length": 4,
+   "kind": "hook",
+   "title": "Page sync: the read of the item variable goes to lt_item_var_hook (cursor on Accept)"
+  },
+  {
+   "id": "page_table_direct",
+   "address": "0x0806E342",
+   "length": 10,
+   "kind": "code",
+   "title": "Page lookup (set page): inline page array -> pointer to page table"
+  },
+  {
+   "id": "page_table_zero",
+   "address": "0x0806E362",
+   "length": 10,
+   "kind": "code",
+   "title": "Page lookup (current page, arg 0): inline page array -> pointer to page table"
+  },
+  {
+   "id": "page_table_get",
+   "address": "0x0806E378",
+   "length": 8,
+   "kind": "code",
+   "title": "Page lookup (get current page object): inline page array -> pointer to page table"
+  },
+  {
+   "id": "page_table_activate",
+   "address": "0x0806E382",
+   "length": 8,
+   "kind": "code",
+   "title": "Page lookup (activate current page): inline page array -> pointer to page table"
+  },
+  {
+   "id": "preview_copy_mv",
+   "address": "0x080975A4",
+   "length": 126,
+   "kind": "payload",
+   "title": "Relocated copy of the stock MV calculation 0x080770B4 with Target Va taken from r11",
+   "file": "payload/copy_mv.bin"
+  },
+  {
+   "id": "height_section5_stub",
+   "address": "0x080998CC",
+   "length": 6,
+   "kind": "payload",
+   "title": "Section stub 5: movs r2,#5; b custom_menu_hook_common",
+   "file": "payload/height_section5_stub.bin"
+  },
+  {
+   "id": "group_top_line_gate",
+   "address": "0x080998D4",
+   "length": 16,
+   "kind": "payload",
+   "title": "Top-border gate (16 bytes)",
+   "file": "payload/divider_top_gate.bin"
+  },
+  {
+   "id": "group_bottom_line_gate",
+   "address": "0x080998E4",
+   "length": 42,
+   "kind": "payload",
+   "title": "Bottom-border gate (42 bytes)",
+   "file": "payload/divider_bottom_gate.bin"
+  }
+ ]
+}
