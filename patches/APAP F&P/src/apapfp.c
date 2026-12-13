@@ -69,8 +69,11 @@ extern int fw_ivars[];                                             /* 0x2000E750
 /* settings */
 #define VAR_MODE      0x020D
 #define MODE_AUTOSET  1
-#define VAR_FP        0x0098   /* reclaimed RCF: the flag, 0 or 1; it has no row */
-#define VAR_SA        0x0099   /* reclaimed RCM: SensAwake, 1 = On */
+#define MODE_APAP     2
+#define MODE_FORHER   11       /* AutoSet for Her */
+#define VAR_FP        0x0098   /* reclaimed RCF, it has no row: bit 0 = the flag of APAP F&P; bits 1 to 4 = the SensAwake
+                                * choice remembered for AutoSet, APAP, AutoSet for Her and APAP F&P (see sa_slot()) */
+#define VAR_SA        0x0099   /* reclaimed RCM: SensAwake of the mode in use, 1 = On (the row edits this one) */
 #define VAR_OA_COUNT  0x0121   /* CAC: obstructive apneas counted by the firmware */
 #define VAR_HYP_COUNT 0x0117   /* HYC: hypopneas counted by the firmware */
 #define STR_OFF       318
@@ -85,6 +88,7 @@ extern int fw_ivars[];                                             /* 0x2000E750
 #define FV_PMAX     0x09   /* Max Pressure */
 #define FV_PMIN     0x0A   /* Min Pressure */
 #define FV_FLOW     0x25   /* patient flow, leak removed, L/min, positive = inspiration */
+#define FV_AUTO     0x28   /* automatic pressure, written by the factory sum routine */
 #define FV_APNEA    0x2B   /* factory apnea component */
 #define FV_FLAT     0xA2   /* factory flattening component; in APAP F&P the whole level above the minimum */
 #define FV_FLOOR    0xC9   /* floor of the automatic pressure, read by the factory sum routine */
@@ -114,6 +118,8 @@ extern int fw_ivars[];                                             /* 0x2000E750
 #define EVENT_LIMIT 10.0f  /* R4 (apneas); R2 / R3: below 10 a response never passes 10 */
 #define P_FLOOR     4.0f
 #define Q           16384.0f   /* the SensAwake descent is kept in units of 1 / 16384 cmH2O */
+#define OFFQ_MAX    0x3FFFFu   /* in 18 bits */
+#define SUM_FLOOR(module) (((float *)(module))[3])   /* factory sum module: the floor it saw on its last pass */
 #define SA_RETURN_Q 197    /* 0.12 cmH2O/s */
 #define THR         2.0f
 #define MINPH       5
@@ -122,9 +128,28 @@ extern int fw_ivars[];                                             /* 0x2000E750
 #define AWAKE_QUIET 20
 enum { ASLEEP, DESC, HOLD, RETURN };
 
+/* What the mode in use is to this package.
+ *   KIND_OWN    APAP F&P: the pressure response below, with SensAwake.
+ *   KIND_GUEST  AutoSet, AutoSet for Her, APAP: the response of the mode is left alone and only SensAwake is added.
+ *   KIND_STEPS  the same, for a mode whose response moves the flattening component in whole steps (Mode APAP in an
+ *               image with the APAP Lowenstein package; LOW_STEPS comes from the build): there a step up is an event.
+ * All four run on the factory AutoSet modules (running mode 2). */
+enum { KIND_NONE, KIND_OWN, KIND_GUEST, KIND_STEPS };
+
+static int fp_kind(void)
+{
+	int mode = fw_variable_get(VAR_MODE);
+
+	if (mode == MODE_AUTOSET)
+		return (fw_variable_get(VAR_FP) & 1) ? KIND_OWN : KIND_GUEST;
+	if (mode == MODE_APAP)
+		return LOW_STEPS ? KIND_STEPS : KIND_GUEST;
+	return mode == MODE_FORHER ? KIND_GUEST : KIND_NONE;
+}
+
 static int fp_on(void)
 {
-	return fw_variable_get(VAR_FP) == 1 && fw_variable_get(VAR_MODE) == MODE_AUTOSET;
+	return fp_kind() == KIND_OWN;
 }
 
 /* ---------------------------------------------------------------------------------------------------------------
@@ -133,8 +158,9 @@ static int fp_on(void)
 #define ITEM_VALUE(item) (*(int *)((u8 *)(item) + 0x18))
 #define ITEM_FLAGS(item) (*((u8 *)(item) + 0x10))
 #define VISIBLE(item)    ((ITEM_FLAGS(item) >> 4) & 1)
+#define AREA2 __attribute__((section(".fp2")))   /* second area of the payload: the menu routines */
 
-static void put_string(char *buf, int size, short id)
+AREA2 static void put_string(char *buf, int size, short id)
 {
 	const char *s = fw_string(&id);
 	int n;
@@ -157,12 +183,12 @@ static void put_string(char *buf, int size, short id)
  * they are. MODE_ORDER comes from the build: AutoSet for Her after AutoSet, APAP F&P after APAP. */
 static const u8 fp_order[] = { MODE_ORDER };
 
-static u32 to_option(u32 position)
+AREA2 static u32 to_option(u32 position)
 {
 	return position < sizeof(fp_order) ? fp_order[position] : position;
 }
 
-static u32 to_position(u32 option)
+AREA2 static u32 to_position(u32 option)
 {
 	u32 p;
 
@@ -172,40 +198,80 @@ static u32 to_position(u32 option)
 	return option;
 }
 
-static void fp_set_load(void *set)
+AREA2 static void set_flag(int on)
+{
+	int f = fw_variable_get(VAR_FP);
+
+	if ((f & 1) != on)
+		fw_variable_set(VAR_FP, (f & ~1) | on);
+}
+
+/* SensAwake is one choice per mode. The row edits VAR_SA, the choice of the mode in use; the choices of the four
+ * modes are remembered in bits 1 to 4 of VAR_FP. sa_slot(): the bit of the mode in use (1 AutoSet, 2 APAP,
+ * 3 AutoSet for Her, 4 APAP F&P), 0 in a mode without SensAwake. */
+AREA2 static int sa_slot(void)
+{
+	int mode = fw_variable_get(VAR_MODE);
+
+	if (mode == MODE_AUTOSET)
+		return (fw_variable_get(VAR_FP) & 1) ? 4 : 1;
+	return mode == MODE_APAP ? 2 : mode == MODE_FORHER ? 3 : 0;
+}
+
+/* The mode has changed from the one of slot `old`: the choice shown goes to the bit of the mode that was left and
+ * the row takes the choice remembered for the mode that was entered. */
+AREA2 static void sa_swap(int old)
+{
+	int now = sa_slot(), f, on;
+
+	if (now == old)
+		return;
+	f = fw_variable_get(VAR_FP);
+	if (old) {
+		int g = (f & ~(1 << old)) | ((fw_variable_get(VAR_SA) == 1) << old);
+
+		if (g != f)
+			fw_variable_set(VAR_FP, f = g);
+	}
+	if (now && fw_variable_get(VAR_SA) != (on = (f >> now) & 1))
+		fw_variable_set(VAR_SA, on);
+}
+
+AREA2 static void fp_set_load(void *set)
 {
 	fp_prev_set_load(set);
 	if (ACC_CUR(set) == MODE_FP) {                         /* must never be stored: put it right */
 		fw_variable_set(VAR_MODE, MODE_AUTOSET);
-		fw_variable_set(VAR_FP, 1);
-	} else if (ACC_CUR(set) == MODE_AUTOSET && fw_variable_get(VAR_FP) == 1) {
+		set_flag(1);
+	} else if (ACC_CUR(set) == MODE_AUTOSET && (fw_variable_get(VAR_FP) & 1)) {
 		ACC_CUR(set) = MODE_FP;
 	}
 	ACC_CUR(set) = (u8)to_position(ACC_CUR(set));
 }
 
-static int fp_set_commit(void *set)
+AREA2 static int fp_set_commit(void *set)
 {
 	u8 position = ACC_CUR(set);
 	u32 option = to_option(position);
+	int old = sa_slot();
 	int r;
 
 	if (option == MODE_FP) {
 		ACC_CUR(set) = MODE_AUTOSET;
 		r = fp_prev_set_commit(set);
-		fw_variable_set(VAR_FP, 1);
+		set_flag(1);
 	} else {
 		ACC_CUR(set) = (u8)option;
 		r = fp_prev_set_commit(set);
-		if (fw_variable_get(VAR_FP) != 0)
-			fw_variable_set(VAR_FP, 0);
+		set_flag(0);
 	}
+	sa_swap(old);
 	ACC_CUR(set) = position;
 	return r;
 }
 
 /* entry 7: text of the option being shown */
-static int fp_set_text(void *set, int a, int b, int c)
+AREA2 static int fp_set_text(void *set, int a, int b, int c)
 {
 	u8 position = ACC_CUR(set);
 	int r;
@@ -227,7 +293,7 @@ const void *const fp_set_vtable[2 + 14] = {
 
 /* A row of the Mode page (class table 0x080F4354; the option number is the word at offset 0x10 of the row).
  * Entry 4 draws the row and fetches its text by that number. */
-static int fp_opt_draw(void **row, int a, int b, int c)
+AREA2 static int fp_opt_draw(void **row, int a, int b, int c)
 {
 	void *position = row[4];
 	int r;
@@ -246,7 +312,7 @@ const void *const fp_opt_vtable[2 + 25] = {
 	(void *)0x0806D511, 0, 0, 0, 0, 0,
 };
 
-static int fp_mode_text(void *item, char *buf, int size)
+AREA2 static int fp_mode_text(void *item, char *buf, int size)
 {
 	int r = fp_prev_mode_text(item, buf, size);
 
@@ -265,7 +331,8 @@ const void *const fp_mode_vtable[2 + 31] = {
 	(void *)0x0806E689, (void *)fp_mode_text, (void *)0x0806E75D, 0, 0, 0, 0,
 };
 
-/* 0x08062058: the call that creates the Mode row. */
+/* 0x08062058: the call that creates the Mode row. (Kept in the first area, next to the tables: a later package looks
+ * for the tables of the Mode row near this routine.) */
 void **fp_hook_mode(int var_id, int flag)
 {
 	void **item = fp_chain_mode(var_id, flag);
@@ -290,7 +357,7 @@ void **fp_hook_mode(int var_id, int flag)
 
 /* The Response row of the factory (a row with a page): hidden in APAP F&P, where the response is not the
  * AutoSet's. Entry 12 runs for every row when the list is refreshed. */
-static int fp_resp_update_visible(void *item)
+AREA2 static int fp_resp_update_visible(void *item)
 {
 	int before = VISIBLE(item);
 
@@ -310,21 +377,20 @@ const void *const fp_resp_vtable[2 + 31] = {
 };
 
 /* The SensAwake row: an object of the factory class for a variable edited in place (constructor 0x0806645C,
- * table 0x080F2BB8) with the entries 12 and 25 replaced. Shown only in APAP F&P. A flag left set while Mode is
- * no longer AutoSet (Mode changed by something other than the Mode page) is cleared here. */
-static int fp_sa_update_visible(void *item)
+ * table 0x080F2BB8) with the entries 12 and 25 replaced. The menu registry shows it in Mode AutoSet (APAP F&P
+ * included), APAP and AutoSet for Her. A flag left set while Mode is no longer AutoSet (Mode changed by something
+ * other than the Mode page) is cleared here. */
+AREA2 static int fp_sa_update_visible(void *item)
 {
 	int before = VISIBLE(item);
 
-	if (fw_variable_get(VAR_FP) != 0 && fw_variable_get(VAR_MODE) != MODE_AUTOSET)
-		fw_variable_set(VAR_FP, 0);
+	if (fw_variable_get(VAR_MODE) != MODE_AUTOSET)
+		set_flag(0);
 	fw_item_update_visible(item);
-	if (!fp_on())
-		fw_item_set_flag(item, 0x10, 0);
 	return VISIBLE(item) != before;
 }
 
-static int fp_sa_text(void *item, char *buf, int size)
+AREA2 static int fp_sa_text(void *item, char *buf, int size)
 {
 	int r = fw_item_text(item, buf, size);
 
@@ -343,7 +409,7 @@ const void *const fp_sa_vtable[2 + 31] = {
 };
 
 /* 0x08062442: the Response row is about to be appended. */
-void fp_hook_response(void *list, void **resp_item)
+AREA2 void fp_hook_response(void *list, void **resp_item)
 {
 	void **item;
 
@@ -359,14 +425,14 @@ void fp_hook_response(void *list, void **resp_item)
 }
 
 /* The Start Pressure row of the AutoSet (variable 0x01D4, edited in place). The factory shows it only while Ramp
- * Time is not Off. In APAP F&P the same setting is also the pressure SensAwake descends to, so there the row is
- * shown while SensAwake is On as well. */
-static int fp_start_update_visible(void *item)
+ * Time is not Off. The same setting is also the pressure SensAwake descends to, so in the modes with SensAwake the
+ * row is shown while SensAwake is On as well. */
+AREA2 static int fp_start_update_visible(void *item)
 {
 	int before = VISIBLE(item);
 
 	fw_item_update_visible(item);
-	if (fp_on() && fw_variable_get(VAR_SA) == 1)
+	if (fp_kind() != KIND_NONE && fw_variable_get(VAR_SA) == 1)
 		fw_item_set_flag(item, 0x10, 1);
 	return VISIBLE(item) != before;
 }
@@ -382,7 +448,7 @@ const void *const fp_start_vtable[2 + 31] = {
 };
 
 /* 0x080624C4: the Start Pressure row is about to be appended. */
-void fp_hook_start(void *list, void **item)
+AREA2 void fp_hook_start(void *list, void **item)
 {
 	if (item && item[0] == (void *)0x080F2BB8)
 		item[0] = (void *)(fp_start_vtable + 2);
@@ -438,6 +504,13 @@ static int state_live(void)
 	return (S2 & 0xF) == MARK && (((u32)IV[IV_TIME] - (S0 & 0xFFF)) & 0xFFF) <= 50;
 }
 
+/* an event during a SensAwake descent, or at the awake pressure, brings the pressure back */
+static void wake_event(struct state *s)
+{
+	if (s->sa == DESC || s->sa == HOLD)
+		s->sa = RETURN;
+}
+
 /* a pressure increase of k half steps (R2, R3, R4); it also ends a SensAwake descent or stay */
 static void respond(struct state *s, u32 k, u32 nmax)
 {
@@ -445,8 +518,7 @@ static void respond(struct state *s, u32 k, u32 nmax)
 	if (s->n > nmax)
 		s->n = nmax;
 	s->decay = 0;
-	if (s->sa == DESC || s->sa == HOLD)
-		s->sa = RETURN;
+	wake_event(s);
 }
 
 /* A flow limitation (hyp = 0) or a hypopnea (hyp = 1) recognised with the pressure at p. The size of the increase
@@ -495,16 +567,19 @@ static void obstruction(struct state *s, int hyp, float p, u32 nmax)
 		s->hb = HYP_BLOCK;
 }
 
-/* One pass of 100 ms. fl: the factory flattening routine has just raised its component (a flow-limited breath). */
-static void fp_engine(int fl)
+/* One pass of 100 ms. fl: the flattening component has just been raised by what this package chains to (the
+ * factory routine: a flow-limited breath; in a KIND_STEPS mode: a step up of the response of that mode).
+ * kind: KIND_OWN runs the response of APAP F&P and SensAwake; in the other kinds only the breath detector and
+ * SensAwake run, on top of the three components the mode keeps (guestq: their sum, in 1 / 16384 cmH2O). */
+static void fp_engine(int fl, int kind)
 {
 	struct state s;
 	u32 now = (u32)IV[IV_TIME];
 	float pmin = FV[FV_PMIN], room = FV[FV_PMAX] - pmin, flow = FV[FV_FLOW];
 	float pawake = FV[FV_PSTART], d, level;
-	int sa_on = fw_variable_get(VAR_SA) == 1;
+	int sa_on = fw_variable_get(VAR_SA) == 1, own = kind == KIND_OWN;
 	u32 oa = (u32)fw_variable_get(VAR_OA_COUNT) & 0xF, hyp = (u32)fw_variable_get(VAR_HYP_COUNT) & 0xF;
-	u32 dropq, nmax, roomq, aboveq, k;
+	u32 dropq, nmax, roomq, aboveq, fullq, holdq, guestq = 0, k;
 	int breath = 0, cond = 0;
 
 	if (pawake > pmin)
@@ -513,12 +588,21 @@ static void fp_engine(int fl)
 		pawake = P_FLOOR;
 	d = pmin - pawake;
 	dropq = d > 0.0f ? (u32)(d * Q) : 0;
+	if (dropq > OFFQ_MAX)
+		dropq = OFFQ_MAX;
 	if (room < 0.0f)
 		room = 0.0f;
 	nmax = (u32)(room * 2.0f + 0.999f);
 	if (nmax > 63)
 		nmax = 63;
 	roomq = (u32)(room * Q);
+	if (!own) {
+		level = FV[FV_FLAT] + FV[FV_SNORE] + FV[FV_APNEA];
+		if (level > room)
+			level = room;
+		if (level > 0.0f)
+			guestq = (u32)(level * Q);
+	}
 
 	if (!state_live()) {                                   /* first pass of a therapy (R8) */
 		int i;
@@ -527,7 +611,9 @@ static void fp_engine(int fl)
 			((u32 *)&s)[i] = 0;
 		s.baseq = 300 * 16;
 		s.oa = oa; s.hyp = hyp;
-		if (sa_on && IV[IV_RAMP] < 1 && dropq > 0) {
+		/* the therapy starts at the awake pressure (in another automatic mode: unless that mode already has a
+		 * level above the minimum, which happens when SensAwake is turned On with the therapy running) */
+		if (sa_on && IV[IV_RAMP] < 1 && dropq > 0 && guestq == 0) {
 			s.sa = HOLD;
 			s.offq = dropq;
 		}
@@ -598,6 +684,15 @@ static void fp_engine(int fl)
 		s.oa = oa; s.hyp = hyp;
 	} else {
 #define PRESS() (pmin + ((level = 0.5f * (float)s.n) > room ? room : level))
+		if (!own) {
+			/* another automatic mode: its own response answers the events; here an apnea, a hypopnea or a
+			 * step up of that response only ends a descent or a stay at the awake pressure */
+			s.n = 0;
+			if (hyp != s.hyp || oa != s.oa || (fl && kind == KIND_STEPS))
+				wake_event(&s);
+			s.hyp = hyp;
+			s.oa = oa;
+		} else {
 		if (s.wait)
 			s.wait--;
 		if (s.hb)
@@ -625,13 +720,18 @@ static void fp_engine(int fl)
 			s.grp = 0;
 		if (s.pause)
 			s.pause--;
+		}
 		if (breath) {
 			if (s.fl_cur) {                                /* R2 flow limitation, per breath */
 				s.decay = 0;
 				if (s.fl_run < FL_RUN)
 					s.fl_run++;
-				if (s.fl_run >= FL_RUN)
-					obstruction(&s, 0, PRESS(), nmax);
+				if (s.fl_run >= FL_RUN) {
+					if (own)
+						obstruction(&s, 0, PRESS(), nmax);
+					else
+						wake_event(&s);
+				}
 			} else {
 				s.fl_run = 0;
 			}
@@ -642,7 +742,7 @@ static void fp_engine(int fl)
 				if (s.awk <= AWAKE_RUNS)
 					s.awk++;
 				if (s.awk == AWAKE_RUNS && sa_on) {
-					if ((s.sa == ASLEEP || s.sa == RETURN) && (s.n || dropq)) {
+					if ((s.sa == ASLEEP || s.sa == RETURN) && (s.n || guestq || dropq)) {
 						s.sa = DESC; s.det = 1; s.quiet = 0;
 						s.any_dec = 1; s.inc_total = 0;        /* a SensAwake descent counts as a decrease */
 					} else if (s.sa == DESC && s.det < 15) {
@@ -653,7 +753,7 @@ static void fp_engine(int fl)
 				s.awk = 0;
 			}
 		}
-		if (s.sa == ASLEEP && ++s.decay >= DECAY_TICKS) {  /* R1 */
+		if (own && s.sa == ASLEEP && ++s.decay >= DECAY_TICKS) {  /* R1 */
 			s.decay = 0;
 			if (s.n) {
 				s.n--;
@@ -664,19 +764,27 @@ static void fp_engine(int fl)
 		}
 	}
 
-	/* SensAwake (R7, R8) */
-	aboveq = s.n * 8192;
+	/* SensAwake (R7, R8). The descent goes from the pressure of the moment (the minimum plus the level, or plus
+	 * the components of the mode) to the awake pressure. APAP F&P gives its level up when the descent gets there,
+	 * so afterwards the pressure comes back to the minimum. In another automatic mode nothing of that mode is
+	 * written: the descent keeps covering whatever its components add (they may change meanwhile), and afterwards
+	 * the pressure comes back to where the response of the mode has it. */
+	aboveq = own ? s.n * 8192 : guestq;
 	if (aboveq > roomq)
 		aboveq = roomq;
+	fullq = aboveq + dropq;
+	if (fullq > OFFQ_MAX)
+		fullq = OFFQ_MAX;
+	holdq = own ? dropq : fullq;
 	if (!sa_on && s.sa != ASLEEP)
 		s.sa = RETURN;
 	if (s.sa == DESC) {
 		s.offq += s.det <= 1 ? 41 : s.det <= 5 ? 82 : s.det <= 9 ? 164 : 328;   /* 0.025, 0.05, 0.1, 0.2 cmH2O/s */
-		if (s.offq >= aboveq + dropq) {
-			s.offq = dropq; s.n = 0; s.sa = HOLD; s.decay = 0;
+		if (s.offq >= fullq) {
+			s.offq = holdq; s.n = 0; s.sa = HOLD; s.decay = 0;
 		}
 	} else if (s.sa == HOLD) {
-		s.offq = dropq;
+		s.offq = holdq;
 	} else if (s.sa == RETURN) {
 		if (s.offq <= SA_RETURN_Q) {
 			s.offq = 0; s.sa = ASLEEP; s.det = 0;
@@ -686,54 +794,92 @@ static void fp_engine(int fl)
 	} else {
 		s.offq = 0;
 	}
-	level = 0.5f * (float)s.n;
-	FV[FV_FLAT] = level > room ? room : level;
+	if (own) {
+		level = 0.5f * (float)s.n;
+		FV[FV_FLAT] = level > room ? room : level;
+	}
 	store(&s);
 }
 
+/* a SensAwake descent that has not come back yet */
+static u32 sa_offq(void)
+{
+	return state_live() ? S3 >> 14 : 0;
+}
+
+/* In APAP F&P the engine runs on every pass. In the other automatic modes it runs while SensAwake is On, and after
+ * that until a descent in course has come back; with SensAwake Off and no descent the mode is exactly what the
+ * input image has (no state word is written). */
 void fp_flat_step(void *module)
 {
-	float before;
+	int kind = fp_kind();
+	float before = FV[FV_FLAT];
 
-	if (!fp_on()) {
-		fp_chain_flat(module);
-		return;
-	}
-	before = FV[FV_FLAT];
 	fp_chain_flat(module);
-	fp_engine(FV[FV_FLAT] > before);
+	if (kind == KIND_OWN || (kind != KIND_NONE && (fw_variable_get(VAR_SA) == 1 || sa_offq() != 0)))
+		fp_engine(FV[FV_FLAT] > before, kind);
+}
+
+/* The snore and apnea components. APAP F&P holds them at 0. In the other automatic modes they belong to the mode;
+ * a rise of one of them is an event for SensAwake (it ends a descent or a stay at the awake pressure). */
+static void component(float *c, float before)
+{
+	int kind = fp_kind();
+	u32 sa;
+
+	if (kind == KIND_OWN) {
+		*c = 0.0f;
+	} else if (kind != KIND_NONE && *c > before && state_live()) {
+		sa = (S0 >> 27) & 3;
+		if (sa == DESC || sa == HOLD)
+			S0 = (S0 & ~(3u << 27)) | ((u32)RETURN << 27);
+	}
 }
 
 void fp_snore_step(void *module)
 {
+	float before = FV[FV_SNORE];
+
 	fp_chain_snore(module);
-	if (fp_on())
-		FV[FV_SNORE] = 0.0f;
+	component(&FV[FV_SNORE], before);
 }
 
 void fp_apnea_step(void *module)
 {
+	float before = FV[FV_APNEA];
+
 	fp_chain_apnea(module);
-	if (fp_on())
-		FV[FV_APNEA] = 0.0f;
+	component(&FV[FV_APNEA], before);
 }
 
-/* The sum routine reads the floor of the automatic pressure (float 0xC9), adds the components and keeps the result
- * between the floor and Max Pressure. During its pass the floor is lowered by the SensAwake descent (never below
- * 4 cmH2O) and put back afterwards. */
+/* The factory sum routine (0x080B9C54): automatic pressure (float 0x28) = floor (float 0xC9) + the three
+ * components, kept between the floor and Max Pressure; when the floor has risen since its last pass (it keeps the
+ * last floor in the module, offset 0x0C) it takes the rise off the components. During its pass the floor is lowered
+ * by the SensAwake descent and put back afterwards, in the variable and in the module, so that the way back of a
+ * descent is not taken for a rise of the floor. The result is not let below the awake pressure (or below the
+ * floor, if that is lower, as during the factory ramp). The floor itself is not limited: with the level above the
+ * minimum still in the components, it has to go below 4 for the pressure to come down at all. */
 void fp_sum_step(void *module)
 {
-	float floor;
+	float floor, low;
 	u32 offq;
 
-	if (!fp_on() || !state_live() || (offq = S3 >> 14) == 0) {
+	if (fp_kind() == KIND_NONE || (offq = sa_offq()) == 0) {
 		fp_chain_sum(module);
 		return;
 	}
 	floor = FV[FV_FLOOR];
 	FV[FV_FLOOR] = floor - (float)offq * (1.0f / Q);
-	if (FV[FV_FLOOR] < P_FLOOR)
-		FV[FV_FLOOR] = floor < P_FLOOR ? floor : P_FLOOR;
 	fp_chain_sum(module);
 	FV[FV_FLOOR] = floor;
+	SUM_FLOOR(module) = floor;
+	low = FV[FV_PSTART];                                   /* the awake pressure, as fp_engine() takes it */
+	if (low > FV[FV_PMIN])
+		low = FV[FV_PMIN];
+	if (low < P_FLOOR)
+		low = P_FLOOR;
+	if (low > floor)
+		low = floor;
+	if (FV[FV_AUTO] < low)
+		FV[FV_AUTO] = low;
 }

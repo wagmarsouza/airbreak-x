@@ -26,38 +26,38 @@
   {
     "path": "patches/All languages/from_v29a",
     "model": "ASV",
-    "input_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd",
-    "output_sha1": "73762180f9ee827376bf0e4fd287879d493f6a2b"
+    "input_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c",
+    "output_sha1": "85753eec2d2339c3a5b818105f1c1de1daf6130d"
   },
   {
     "path": "patches/All languages/from_v29a_fi",
     "model": "ASV",
-    "input_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd",
-    "output_sha1": "e82f365f2b6272f7017738ef49c56fc3ef576a33"
+    "input_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c",
+    "output_sha1": "2e3638dfac54e8c5592d3824bf0846911f2607d4"
   },
   {
     "path": "patches/All languages/from_v29a_italiano",
     "model": "ASV",
-    "input_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd",
-    "output_sha1": "fd3d0c649018175cbdd26d07ec24f73cca1498b3"
+    "input_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c",
+    "output_sha1": "0cdd8cfa28c8d111bbf54b136d69e7b3cc3ffbeb"
   },
   {
     "path": "patches/All languages/from_v29a_polski",
     "model": "ASV",
-    "input_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd",
-    "output_sha1": "e26fbd34ad4d7c10ec493266c65a0690b0e36804"
+    "input_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c",
+    "output_sha1": "91255fa747a39c751731d7fb2094d8199a82d108"
   },
   {
     "path": "patches/All languages/from_v29a_turkce_polski",
     "model": "ASV",
-    "input_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd",
-    "output_sha1": "7928bfcdd5ec161daa8a27a61dffc2136c9f0812"
+    "input_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c",
+    "output_sha1": "db28eed65b9235547cfafea7bc382e9d06c4c977"
   },
   {
     "path": "patches/All languages/from_v29a_universal",
     "model": "ASV",
-    "input_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd",
-    "output_sha1": "918272b95ca41c63cba236c0d5aad76805453ab4"
+    "input_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c",
+    "output_sha1": "ee81764b7590a96527f4efa3b3a3e2b4c7f67a70"
   },
   {
     "path": "patches/All languages",
@@ -68,14 +68,14 @@
   {
     "path": "patches/APAP F&P/from_v26",
     "model": "ASV",
-    "input_sha1": "f0d75233acd7d6611d4553d1f400f58fd327ba1f",
-    "output_sha1": "20c7dbaf5345af4e0c9835489508cb6cb6d19987"
+    "input_sha1": "21de25a69fae00670f875bd200da40ffdecb8bfb",
+    "output_sha1": "737f78435a1dd2b5c766b8b111d2efc03999698a"
   },
   {
     "path": "patches/APAP F&P",
     "model": "ASV",
     "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
-    "output_sha1": "2802bbcd1b15be34977ad988c0aa0c8dbe94c51f"
+    "output_sha1": "98a675133feb75e37688c1d77f6034cd34147114"
   },
   {
     "path": "patches/APAP Lowenstein/from_v22h",
@@ -170,14 +170,14 @@
   {
     "path": "patches/HFT/from_v27",
     "model": "ASV",
-    "input_sha1": "20c7dbaf5345af4e0c9835489508cb6cb6d19987",
-    "output_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd"
+    "input_sha1": "737f78435a1dd2b5c766b8b111d2efc03999698a",
+    "output_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c"
   },
   {
     "path": "patches/HFT",
     "model": "ASV",
     "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
-    "output_sha1": "787b282103d1f5ecb3bed87bfb730fd5f473855d"
+    "output_sha1": "3299f777d4411447edcf0b97e1ad76f4454f51b5"
   },
   {
     "path": "patches/KairosPAP/from_v22",

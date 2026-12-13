@@ -3,8 +3,8 @@
  "description": "Languages of the Language setting. The image has the text tables of seven languages (English, Francais, Deutsch, Italiano, Espanol, Portugues, Nederlands) but offers only the ones the configuration of the machine allows. Two reads of the mask of allowed languages (in the factory routine that tells whether an option may be offered and in the one that checks the language in use) are redirected to injected code, which changes the mask as this variant says; the configuration itself is not changed. The row name 'Target RH (%)', a text of the base package that was the same in every language, gets its translations. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). This variant: Italiano is offered and Francais is not; the Language page is the factory page, with four lines as before (English, Italiano, Espanol, Portugues). Input: the v29a ASV image (v27 + Mode HFT), build of 2026-11-23.",
  "models": {
   "ASV": {
-   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29a_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29i_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/findings/prova_fp/build/hft_pub_v27_ASV.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/findings/prova_fp/build/al_pub_v29a_it_ASV.bin"
   }
  },
  "regions": [

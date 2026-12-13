@@ -31,6 +31,27 @@ the outputs of the *Roof 12cmH2O* package (`from_v15/` and `from_v16_relocated/`
 they are named **v18** (v16 + Roof + Col. Palette) and **v19** (v17 + Roof + Col. Palette). This file
 describes the base variant; section 11 lists what differs in the other two.
 
+## Input images and credit (added 2026-12-12)
+
+The variant `.` of this patch starts from the base image of this collection, not from a factory image, and
+`apply_patch.py` refuses any input whose SHA-1 is not the expected one. From a factory image the path is:
+
+| Step | Model | SHA-1 |
+|---|---|---|
+| factory SX567-0401 image (not distributed here) | | `a348127fe65613e53b9f88a719a8a60c1ba4767d` |
+| + package *Base iVAPS+AutoEPAP* | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |
+| + this patch, variant `.` | ASV | `d3feafab758399760d506f62b2a0704ba407bb45` |
+| + package *Base iVAPS+AutoEPAP* | ForHer | `9b102de94cf89526c13b378a76b1572d61f1d0f7` |
+| + this patch, variant `.` | ForHer | `dc07717f507b439f2fc1f593153a511f2d75ac01` |
+
+The base image is the output of **airbreak-plus**
+([m-kozlowski/airbreak-plus](https://github.com/m-kozlowski/airbreak-plus), MIT licence), which builds on
+**Airbreak** ([osresearch/airbreak](https://github.com/osresearch/airbreak)); the *Base iVAPS+AutoEPAP* package
+repackages that output as a byte-exact patch and lists the airbreak-plus option set that produces it. This patch
+was built and checked on that base (the sites it shares with the base are listed by `tools/check_stack.py`
+where the package has that tool); a factory image patched with a smaller airbreak-plus option set was not tried.
+Nothing else of this package changed on this date.
+
 ## 1. Contents of this folder
 
 | Path | What it is |

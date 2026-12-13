@@ -40,3 +40,18 @@ python patches/check_coexistence.py --stock /path/to/stock.bin
 ```
 
 The transition tester rebuilds reachable outputs in memory and checks reversal. An unreachable historical input is reported as untested. It does not emulate therapy or validate pressure delivery. Historical source-rebuilding scripts may refer to external toolchains/emulators and workstation paths replaced by `USER`; adapt these explicitly. The file patchers and patch payload paths remain package-relative.
+
+## Applying one package on its own
+
+No package starts from a factory image. Each one has a variant in its top folder (`.`) whose input is the **base image**, so that it can be applied alone:
+
+```sh
+python "patches/Base iVAPS+AutoEPAP/apply_patch.py" --model ASV stock.bin base.bin
+python "patches/KairosPAP/apply_patch.py" base.bin base_kpap.bin
+```
+
+The base image is the output of [airbreak-plus](https://github.com/m-kozlowski/airbreak-plus) (MIT licence), which builds on [Airbreak](https://github.com/osresearch/airbreak); the *Base iVAPS+AutoEPAP* package repackages that output byte for byte and lists the airbreak-plus option set that produces it. Each package README states, in its first section, the path from the factory image and what the package uses of airbreak-plus. A factory image patched with a different airbreak-plus option set is not a supported input: the tools check the exact SHA-1.
+
+Two packages are exceptions. *Learn Targets* starts from the output of *Full iVAPS+AutoEPAP* (the menu it extends), so it needs that package first. *Sd_Relief* is an archived package for an input that is no longer produced.
+
+The folders named `from_...` hold the same patch for an input further along the documented chain (see [compatibility](compatibility.md)); they are not needed to apply a package alone. The variants on the base image are tested one at a time: applying several of them in sequence on the same image is not supported unless a `from_...` variant exists for that input.

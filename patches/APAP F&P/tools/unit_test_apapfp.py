@@ -13,8 +13,12 @@ afterwards. Whatever an earlier package put at those pointers runs too. Stand-in
   factory snore step 0x080B2F88 / apnea step 0x080B96F4   write marker values (0.7 / 0.9) into their components
   factory sum step 0x080B9C54               records the floor it is given and writes floor + components, kept below Max Pressure
   the patient                               a flow wave built by the test (period, volume, irregular stretches)
+  With real_sum the factory sum routine itself runs (its code needs nothing but the therapy variables and its module).
 Scenarios:
-  control    flag clear, or Mode not AutoSet: only what was there before runs; the state words are not touched
+  control    a mode without SensAwake, or an automatic mode with SensAwake Off: only what was there before runs; the state
+             words are not touched
+  guest      SensAwake in Mode AutoSet, AutoSet for Her and APAP: payload = model on every pass; the components of the mode
+             are never written; the pressure the sum routine gives, with the stand-in and with the factory routine
   rules      each rule on its own, with the numbers it must produce (R1 .. R9 of the model)
   night      40 minutes of breathing with random events and irregular stretches, SensAwake On
   kpap       (images with the KairosPAP package) the routine at the pointer 0x080F93D0, every pass of 10 ms, with a stand-in for
@@ -41,12 +45,23 @@ SLOT_FINAL, FAB_FINAL, V_KPAP = 0x080F93D0, 0x080BC992, 0x23D
 OPT_LOAD, OPT_COMMIT = 0x0806A4E6, 0x0806AE3A
 MOP, V_FP, V_SA, V_OA, V_HYP, V_PCV = 0x20D, 0x98, 0x99, 0x121, 0x117, 0x1F5
 MODE_DESC = 0x08008584
+REGISTRY, V_LOW = 0x0806377E, 0x0239
 STATE_F = (0xAF, 0xB0, 0xB1, 0xB3, 0xB4, 0xB5); STATE_I = (0x64, 0x66)
 GARBAGE = 0x5A5A0000
 
 img = open(sys.argv[1], 'rb').read()
 PATCHED = struct.unpack_from('<I', img, SLOT_SUM - BASE)[0] & ~1 != FAB_SUM
 N_MODES = img[MODE_DESC + 9 - BASE]; MODE_FP = N_MODES - 1
+
+
+def _registry(image):
+    t = REGISTRY - BASE; out = {}
+    while image[t] != 0xFF:
+        c, kind, var, mask = struct.unpack_from('<BBHI', image, t); out[var] = mask; t += 8
+    return out
+
+
+LOW = _registry(img).get(V_LOW) == 1 << 2                             # the image has the APAP Lowenstein package (Mode APAP = its response)
 results = []
 
 
@@ -55,7 +70,7 @@ def check(name, cond, detail=''):
 
 
 class Sim:
-    def __init__(self, mode=1, flag=1, sa=1, pmin=7.0, pmax=13.0, pstart=4.0, ramp=0, hold=0, image=None):
+    def __init__(self, mode=1, flag=1, sa=1, pmin=7.0, pmax=13.0, pstart=4.0, ramp=0, hold=0, image=None, keep=False, real_sum=False):
         uc = self.uc = Uc(UC_ARCH_ARM, UC_MODE_THUMB | UC_MODE_MCLASS)
         image = image or img
         uc.mem_map(BASE, 0x100000); uc.mem_write(BASE, image)
@@ -65,6 +80,9 @@ class Sim:
         self.entry = [struct.unpack_from('<I', img, s - BASE)[0] & ~1 for s in (SLOT_FLAT, SLOT_SNORE, SLOT_APNEA, SLOT_SUM)]
         self.vars = {MOP: mode, V_FP: flag, V_SA: sa, V_OA: 0, V_HYP: 0}; self.sets = []
         self.fl = 0; self.calls = [0, 0, 0, 0]; self.floor_seen = None; self.stored = None; self.commits = []
+        # keep: the snore and apnea components stay from pass to pass and their stand-ins add sn_add / ap_add (a mode that keeps
+        # its own components) ; real_sum: the factory sum routine runs instead of its stand-in
+        self.keep = keep; self.real_sum = real_sum; self.sn_add = 0.0; self.ap_add = 0.0; self.phase = None; self.snap = None
         for a, fn in ((VAR_GET, self._get), (VAR_SET, self._set), (FAB_FLAT, self._flat), (FAB_SNORE, self._snore), (FAB_APNEA, self._apnea),
                       (FAB_SUM, self._sum), (OPT_LOAD, self._load), (OPT_COMMIT, self._commit), (FAB_FINAL, self._final)):
             uc.hook_add(UC_HOOK_CODE, fn, begin=a, end=a)
@@ -75,7 +93,10 @@ class Sim:
 
     def _ret(self, uc): uc.reg_write(UC_ARM_REG_PC, uc.reg_read(UC_ARM_REG_LR) | 1)
     def _get(self, uc, addr, size, _):
-        uc.reg_write(UC_ARM_REG_R0, self.vars.get(uc.reg_read(UC_ARM_REG_R0) & 0xFFFF, 0) & 0xFFFFFFFF); self._ret(uc)
+        k = uc.reg_read(UC_ARM_REG_R0) & 0xFFFF
+        if k == V_SA and self.phase == 0:                                 # asked right after the chained flattening step: what the engine finds
+            self.snap = (self.fv(0xA2), F(F(self.fv(0xA2) + self.fv(0xD5)) + self.fv(0x2B)))
+        uc.reg_write(UC_ARM_REG_R0, self.vars.get(k, 0) & 0xFFFFFFFF); self._ret(uc)
     def _set(self, uc, addr, size, _):
         k, v = uc.reg_read(UC_ARM_REG_R0) & 0xFFFF, uc.reg_read(UC_ARM_REG_R1)
         self.vars[k] = v; self.sets.append((k, v)); self._ret(uc)
@@ -83,11 +104,20 @@ class Sim:
         self.calls[0] += 1
         if self.fl: self.sfv(0xA2, self.fv(0xA2) + F(0.3))
         self._ret(uc)
-    def _snore(self, uc, addr, size, _): self.calls[1] += 1; self.sfv(0xD5, 0.7); self._ret(uc)
-    def _apnea(self, uc, addr, size, _): self.calls[2] += 1; self.sfv(0x2B, 0.9); self._ret(uc)
+    def _snore(self, uc, addr, size, _):
+        self.calls[1] += 1
+        if not self.keep: self.sfv(0xD5, 0.7)
+        elif self.sn_add: self.sfv(0xD5, self.fv(0xD5) + F(self.sn_add))
+        self._ret(uc)
+    def _apnea(self, uc, addr, size, _):
+        self.calls[2] += 1
+        if not self.keep: self.sfv(0x2B, 0.9)
+        elif self.ap_add: self.sfv(0x2B, self.fv(0x2B) + F(self.ap_add))
+        self._ret(uc)
     def _sum(self, uc, addr, size, _):
         self.calls[3] += 1
         fl = self.fv(0xC9); self.floor_seen = fl
+        if self.real_sum: return                                         # not diverted: the factory routine runs
         self.sfv(0x28, min(F(fl + self.fv(0xA2) + self.fv(0xD5) + self.fv(0x2B)), self.fv(0x09))); self._ret(uc)
     def _final(self, uc, addr, size, _):                              # factory: command = min(pressure + relief term, ceiling) + offset
         self.sfv(0x2A, F(min(F(self.fv(0x2D) + self.fv(0x29)), self.fv(0x0D)) + self.fv(0x34))); self._ret(uc)
@@ -116,8 +146,10 @@ class Sim:
     def tick(self, flow, fl=0):
         """one pass of 100 ms: the four module steps, as the therapy loop calls them"""
         self.siv(0, self.iv(0) + 10); self.sfv(0x25, flow); self.fl = fl
-        self.sfv(0xD5, 0.0); self.sfv(0x2B, 0.0)
-        for e in self.entry: self.call(e)
+        if not self.keep: self.sfv(0xD5, 0.0); self.sfv(0x2B, 0.0)
+        self.snap = None
+        for n, e in enumerate(self.entry): self.phase = n; self.call(e)
+        self.phase = None
 
 
 class Patient:
@@ -138,10 +170,14 @@ class Patient:
         return f, end
 
 
-def run(sim, model, pat, ticks, script=None, name='', quiet=False, post=None):
+def run(sim, model, pat, ticks, script=None, name='', quiet=False, post=None, kind='own'):
     """drives payload and model with the same inputs; script(tick, sim, pat, ctx) may change settings, counters and the patient.
-    Returns the list of per-pass targets and the number of passes that differed."""
-    bad = 0; first = None; out = []; ctx = {'fl_breath': 0, 'breath': 0}
+    kind: 'own' = APAP F&P; 'guest' / 'steps' = another automatic mode (see fp_model.py). Checked on EVERY pass: the eight state
+    words and the volume, the floor the sum routine is given and the floor left afterwards (in the variable and, during a
+    descent, in the sum module), the automatic pressure, and - own - the level and the two components held at 0, - guest - that
+    the flattening component is as the chained step left it and that no state word is written while the engine has nothing to do.
+    Returns the list of per-pass automatic pressures and the number of passes that differed."""
+    bad = 0; first = None; out = []; ctx = {'fl_breath': 0, 'breath': 0}; own = kind == 'own'
     for k in range(ticks):
         if script: script(k, sim, pat, ctx)
         flow, end = pat.flow()
@@ -150,25 +186,42 @@ def run(sim, model, pat, ticks, script=None, name='', quiet=False, post=None):
         if end:
             ctx['breath'] += 1
             pat.begin()
-        floor0 = sim.fv(0xC9)
+        floor0 = sim.fv(0xC9); a2_0 = sim.fv(0xA2); sn0 = sim.fv(0xD5); ap0 = sim.fv(0x2B); state0 = sim.state()
         sim.tick(flow, fl)
-        inp = dict(now=sim.iv(0), flow=flow, fl=fl, oa=sim.vars[V_OA], hyp=sim.vars[V_HYP], hold=sim.iv(0x76), pmin=sim.fv(0x0A), pmax=sim.fv(0x09),
-                   pstart=sim.fv(0x05), ramp=1 if struct.unpack('<i', struct.pack('<I', sim.iv(0x03)))[0] >= 1 else 0, sa_on=sim.vars[V_SA])
-        above, offq = model.step(inp)
-        words, vacc = model.words()
+        now = sim.iv(0); offq = 0; okk = True
+        if own:
+            ran = True; flm = fl; comps = 0.0; a2s = None
+        else:
+            a2s, comps = sim.snap if sim.snap else (sim.fv(0xA2), 0.0)
+            flm = 1 if a2s > a2_0 else 0
+            ran = sim.vars[V_SA] == 1 or (model.valid and ((now - model.last) & 0xFFF) <= 50 and model.offq != 0)
+        if ran:
+            inp = dict(now=now, flow=flow, fl=flm, oa=sim.vars[V_OA], hyp=sim.vars[V_HYP], hold=sim.iv(0x76), pmin=sim.fv(0x0A), pmax=sim.fv(0x09),
+                       pstart=sim.fv(0x05), ramp=1 if struct.unpack('<i', struct.pack('<I', sim.iv(0x03)))[0] >= 1 else 0, sa_on=sim.vars[V_SA], kind=kind, comps=comps)
+            above, offq = model.step(inp)
+            if not own and (sim.fv(0xD5) > sn0 or sim.fv(0x2B) > ap0): model.component_event(now * 0.01)
+            words, vacc = model.words()
         fl_exp = floor0
+        if offq: fl_exp = F(floor0 - F(F(offq) * F(1.0 / 16384.0)))
+        auto = min(F(fl_exp + sim.fv(0xA2) + sim.fv(0xD5) + sim.fv(0x2B)), sim.fv(0x09))
         if offq:
-            fl_exp = F(floor0 - F(F(offq) * F(1.0 / 16384.0)))
-            if fl_exp < F(4.0): fl_exp = floor0 if floor0 < F(4.0) else F(4.0)
+            low = min(sim.fv(0x05), sim.fv(0x0A))                            # the awake pressure: Start Pressure, not above Min Pressure, not below 4
+            if low < F(4.0): low = F(4.0)
+            if low > floor0: low = floor0
+            if auto < low: auto = low
+            okk = okk and F(struct.unpack('<f', sim.uc.mem_read(MODULE + 0x0C, 4))[0]) == floor0
         if post: post(k, sim, flow)
         sw, sv = sim.state()
-        okk = (sim.fv(0xA2) == above and sw == words and sv.tobytes() == vacc.tobytes() and sim.floor_seen == fl_exp and sim.fv(0xC9) == floor0
-               and sim.fv(0xD5) == F(0.0) and sim.fv(0x2B) == F(0.0))
+        if ran: okk = okk and sw == words and sv.tobytes() == vacc.tobytes()
+        else: okk = okk and (sw, sv.tobytes()) == (state0[0], state0[1].tobytes())
+        okk = okk and sim.floor_seen == fl_exp and sim.fv(0xC9) == floor0 and (sim.real_sum or sim.fv(0x28) == auto)
+        if own: okk = okk and sim.fv(0xA2) == above and sim.fv(0xD5) == F(0.0) and sim.fv(0x2B) == F(0.0)
+        else: okk = okk and sim.fv(0xA2) == a2s
         if not okk:
             bad += 1
             if first is None:
-                first = 'pass %d: level %.3f / %.3f ; floor %.4f / %.4f ; words %s / %s ; vacc %r / %r' % (k, sim.fv(0xA2), above, sim.floor_seen, fl_exp,
-                        ' '.join('%08X' % x for x in sw), ' '.join('%08X' % x for x in words), sv, vacc)
+                first = 'pass %d: ran %s ; 0xA2 %.3f ; floor %.4f / %.4f ; auto %.4f / %.4f ; words %s / %s ; vacc %r' % (k, ran, sim.fv(0xA2), sim.floor_seen, fl_exp,
+                        sim.fv(0x28), auto, ' '.join('%08X' % x for x in sw), ' '.join('%08X' % x for x in (words if ran else state0[0])), sv)
         out.append(float(sim.fv(0x28)))
     if not quiet: check('%s: payload = model on every pass (%d passes)' % (name, ticks), bad == 0, first or '')
     return out, bad
@@ -178,8 +231,11 @@ def at(out, tick): return out[tick]
 
 
 def scenario_control():
-    for label, mode, flag in (('Mode AutoSet, flag clear', 1, 0), ('Mode CPAP, flag set', 0, 1), ('Mode S, flag set', 3, 1)):
-        s = Sim(mode=mode, flag=flag); pat = Patient()
+    for label, mode, flag, sa in (('Mode AutoSet, flag clear, SensAwake Off', 1, 0, 0), ('Mode APAP, SensAwake Off', 2, 0, 0), ('Mode AutoSet for Her, SensAwake Off', 11, 0, 0),
+                                  ('Mode AutoSet for Her, the bits of the other modes set in 0x0098, SensAwake Off', 11, 0x1E, 0),
+                                  ('Mode CPAP, flag set, SensAwake On', 0, 1, 1), ('Mode S, flag set, SensAwake On', 3, 1, 1), ('Mode ASV, SensAwake On', 7, 0, 1)):
+        if mode == 2 and LOW: continue                                # Mode APAP of the APAP Lowenstein package keeps its own level: see the guest scenario
+        s = Sim(mode=mode, flag=flag, sa=sa); pat = Patient()
         before = s.state()
         for k in range(300):
             flow, end = pat.flow()
@@ -388,9 +444,9 @@ KP_WORDS = ((0x08, 'i'), (0x41, 'i'), (0x21, 'f'))                 # state of Ka
 KM_WORDS = ((0x65, 'i'), (0x67, 'i'), (0x68, 'i'))                 # state of the layer in Mode APAP / AutoSet for Her
 
 
-def final_run(mode, kpap, passes=4000, flag=0, image=None, base=10.0, runmode=2):
+def final_run(mode, kpap, passes=4000, flag=0, image=None, base=10.0, runmode=2, softpap=1):
     """the routine at 0x080F93D0 on every pass of 10 ms, breathing 15 / min ; returns the commands and the six words"""
-    s = Sim(mode=mode, flag=flag, image=image); s.vars[V_KPAP] = kpap; s.siv(0x6F, runmode)
+    s = Sim(mode=mode, flag=flag, image=image); s.vars[V_KPAP] = kpap; s.siv(0x6F, runmode); s.vars[0x23A] = softpap     # softPAP of APAP Lowenstein: 0 = On, 1 = Off
     for n, t in KP_WORDS + KM_WORDS:
         if t == 'i': s.siv(n, 0x70000000 | n)
         else: s.sfw(n, 0x70000000 | n)
@@ -425,6 +481,14 @@ def scenario_kpap(ref_image):
     for mode, runmode, name in ((3, 4, 'S'), (7, 6, 'ASV'), (9, 9, 'iVAPS'), (11, 1, 'AutoSet for Her but CPAP running mode')):
         c, wc, _ = final_run(mode, 1, runmode=runmode)
         check('kpap: Mode %s, KPAP On: factory command on every pass, no word touched' % name, all(f32(x) == 10.0 for x in c) and wc == [0x70000008, 0x70000041, 0x70000021, 0x70000065, 0x70000067, 0x70000068])
+    if LOW:                                                              # one comfort layer at a time
+        # 2026-12-05, owner's rule: KPAP On holds softPAP at Off. Until then it was the other way round (softPAP On silenced
+        # KPAP and this test asked for the factory command). Only this routine is run here; that softPAP itself gives
+        # nothing is tested with the whole chain running in lock_check.py and trilevel_check.py.
+        c, wc, _ = final_run(2, 1, softpap=0); b2, wb2, _ = final_run(2, 1)
+        check('kpap: Mode APAP with the softPAP setting On (APAP Lowenstein): KPAP acts all the same - commands and words equal to the run with softPAP Off', c == b2 and wc == wb2 and min(f32(x) for x in c) < 9.0)
+        c, wc, _ = final_run(11, 1, softpap=0)
+        check('kpap: Mode AutoSet for Her with that variable at 0: KPAP still acts (the rule is for Mode APAP only)', min(f32(x) for x in c) < 9.0)
     lo5, _, _ = final_run(11, 1, base=5.0)
     check('kpap: Mode AutoSet for Her at 5 cmH2O: no relief (the layer gives none at 5 and below)', all(f32(x) == 5.0 for x in lo5))
     # KPAP together with the APAP F&P engine: the engine still equals the model on every pass while KPAP gives relief
@@ -451,7 +515,7 @@ def scenario_menu(symfile):
     print('   page order: ' + ', '.join(NAMES[o] for o in order))
     SET = 0x20018000
     def menu(mode, flag, pcv=0):
-        s = Sim(mode=mode, flag=flag); s.vars[V_PCV] = pcv
+        s = Sim(mode=mode, flag=flag, sa=0); s.vars[V_PCV] = pcv
         s.uc.mem_write(SET, b'\x00' * 0x40); return s
     cur = lambda s: s.uc.mem_read(SET + 4 + 0x15, 1)[0]
     setcur = lambda s, v: s.uc.mem_write(SET + 4 + 0x15, bytes([v]))
@@ -484,6 +548,25 @@ def scenario_menu(symfile):
         setcur(s, pos[MODE_FP]); s.call(sym['fp_set_commit'], SET)
         check('menu (with PCV): choosing APAP F&P from PCV clears the PCV flag', s.vars[MOP] == 1 and s.vars[V_FP] == 1 and s.vars[V_PCV] == 0 and s.commits == [1],
               'Mode %d PCV %d FP %d' % (s.vars[MOP], s.vars[V_PCV], s.vars[V_FP]))
+    # SensAwake: one choice per mode. The row edits variable 0x0099 (the mode in use); bits 1 to 4 of 0x0098 remember AutoSet, APAP,
+    # AutoSet for Her and APAP F&P; bit 0 is still the APAP F&P flag
+    def go(s, option):
+        s.call(sym['fp_set_load'], SET); setcur(s, pos[option]); s.call(sym['fp_set_commit'], SET)
+    s = menu(1, 0); s.vars[V_SA] = 1; trail = []
+    go(s, 2); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))                       # AutoSet (On) -> APAP: AutoSet remembered On, APAP shows Off
+    go(s, 11); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))                      # -> AutoSet for Her: Off
+    s.vars[V_SA] = 1; go(s, MODE_FP); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))   # For Her set On -> APAP F&P: flag, Off
+    s.vars[V_SA] = 1; go(s, 9); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))     # APAP F&P set On -> iVAPS: flag cleared, the four bits kept
+    go(s, 1); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))                       # -> AutoSet: On again
+    go(s, 2); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))                       # -> APAP: Off
+    go(s, 11); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))                      # -> AutoSet for Her: On
+    go(s, MODE_FP); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))                 # -> APAP F&P: On
+    s.vars[V_SA] = 0; go(s, 1); trail.append((s.vars[MOP], s.vars[V_FP], s.vars[V_SA]))     # APAP F&P set Off -> AutoSet: still On there
+    want = [(2, 0x02, 0), (11, 0x02, 0), (1, 0x0B, 0), (9, 0x1A, 1), (1, 0x1A, 1), (2, 0x1A, 0), (11, 0x1A, 1), (1, 0x1B, 1), (1, 0x0A, 1)]
+    check('menu: SensAwake is one choice per mode - leaving a mode remembers its choice (bits 1 to 4 of 0x0098), entering a mode shows the one remembered for it',
+          trail == want, ' '.join('(%d,%02X,%d)' % t for t in trail))
+    s = menu(7, 0); s.vars[V_SA] = 1; go(s, 3)
+    check('menu: between two modes without SensAwake (ASV -> S) nothing of it is written', s.vars[V_FP] == 0 and s.vars[V_SA] == 1 and not [x for x in s.sets if x[0] in (V_FP, V_SA)], str(s.sets))
     # the two routines that fetch a text by the option number are given the option, and the position is put back
     seen = []
     s = menu(7, 0); ROW = 0x20018100
@@ -504,6 +587,127 @@ def scenario_menu(symfile):
     check('menu: the text of the option being shown is fetched by the option of the position', okt and len(seen2) == N_MODES, str(seen2))
 
 
+def _awake(pat, rnd):
+    """irregular, large breaths: what the detector takes for an awake patient"""
+    if pat.k == 0:
+        pat.period = rnd.choice((20, 26, 34, 48, 62)); pat.vol = rnd.choice((650.0, 900.0, 1100.0)); pat.begin()
+
+
+def _descent(mode, flag, kind, real_sum, pmin=7.0, pstart=4.0, ticks=4400, quiet=False, name=''):
+    """a level above the minimum, then awake breathing (a descent to the awake pressure), a stay, and a hypopnea at pass 3400.
+    The response of the APAP Lowenstein package answers nothing before its first epoch (124 s) is over: there the run starts 1400
+    passes earlier, and those passes are left out of the list that is returned."""
+    rnd = random.Random(7); t0 = 1400 if kind == 'steps' else 0
+    s = Sim(mode=mode, flag=flag, sa=1, pmin=pmin, pmax=16.0, pstart=pstart, ramp=1, keep=kind != 'own', real_sum=real_sum); m = M.Model(); pat = Patient(period=38, vol=420.0)
+    def sc(k, sim, pat, ctx):
+        k -= t0
+        if kind == 'own':
+            if k in (100, 250, 400): sim.vars[V_HYP] += 1                 # three answers of +1.0
+        else:
+            if k in (100, 300, 500): ctx['fl_breath'] = 1                 # single flow-limited breaths: the mode raises its component
+            if k == 200: sim.vars[V_HYP] += 1
+            if k == 400: sim.sn_add = 0.4
+            if k == 401: sim.sn_add = 0.0
+        if 700 <= k < 3600: _awake(pat, rnd)
+        if k == 3600: pat.period = 38; pat.vol = 420.0
+        if k == 3400: sim.vars[V_HYP] += 1
+    out, bad = run(s, m, pat, ticks + t0, sc, name, quiet=quiet, kind=kind)
+    return out[t0:], bad, s, m
+
+
+def scenario_guest():
+    modes = [('Mode AutoSet', 1, 'guest'), ('Mode AutoSet for Her', 11, 'guest'), ('Mode APAP (APAP Lowenstein response)' if LOW else 'Mode APAP', 2, 'steps' if LOW else 'guest')]
+    for label, mode, kind in modes:
+        # the therapy starts at the awake pressure and stays there until an event; then back at 0.12 cmH2O/s
+        s = Sim(mode=mode, flag=0, sa=1, keep=True); m = M.Model(); pat = Patient()
+        def sc(k, sim, pat, ctx):
+            if k == 600: sim.vars[V_HYP] += 1
+        out, bad = run(s, m, pat, 1500, sc, 'guest %s: start at the awake pressure, a hypopnea' % label, kind=kind)
+        comps = float(s.fv(0xA2) + s.fv(0xD5) + s.fv(0x2B)); k1 = next(k for k in range(600, 1500) if out[k] > 4.01)
+        rate = (out[k1 + 120] - out[k1 + 20]) / 10.0
+        check('  %s: 4.0 until the hypopnea, then back at 0.12 cmH2O/s to Min Pressure + what the mode added (%.2f)' % (label, 7.0 + comps),
+              bad == 0 and all(abs(x - 4.0) < 1e-6 for x in out[2:600]) and abs(rate - 0.12) < 0.004 and abs(out[-1] - (7.0 + comps)) < 1e-3 and m.sa == M.ASLEEP,
+              'back from pass %d ; rate %.4f ; end %.3f' % (k1, rate, out[-1]))
+        # a level above the minimum kept by the mode: descent in a ramp, stay, event, back to where the mode has the pressure
+        out, bad, s, m = _descent(mode, 0, kind, False, name='guest %s: descent from a level above the minimum, stay, hypopnea' % label)
+        comps = float(s.fv(0xA2) + s.fv(0xD5) + s.fv(0x2B)); top = max(out[600:700]); kd = next(k for k in range(700, 3400) if out[k] < top - 0.01)
+        kh = next(k for k in range(kd, 3400) if abs(out[k] - 4.0) < 1e-4); jump = max(abs(out[k] - out[k - 1]) for k in range(kd, kh + 1))
+        check('  %s: from %.2f down to 4.0 in a ramp (largest move in one pass %.3f), 4.0 until the hypopnea, back to %.2f' % (label, top, jump, 7.0 + comps),
+              bad == 0 and top > 7.5 and jump <= 0.0201 and all(abs(x - 4.0) < 2e-3 for x in out[kh:3400]) and abs(out[-1] - (7.0 + comps)) < 1e-3 and m.sa == M.ASLEEP,
+              'descent from pass %d to %d ; pass 3399 %.3f ; end %.3f ; components %.3f' % (kd, kh, out[3399], out[-1], comps))
+        outr, badr, sr, mr = _descent(mode, 0, kind, True, quiet=True)
+        check('  %s: the same run with the FACTORY sum routine running: the same automatic pressure on every pass' % label, badr == 0 and outr == out,
+              'differing passes %d ; first %s' % (sum(1 for a, b in zip(out, outr) if a != b), next(((k, a, b) for k, (a, b) in enumerate(zip(out, outr)) if a != b), None)))
+        if kind == 'guest':
+            # at the awake pressure: a rise of the snore component, or three flow-limited breaths in a row, bring the pressure back
+            for what in ('snore', 'three flow-limited breaths'):
+                s = Sim(mode=mode, flag=0, sa=1, keep=True); m = M.Model(); pat = Patient()
+                def sc(k, sim, pat, ctx, what=what):
+                    if what == 'snore': sim.sn_add = 0.25 if k == 500 else 0.0
+                    elif k == 500: ctx['fl_breath'] = 3
+                    if k == 300: ctx['fl_breath'] = 2                     # two in a row are not an event
+                out, bad = run(s, m, pat, 1300, sc, quiet=True, kind=kind)
+                comps = float(s.fv(0xA2) + s.fv(0xD5) + s.fv(0x2B))
+                check('  %s: at the awake pressure, %s -> back to %.2f ; two flow-limited breaths before it -> still 4.0' % (label, what, 7.0 + comps),
+                      bad == 0 and abs(out[499] - 4.0) < 2e-3 and comps > 0.5 and abs(out[-1] - (7.0 + comps)) < 1e-3 and m.sa == M.ASLEEP, 'pass 499 %.3f ; end %.3f ; differing %d' % (out[499], out[-1], bad))
+        # SensAwake turned Off during a stay: back; after that the engine has nothing to do and writes nothing
+        s = Sim(mode=mode, flag=0, sa=1, keep=True); m = M.Model(); pat = Patient()
+        def sc(k, sim, pat, ctx):
+            if k == 400: sim.vars[V_SA] = 0
+        out, bad = run(s, m, pat, 1200, sc, quiet=True, kind=kind)
+        before = s.state()
+        for k in range(100):
+            flow, end = pat.flow()
+            if end: pat.begin()
+            s.tick(flow, 0)
+        check('  %s: SensAwake turned Off at the awake pressure -> back to Min Pressure ; from then on no state word is written' % label,
+              bad == 0 and abs(out[-1] - 7.0) < 1e-6 and s.state()[0] == before[0], 'end %.3f ; differing %d' % (out[-1], bad))
+        # a night: random events, components that come and go, irregular stretches, SensAwake toggled
+        rnd = random.Random(20261128 + mode)
+        s = Sim(mode=mode, flag=0, sa=1, pmin=6.0, pmax=14.0, pstart=4.4, hold=1, keep=True); m = M.Model(); pat = Patient(period=38, vol=420.0); st = {'awake': 0}
+        def sc(k, sim, pat, ctx):
+            if k == 150: sim.siv(0x76, 0)
+            sim.sn_add = 0.0; sim.ap_add = 0.0
+            if pat.k == 0:
+                if st['awake'] > 0:
+                    st['awake'] -= 1
+                    pat.period = rnd.choice((20, 26, 34, 48, 62)); pat.vol = rnd.choice((300.0, 650.0, 900.0, 1100.0))
+                else:
+                    pat.period = 38 + rnd.randint(-2, 2); pat.vol = 420.0 + rnd.uniform(-30, 30)
+                    if rnd.random() < 0.03: st['awake'] = rnd.randint(4, 60)
+                    if rnd.random() < 0.02: ctx['fl_breath'] = rnd.randint(1, 5)
+                pat.begin()
+            r = rnd.random()
+            if r < 0.0006: sim.vars[V_HYP] += 1
+            elif r < 0.0012: sim.vars[V_OA] += 1
+            elif r < 0.0014: sim.vars[V_SA] ^= 1
+            elif r < 0.0020: sim.sn_add = 0.3
+            elif r < 0.0024: sim.ap_add = 0.5
+            if k % 600 == 599:                                            # the components of the mode come down with time
+                for n in (0xA2, 0xD5, 0x2B): sim.sfv(n, sim.fv(n) * F(0.7))
+        out, bad = run(s, m, pat, 24000, sc, 'guest %s: night (40 min, random events, components that come and go, SensAwake toggled)' % label, kind=kind)
+        sa = sum(1 for t, x in m.log if x == 'sa'); back = sum(1 for t, x in m.log if x == 0)
+        check('  %s: the night exercised SensAwake' % label, sa >= 2 and back >= 2 and min(out) < 5.0, 'detections %d ; events that ended a descent or stay %d ; pressure %.2f .. %.2f' % (sa, back, min(out), max(out)))
+    # APAP F&P itself with the factory sum routine: the descent is a ramp (it was a hold and a jump while the floor was limited at 4)
+    for pmin in (4.0, 7.0):
+        out, bad, s, m = _descent(1, 1, 'own', False, pmin=pmin, quiet=True)
+        outr, badr, sr, mr = _descent(1, 1, 'own', True, pmin=pmin, quiet=True)
+        top = max(out[600:700]); kd = next(k for k in range(700, 3400) if out[k] < top - 0.01); kh = next(k for k in range(kd, 3400) if abs(out[k] - 4.0) < 1e-4)
+        jump = max(abs(outr[k] - outr[k - 1]) for k in range(kd, kh + 1))
+        check('APAP F&P, Min Pressure %.1f, FACTORY sum routine: descent from %.1f to 4.0 in a ramp (largest move in one pass %.3f) ; same pressure as with the stand-in on every pass ; after the hypopnea back to Min Pressure' % (pmin, top, jump),
+              bad == 0 and badr == 0 and outr == out and abs(top - (pmin + 3.0)) < 1e-6 and jump <= 0.0201 and abs(out[-1] - pmin) < 1e-6,
+              'descent pass %d to %d ; end %.3f ; differing passes %d' % (kd, kh, out[-1], sum(1 for a, b in zip(out, outr) if a != b)))
+    # during the factory ramp the floor is already below Min Pressure: a descent does not take the pressure below the awake pressure
+    for label, mode, flag, kind in (('APAP F&P', 1, 1, 'own'), ('Mode AutoSet', 1, 0, 'guest')):
+        rnd = random.Random(11); s = Sim(mode=mode, flag=flag, sa=1, pmin=10.0, pmax=16.0, pstart=6.0, ramp=1, keep=kind != 'own'); m = M.Model(); pat = Patient()
+        s.sfv(0xC9, 6.5)
+        def sc(k, sim, pat, ctx):
+            if k >= 200: _awake(pat, rnd)
+        out, bad = run(s, m, pat, 2500, sc, quiet=True, kind=kind)
+        check('%s, floor at 6.5 as in a ramp (Start Pressure 6.0, Min Pressure 10.0): the descent stops at 6.0, the awake pressure' % label,
+              bad == 0 and out[100] == 6.5 and min(out) == 6.0 and out[-1] == 6.0 and m.sa in (M.DESC, M.HOLD), 'pass 100 %.3f ; lowest %.3f ; end %.3f ; differing %d' % (out[100], min(out), out[-1], bad))
+
+
 if __name__ == '__main__':
     print('image: %d Mode options ; %s' % (N_MODES, 'APAP F&P present' if PATCHED else 'APAP F&P NOT present'))
     if not PATCHED:
@@ -514,7 +718,7 @@ if __name__ == '__main__':
             s.tick(flow, 0)
         check('image without the patch: nothing to run (state words untouched, factory steps run)', s.state()[0] == before[0] and s.calls == [100] * 4)
     else:
-        scenario_control(); scenario_rules(); scenario_night()
+        scenario_control(); scenario_rules(); scenario_night(); scenario_guest()
         if struct.unpack_from('<I', img, SLOT_FINAL - BASE)[0] & ~1 != FAB_FINAL:
             scenario_kpap(open(sys.argv[3], 'rb').read() if len(sys.argv) > 3 else None)
         if len(sys.argv) > 2: scenario_menu(sys.argv[2])

@@ -1,5 +1,98 @@
 # Mode APAP F&P (auto-adjusting pressure after the SleepStyle+ Auto, with SensAwake) for SX567-0401 ASV
 
+## Revision 2026-12-12: SensAwake in four modes, a fix to the descent, KPAP in the other modes
+
+This revision replaces the build of 2026-11-23. `patch.json`, `payload/`, `src/` and `tools/` of both variants are
+those of this revision. The pressure rules of Mode APAP F&P are unchanged.
+
+### What changed
+
+1. **SensAwake in four modes (2026-11-29).** The row **SensAwake** (Off / On) is offered in Mode AutoSet, AutoSet for
+   Her and APAP as well as in Mode APAP F&P, with one choice for each mode, and it is now born **Off** (it was born
+   On). In the three added modes the engine of this package runs only its wake detector and the SensAwake state
+   machine on top of the pressure components of the mode (float variables 0xA2 + 0xD5 + 0x2B): it writes nothing of
+   the mode, and at the end of a SensAwake descent the pressure goes back to where the law of the mode has it (in
+   Mode APAP F&P it goes back to the minimum pressure). The pressure of a descent is the Start Pressure, and the
+   Start Pressure row is shown while SensAwake is On. With SensAwake Off no state word is written in those modes.
+   One choice per mode without a new variable: the row edits variable `0x0099`, and the four choices are kept in
+   bits 1 to 4 of variable `0x0098` (bit 0 is the mark of Mode APAP F&P), swapped when the Mode page stores a mode.
+   The routines of the menu rows moved to a second block of factory-erased flash, `0x08023800`–`0x08023B0B`.
+   Limit: a Mode changed by something other than the Mode page does not swap the choice.
+2. **A defect of the descent, fixed (2026-11-29).** The routine that sums the components held the floor at 4 cmH2O:
+   with a minimum pressure of 4 and the pressure at 7, a SensAwake descent stood still for 83 s and then dropped at
+   once. The builds up to 2026-11-23 have this defect.
+3. **KPAP in Mode APAP and AutoSet for Her (variant `from_v26` only).** As before, on an input that has the
+   KairosPAP package the comfort layer of that package also acts in those two modes (`src/kpap_modes.c`, with the
+   layer itself copied unchanged into `src/kpap_step.inc`). Since 2026-11-29 that layer follows the breath with no
+   clock, and since 2026-12-05 the expiratory line of the SD card is lowered on every pass while KPAP follows the
+   breathing (`km_epr_step`), so the line the card draws is continuous. Until 2026-12-05 KPAP gave nothing in Mode
+   APAP while softPAP was On, and no menu showed it; that is no longer decided here: the rule "one comfort layer at
+   a time, the last setting wins" lives in the KairosPAP package (KPAP against EPR) and in the APAP Lowenstein
+   package (KPAP against softPAP), and both read the Mode mask of the KPAP row's registry record, which this
+   package widens from `0x00000003` to `0x00000807` (APAP and AutoSet for Her added).
+
+### Input images, and what this patch needs from airbreak-plus
+
+No variant can be applied to a factory image; `apply_patch.py` refuses any input whose SHA-1 is not the expected
+one. From a factory image the shortest path is:
+
+| Step | SHA-1 |
+|---|---|
+| factory SX567-0401 image, ASV line (not distributed here) | `a348127fe65613e53b9f88a719a8a60c1ba4767d` |
+| + package *Base iVAPS+AutoEPAP* (ASV model) | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |
+| + this patch, variant `.` | `98a675133feb75e37688c1d77f6034cd34147114` |
+
+The base image is the output of **airbreak-plus**
+([m-kozlowski/airbreak-plus](https://github.com/m-kozlowski/airbreak-plus), MIT licence), which builds on
+**Airbreak** ([osresearch/airbreak](https://github.com/osresearch/airbreak)); the *Base iVAPS+AutoEPAP* package
+repackages that output as a byte-exact patch and lists the option set that produces it. What this patch uses of it:
+
+| From airbreak-plus | Used here for |
+|---|---|
+| `patch-custom-settings`: the custom-menu registry (records of 8 bytes from `0x0806377E`) | one new record shows the SensAwake row in AutoSet, APAP and AutoSet for Her |
+| `patch-custom-settings`: the reclaimed Reminder numeric variables | RCF (`0x0098`) holds the mark and the four choices, RCM (`0x0099`) the choice being shown |
+| the Mode list of the base image | the new Mode option is added to it and the page is reordered |
+
+A factory image patched with a smaller airbreak-plus option set was not tried. All the other routines called are
+factory code of SX567-0401.
+
+### Variants and output images
+
+| Variant | Input → output | Regions | Output SHA-1 |
+|---|---|---|---|
+| `.` | base `60d7846b…` → base + APAP F&P | 17 (4815 bytes) | `98a675133feb75e37688c1d77f6034cd34147114` |
+| `from_v26/` | v26 `21de25a6…` → the image the *HFT* package takes | 20 (6481 bytes) | `737f78435a1dd2b5c766b8b111d2efc03999698a` |
+
+Code: `payload/apapfp_code.bin` at `0x0803BF80` (3720 bytes in `.`, 5356 in `from_v26/`) and, new,
+`payload/apapfp_second_area.bin` at `0x08023800` (780 bytes). (v26 changed because the packages before it were
+revised.)
+
+### What was run on this revision
+
+* `apply_patch.py`: apply and revert give the output and the input image of each variant, byte for byte.
+* `src/build_payload.py`: the two blocks of each variant rebuilt from the sources equal the stored ones; the hook
+  instructions and the method pointers equal `patch.json`.
+* `tools/check_stack.py`: no injected byte shared with any package of the chain behind each variant.
+* `tools/unit_test_apapfp.py` (Unicorn) on the output of the variant `.`: ALL PASSED, 80 checks.
+* On the author's own build of the chain, made from these same sources (it has one more step right after this
+  package, which is not part of this collection, so its images are not byte for byte the ones of this folder):
+  `tools/unit_test_apapfp.py` 107 of 107 checks on the image that follows this package and 92 of 92 on the image at
+  the end of the chain; softPAP 3 end to end with the factory routines running, 15 of 15; the SD card lines, 18 of
+  18; the rule between KPAP, EPR and softPAP, 102 of 102, with the build of 2026-12-05 as a control. In the
+  emulator, without a window, the frames of three walks through the Settings list and into therapy (65 frames) are
+  the same as before this revision except the three that show a row added by that extra step.
+* `tools/check_readme.py` does not pass on this file: it also checks the byte listings written for earlier builds.
+
+Not tested: any device. The rules of Mode APAP F&P were measured on recordings of one Fisher & Paykel SleepStyle+
+Auto and judged on nights not used to find them: the pressure law agreed with the device on 94.0 % of the decisions
+and the wake detector on 82.9 % (92.0 % when the device's own wake marks are given), below the 95 % this project
+asks for. That detector now also acts in three more modes, where there is no original to compare with. This is a
+reconstruction; it is not the proprietary algorithm.
+
+> **State of this document.** Everything below this section was written for the builds of 2026-11-23 and earlier.
+> Where it gives the SHA-1 of an output image, checksums, region counts, sizes or byte listings of the payload, or
+> describes SensAwake as a row of Mode APAP F&P only, born On, this section is the one that holds.
+
 ## Revision 2026-11-23: the value of the SensAwake row follows the language
 
 **Fixed.** The SensAwake row showed the English words "On" / "Off" in every language (in Portuguese "SensAwake  On",

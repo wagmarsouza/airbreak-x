@@ -13,7 +13,8 @@
   "defs": {
    "MODE_FP": "12",
    "STR_MODE_BASE": "28564",
-   "MODE_ORDER": "0,1,11,2,12,3,4,5,6,7,8,9,10"
+   "MODE_ORDER": "0,1,11,2,12,3,4,5,6,7,8,9,10",
+   "LOW_STEPS": "0"
   },
   "syms": {
    "fw_malloc": 134626653,
@@ -75,7 +76,8 @@
     "step_sum",
     "fp_sum_step"
    ]
-  ]
+  ],
+  "area2": 134363136
  },
  "from_v26": {
   "units": [
@@ -97,7 +99,8 @@
   "defs": {
    "MODE_FP": "13",
    "STR_MODE_BASE": "28564",
-   "MODE_ORDER": "0,1,11,2,13,3,4,5,6,7,8,9,10,12"
+   "MODE_ORDER": "0,1,11,2,13,3,4,5,6,7,8,9,10,12",
+   "LOW_STEPS": "1"
   },
   "syms": {
    "fw_malloc": 134626653,
@@ -120,11 +123,11 @@
    "fp_prev_set_commit": 134474545,
    "fp_prev_mode_vt": 134475744,
    "fp_prev_mode_text": 134474687,
-   "fp_chain_flat": 134471681,
+   "fp_chain_flat": 134471855,
    "fp_chain_snore": 134461953,
    "fp_chain_apnea": 134462053,
    "fp_chain_sum": 134978645,
-   "km_chain_final": 134476861,
+   "km_chain_final": 134476851,
    "km_chain_epr": 134462081
   },
   "hooks": [
@@ -169,6 +172,7 @@
     "step_epr_record",
     "km_epr_step"
    ]
-  ]
+  ],
+  "area2": 134363136
  }
 }

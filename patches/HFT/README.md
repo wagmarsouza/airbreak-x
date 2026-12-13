@@ -5,6 +5,59 @@
 > A machine with this patch is not a Lumis HFT: section 10 lists what differs and section 9 what was and
 > was not proven. The tools of this folder only produce files; nothing here writes to a device.
 
+## Revision 2026-12-12
+
+Two things changed since the build of 2026-11-23.
+
+1. **The iVAPS block keeps its factory table (2026-11-25).** In Mode HFT the rows between Mode and the
+   "Accessories" header are hidden by giving each a copy of its method table with the visibility entry
+   replaced. The menu package that selects the four iVAPS rows as one block (Target Va and the read-only
+   MV, Vt and Vt/kg) and previews the three values while Target Va is edited recognises its rows by the
+   address of the factory table (`0x080F2BB8`): with a copy in its place, the block selection and the live
+   preview stopped working in Mode iVAPS, on every image built with the earlier HFT package. Those four rows
+   are now left with their factory table. They are shown only in Mode iVAPS by their own rule, so in HFT
+   (Mode CPAP inside the machine) they are hidden without any help.
+2. **The input of the `from_v27` variant is the output of the *APAP F&P* package** (`from_v26/` there),
+   `737f78435a1dd2b5c766b8b111d2efc03999698a`, as revised on 2026-12-12; the output is
+   `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c`, the image the *All languages* package takes. The folder keeps
+   the name `from_v27`. (The author's own device images have one more step between the two packages, which
+   is not part of this collection; their hashes are therefore not the ones given here.)
+
+| Variant | Input | Output |
+|---|---|---|
+| `.` | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `3299f777d4411447edcf0b97e1ad76f4454f51b5` |
+| `from_v27` | `737f78435a1dd2b5c766b8b111d2efc03999698a` | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` |
+
+Run on this revision: apply / revert on both variants; `src/build_payload.py`; `tools/check_stack.py`;
+`tools/unit_test_hft.py` on both output images (RESULT ALL OK). In the emulator, without a window, on an
+image of the author's own build: the Settings list in Mode HFT (Mode, Flow, then Accessories and what
+follows) is, frame by frame, the same as before the packages ahead of this one were revised. The other
+emulator runs of section 9.2 were not repeated.
+
+### Input images, and what this patch needs from airbreak-plus
+
+No variant can be applied to a factory image; `apply_patch.py` refuses any input whose SHA-1 is not the
+expected one. From a factory image the shortest path is:
+
+| Step | SHA-1 |
+|---|---|
+| factory SX567-0401 image, ASV line (not distributed here) | `a348127fe65613e53b9f88a719a8a60c1ba4767d` |
+| + package *Base iVAPS+AutoEPAP* (ASV model) | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |
+| + this patch, variant `.` | `3299f777d4411447edcf0b97e1ad76f4454f51b5` |
+
+The base image is the output of **airbreak-plus**
+([m-kozlowski/airbreak-plus](https://github.com/m-kozlowski/airbreak-plus), MIT licence), which builds on
+**Airbreak** ([osresearch/airbreak](https://github.com/osresearch/airbreak)); the *Base iVAPS+AutoEPAP*
+package repackages that output as a byte-exact patch and lists the option set that produces it. This patch
+uses, of that base, the custom-settings framework of airbreak-plus (a reclaimed Reminder numeric variable,
+RCW `0x009B`, for the mark and the Flow setting; the hook at the Mask call) and the Mode list of the base
+image, to which it adds its option. A factory image patched with a smaller airbreak-plus option set was
+not tried.
+
+> **State of this document.** The sections below were written for the builds of 2026-11-23 and earlier.
+> Where they give the SHA-1 of an image, checksums or byte listings of the payload, or call the input of
+> `from_v27` "v27" with another hash, this section is the one that holds.
+
 ## Revision 2026-11-23
 
 Three things changed after the first build of this package (outputs `a08eac01...` and `93dfe1b1...`):

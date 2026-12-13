@@ -20,10 +20,10 @@
  ],
  "models": {
   "ASV": {
-   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v27_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "input_sha1": "20c7dbaf5345af4e0c9835489508cb6cb6d19987",
-   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29a_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "output_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd"
+   "input_name": "fp_sa_v26_ASV.bin",
+   "input_sha1": "737f78435a1dd2b5c766b8b111d2efc03999698a",
+   "output_name": "hft_pub_v27_ASV.bin",
+   "output_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c"
   }
  },
  "regions": [
@@ -79,7 +79,7 @@
   {
    "id": "payload_code",
    "address": "0x0803B120",
-   "length": 1724,
+   "length": 1744,
    "kind": "payload",
    "title": "Injected code (hft.c): Mode page option, Flow row, hiding of the other rows in HFT, flow servo with the blocked-tube alert, drying time; in factory-erased flash of the configuration block",
    "old": {
@@ -87,7 +87,7 @@
    },
    "new": {
     "file": "payload/hft_code.bin",
-    "sha1": "e94375af71b1fb02853a54ee357fd2e306722aed"
+    "sha1": "e29560305cc1bfbcd666f50c4b34162c806c94b3"
    }
   },
   {
@@ -104,8 +104,8 @@
    "address": "0x08062058",
    "length": 4,
    "kind": "hook",
-   "title": "Clinical Settings list: the call that creates the Mode row, bl 0x0803C2A4 (the hook of the Mode APAP F&P package) -> bl hft_hook_mode",
-   "old": "daf724f9",
+   "title": "Clinical Settings list: the call that creates the Mode row, bl 0x0803C114 (the hook of the Mode APAP F&P package) -> bl hft_hook_mode",
+   "old": "daf75cf8",
    "new": "d9f76cf9"
   },
   {
@@ -144,7 +144,7 @@
    "kind": "data",
    "title": "Method table of the factory CPAP module: pass routine 0x080A1C0F -> hft_cpap_step (which calls it first)",
    "old": "0f1c0a08",
-   "new": "cdb40308"
+   "new": "e1b40308"
   },
   {
    "id": "timer_elapsed",
@@ -153,7 +153,7 @@
    "kind": "data",
    "title": "Method table of the timers of the humidifier state machine: entry 3, \"has this time passed?\", 0x080EBF3B -> hft_timer_elapsed (in HFT the 30 minutes of the cool-down become 90; then it calls the old routine)",
    "old": "3bbf0e08",
-   "new": "a1b40308"
+   "new": "b5b40308"
   }
  ]
 }

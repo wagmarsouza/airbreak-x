@@ -23,7 +23,7 @@
    "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
    "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
    "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-HFT.bin",
-   "output_sha1": "787b282103d1f5ecb3bed87bfb730fd5f473855d"
+   "output_sha1": "3299f777d4411447edcf0b97e1ad76f4454f51b5"
   }
  },
  "regions": [
@@ -79,7 +79,7 @@
   {
    "id": "payload_code",
    "address": "0x0803B120",
-   "length": 1704,
+   "length": 1724,
    "kind": "payload",
    "title": "Injected code (hft.c): Mode page option, Flow row, hiding of the other rows in HFT, flow servo with the blocked-tube alert, drying time; in factory-erased flash of the configuration block",
    "old": {
@@ -87,7 +87,7 @@
    },
    "new": {
     "file": "payload/hft_code.bin",
-    "sha1": "2c51e9911d7f6b5c36aed0707b266644fe1c520e"
+    "sha1": "659acc2fe76a450c9a6a1a50bbe481a7ad627e79"
    }
   },
   {
@@ -144,7 +144,7 @@
    "kind": "data",
    "title": "Method table of the factory CPAP module: pass routine 0x080A1C0F -> hft_cpap_step (which calls it first)",
    "old": "0f1c0a08",
-   "new": "b9b40308"
+   "new": "cdb40308"
   },
   {
    "id": "timer_elapsed",
@@ -153,7 +153,7 @@
    "kind": "data",
    "title": "Method table of the timers of the humidifier state machine: entry 3, \"has this time passed?\", 0x080EBF3B -> hft_timer_elapsed (in HFT the 30 minutes of the cool-down become 90; then it calls the old routine)",
    "old": "3bbf0e08",
-   "new": "8db40308"
+   "new": "a1b40308"
   }
  ]
 }

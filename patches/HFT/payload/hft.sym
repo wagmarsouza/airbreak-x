@@ -11,8 +11,8 @@
 0803b320 T hft_hook_mode
 0803b354 T hft_hook_mask
 0803b388 T hft_hook_accessories
-0803b48c T hft_timer_elapsed
-0803b4b8 T hft_cpap_step
-0803b680 T hft_set_vtable
-0803b6c0 T hft_mode_vtable
-0803b744 T hft_flow_vtable
+0803b4a0 T hft_timer_elapsed
+0803b4cc T hft_cpap_step
+0803b694 T hft_set_vtable
+0803b6d4 T hft_mode_vtable
+0803b758 T hft_flow_vtable

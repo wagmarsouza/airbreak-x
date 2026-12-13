@@ -3,6 +3,54 @@
 > **Nothing in this patch was run on a device.** It was tested in two emulators (section 8). The tools of
 > this folder only produce files; nothing here writes to a machine.
 
+## Revision 2026-12-12
+
+The code and the texts of this package are unchanged. The six variants that start from the output of the *HFT*
+package were rebuilt because that input changed (the packages before it in the chain were revised): the input is
+now `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c`. The folders keep their names. The variant on the base image gives
+the same output as before.
+
+| Folder | Input | Output |
+|---|---|---|
+| `.` | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` (base) | `290620af35544f5b361e8ac9d2d2291b24800da8` (unchanged) |
+| `from_v29a/` (seven languages, Language row edited in place) | `e5988a2d…` | `85753eec2d2339c3a5b818105f1c1de1daf6130d` |
+| `from_v29a_italiano/` (Italiano in place of Français, factory page) | `e5988a2d…` | `0cdd8cfa28c8d111bbf54b136d69e7b3cc3ffbeb` |
+| `from_v29a_polski/` (English, Deutsch, Türkçe, Polski) | `e5988a2d…` | `91255fa747a39c751731d7fb2094d8199a82d108` |
+| `from_v29a_fi/` (the columns of the Lumis 0204) | `e5988a2d…` | `2e3638dfac54e8c5592d3824bf0846911f2607d4` |
+| `from_v29a_turkce_polski/` (the seven + Türkçe + Polski) | `e5988a2d…` | `db28eed65b9235547cfafea7bc382e9d06c4c977` |
+| `from_v29a_universal/` (twelve languages) | `e5988a2d…` | `ee81764b7590a96527f4efa3b3a3e2b4c7f67a70` |
+
+Run on this revision: apply / revert on the seven variants; `src/build_payload.py`; `tools/check_stack.py`;
+`tools/unit_test_languages.py` on the outputs of `from_v29a/` and `from_v29a_italiano/` and
+`tools/unit_test_language_pack.py` on the outputs of the four language packs (RESULT ALL OK on the six). The
+emulator runs of section 8 were made on the earlier builds and were not repeated on these images. (The author's
+own device images have one more step before the *HFT* package, which is not part of this collection; their hashes
+are therefore not the ones given here.)
+
+### Input images, and what this patch needs from airbreak-plus
+
+No variant can be applied to a factory image; `apply_patch.py` refuses any input whose SHA-1 is not the expected
+one. From a factory image the shortest path is:
+
+| Step | SHA-1 |
+|---|---|
+| factory SX567-0401 image, ASV line (not distributed here) | `a348127fe65613e53b9f88a719a8a60c1ba4767d` |
+| + package *Base iVAPS+AutoEPAP* (ASV model) | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |
+| + this patch, variant `.` | `290620af35544f5b361e8ac9d2d2291b24800da8` |
+
+The base image is the output of **airbreak-plus**
+([m-kozlowski/airbreak-plus](https://github.com/m-kozlowski/airbreak-plus), MIT licence), which builds on
+**Airbreak** ([osresearch/airbreak](https://github.com/osresearch/airbreak)); the *Base iVAPS+AutoEPAP* package
+repackages that output as a byte-exact patch and lists the option set that produces it. The variant `.` changes
+only factory code and data of the image plus one string the base package had redefined ("Target RH (%)");
+airbreak-plus has an option of its own for languages (`--patch-unlock-languages`), which the base image was
+built without. The language packs can only follow the *HFT* package of this collection: they need the Mode names
+and the other strings the earlier packages added. A factory image patched with a smaller airbreak-plus option set
+was not tried.
+
+> **State of this document.** The sections below were written for the builds of 2026-11-23. Where they give the
+> SHA-1 of an input or output image or its checksums, this section is the one that holds.
+
 The firmware image SX567-0401 carries the complete text tables of **seven languages**, but the Language
 setting of the Settings list offers only the ones the configuration of the machine allows (on the machine
 this project emulates: English, Français, Español, Português). This patch makes it offer all seven:

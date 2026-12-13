@@ -401,9 +401,9 @@
     },
     {
       "path": "patches/All languages/from_v29a/patch.json",
-      "bytes": 4640,
-      "source_sha256": "55d10364cb9912d8cfffbfc4e2ad69998c37fabfa843f48eba49934937631ca3",
-      "sha256": "55d10364cb9912d8cfffbfc4e2ad69998c37fabfa843f48eba49934937631ca3",
+      "bytes": 4279,
+      "source_sha256": "d4f90f71afd89371f1d4904c9502c0b89b94888990164f7ab617ea35c7e6df65",
+      "sha256": "d4f90f71afd89371f1d4904c9502c0b89b94888990164f7ab617ea35c7e6df65",
       "workstation_path_redacted": false
     },
     {
@@ -429,9 +429,9 @@
     },
     {
       "path": "patches/All languages/from_v29a/tools/annotations.json",
-      "bytes": 3787,
-      "source_sha256": "80c753472631dee827a9c7dd563d6059efebf275c2775da0c1dbd7e2381e6c73",
-      "sha256": "e634f4fd5640792184c53b21d5a50e7d6bfd17dc658d516733e3bd51f9c6188e",
+      "bytes": 3448,
+      "source_sha256": "02fcff2026439ebc6c52bf13ed9e78e2e2ff59ac7536d2956e02251a7285c2a3",
+      "sha256": "274e189a09b1e1b2cb1f2cd132c7cf8aebd9fb0b1807300c542d8a71b19b22b3",
       "workstation_path_redacted": true
     },
     {
@@ -443,9 +443,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_fi/patch.json",
-      "bytes": 43870,
-      "source_sha256": "4b889ff0bec590154734dea4aea4b6e39a9bc680fd60043f77b3a0be1cf447e9",
-      "sha256": "4b889ff0bec590154734dea4aea4b6e39a9bc680fd60043f77b3a0be1cf447e9",
+      "bytes": 43506,
+      "source_sha256": "dd1080150d58540722b14489d111b33e4936e87465afe31c0ebb3f12edd0ad94",
+      "sha256": "dd1080150d58540722b14489d111b33e4936e87465afe31c0ebb3f12edd0ad94",
       "workstation_path_redacted": false
     },
     {
@@ -478,9 +478,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_fi/tools/annotations.json",
-      "bytes": 5113,
-      "source_sha256": "23fc8dcda37e1cdbd0f1cc3baf4ab96eca0407d7b33ffd94ebe385a12152b638",
-      "sha256": "fb5ea2adf27d27b364f78f0c11de3643eed20780598c7e57ad51e54e623c1ae2",
+      "bytes": 4771,
+      "source_sha256": "3cf1b0a8828423734391de5dfe912ffc7b01710b91815009a4344a7d81eac8e6",
+      "sha256": "a03f94e075d4d80443a521a70030b1756d33f836ab82049c8e924cbcfed5d454",
       "workstation_path_redacted": true
     },
     {
@@ -492,9 +492,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_italiano/patch.json",
-      "bytes": 4075,
-      "source_sha256": "1535c41b5d02654a106d6a475ba998ff32efa8fba87625f07d6bb4bd5c0cd08f",
-      "sha256": "1535c41b5d02654a106d6a475ba998ff32efa8fba87625f07d6bb4bd5c0cd08f",
+      "bytes": 3718,
+      "source_sha256": "1000f5ae372ade3fa8d1736495881915c1acc8a0cb850da1aa1e1ea6b058a0a7",
+      "sha256": "1000f5ae372ade3fa8d1736495881915c1acc8a0cb850da1aa1e1ea6b058a0a7",
       "workstation_path_redacted": false
     },
     {
@@ -520,9 +520,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_italiano/tools/annotations.json",
-      "bytes": 3266,
-      "source_sha256": "65f60e97995c78272b91727877d06f48cc0255699c02c82134e55486cb8d0338",
-      "sha256": "c1d11bc611bc9cc478d4ce35cf39586330328e7f6c3a853a2cb447dd4eaf939e",
+      "bytes": 2931,
+      "source_sha256": "d280ac7ab6a255a8f665c0eb5858d516998cd42cad135f176bacbf531004b6d9",
+      "sha256": "ff3f5cf5fedcfdb860b51e12d5d2141813cc279be7e68d483fea689980449403",
       "workstation_path_redacted": true
     },
     {
@@ -534,9 +534,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_polski/patch.json",
-      "bytes": 48482,
-      "source_sha256": "e33038e5c68bc189747176414912a456a2cb65e750686a6ec3fd2e1fb8763a62",
-      "sha256": "e33038e5c68bc189747176414912a456a2cb65e750686a6ec3fd2e1fb8763a62",
+      "bytes": 48118,
+      "source_sha256": "52beeec91983f7e5820e07e4a575c45bdbfe37a7fcea9f6ba59b953157b4c54d",
+      "sha256": "52beeec91983f7e5820e07e4a575c45bdbfe37a7fcea9f6ba59b953157b4c54d",
       "workstation_path_redacted": false
     },
     {
@@ -569,9 +569,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_polski/tools/annotations.json",
-      "bytes": 5053,
-      "source_sha256": "6bcd1abd73ff6d8503eff175f5966479a1395d82aa9e0fdcbf9086d04a8ec0b3",
-      "sha256": "3e085535acc84febfb3a16b6cabb3009ec7cc0f0b5897571e99fc9138ca4cca7",
+      "bytes": 4711,
+      "source_sha256": "6665a1424f9513d21a2e90348ee340ccea9e6142869704525ab28d51188251ec",
+      "sha256": "397d675970894e62ccad35fd46ed5e43ede61e5f49ed365a102a23f82f186130",
       "workstation_path_redacted": true
     },
     {
@@ -583,9 +583,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_turkce_polski/patch.json",
-      "bytes": 59229,
-      "source_sha256": "ac7f53421cd6fd36fa98615a333dd5cbba8641237224edab5cdf42f873e92887",
-      "sha256": "ac7f53421cd6fd36fa98615a333dd5cbba8641237224edab5cdf42f873e92887",
+      "bytes": 58865,
+      "source_sha256": "a088984488645ddcd63e4a314b290ddb6381d6ca2616274d4053a289fffb2530",
+      "sha256": "a088984488645ddcd63e4a314b290ddb6381d6ca2616274d4053a289fffb2530",
       "workstation_path_redacted": false
     },
     {
@@ -618,9 +618,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_turkce_polski/tools/annotations.json",
-      "bytes": 5476,
-      "source_sha256": "77104d2d715a7c7d440d5641c8a817d24900b58a21629798d3b4de0e50ac4b65",
-      "sha256": "71d51e892c1a9e899c95be161a6ac9917603a105a02877e3fd3099e090995f42",
+      "bytes": 5134,
+      "source_sha256": "fa1fa376768a85b359a1bcd8ab3a3baa30a61cd8a184e964a2e8a689121b44a4",
+      "sha256": "3ee3b9a868a4a87aca00cf00f0449d6e3713beb92844d07c32c9324b6a306efc",
       "workstation_path_redacted": true
     },
     {
@@ -632,9 +632,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_universal/patch.json",
-      "bytes": 93645,
-      "source_sha256": "d22ff4fef5e54d232bd58bd289788c86aa6b84d6b79df8bb95c1dac502a0a5e5",
-      "sha256": "d22ff4fef5e54d232bd58bd289788c86aa6b84d6b79df8bb95c1dac502a0a5e5",
+      "bytes": 93281,
+      "source_sha256": "135ff93d3f67876cd106bbd616109dfd9f4b07f2e447b7f3115fdf4732863fed",
+      "sha256": "135ff93d3f67876cd106bbd616109dfd9f4b07f2e447b7f3115fdf4732863fed",
       "workstation_path_redacted": false
     },
     {
@@ -667,9 +667,9 @@
     },
     {
       "path": "patches/All languages/from_v29a_universal/tools/annotations.json",
-      "bytes": 5596,
-      "source_sha256": "46b40a25ea73da1157e3e1d0815a77b251ada49ec310c670e67fce4417082c2b",
-      "sha256": "9ba95a766e9c3ace24bad105c1b0751978b4fe0765212f472e11192202165797",
+      "bytes": 5254,
+      "source_sha256": "d0edc79a7ac3a9771637a5c86812e2d2ff637c892bf8a8067fdab7185fae4f0b",
+      "sha256": "fbfb3847989fca10afd552b9a125ad9734f0edf7955e09e655f1a8e966cb8185",
       "workstation_path_redacted": true
     },
     {
@@ -702,9 +702,9 @@
     },
     {
       "path": "patches/All languages/README.md",
-      "bytes": 87994,
-      "source_sha256": "e6f8a9bd64b32e93a49d41654e2d5e8cca7e478fbdad1d62843c59c728a2186a",
-      "sha256": "e6f8a9bd64b32e93a49d41654e2d5e8cca7e478fbdad1d62843c59c728a2186a",
+      "bytes": 91415,
+      "source_sha256": "750bdc80f92a01b544ddd07515bc61771bcfa4f747afeaf2bc5b99b260118b10",
+      "sha256": "750bdc80f92a01b544ddd07515bc61771bcfa4f747afeaf2bc5b99b260118b10",
       "workstation_path_redacted": false
     },
     {
@@ -1332,9 +1332,9 @@
     },
     {
       "path": "patches/All languages/tools/check_stack.py",
-      "bytes": 6179,
-      "source_sha256": "599c14fb93c2b11707a2c8f17ea14f3d1ffdbe76cc93d82131b27a91ae3bab95",
-      "sha256": "599c14fb93c2b11707a2c8f17ea14f3d1ffdbe76cc93d82131b27a91ae3bab95",
+      "bytes": 6162,
+      "source_sha256": "7d565168826c88f1fff34580149e78bc74381037d7af00456132fca22d93356d",
+      "sha256": "7d565168826c88f1fff34580149e78bc74381037d7af00456132fca22d93356d",
       "workstation_path_redacted": false
     },
     {
@@ -1374,72 +1374,86 @@
     },
     {
       "path": "patches/APAP F&P/from_v26/patch.json",
-      "bytes": 8114,
-      "source_sha256": "263498752ccf4d703e5406bbdb52c002df64947938ece608347c2c3f4f579866",
-      "sha256": "263498752ccf4d703e5406bbdb52c002df64947938ece608347c2c3f4f579866",
+      "bytes": 8787,
+      "source_sha256": "93ffdd70686e2a8c8c5a4bc478405c4e36c0c898541b68c75d08cce1e534fd22",
+      "sha256": "93ffdd70686e2a8c8c5a4bc478405c4e36c0c898541b68c75d08cce1e534fd22",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/from_v26/payload/apapfp.lst",
-      "bytes": 101257,
-      "source_sha256": "52aab4325683fe8b1e4fe609ca9c7ceca0c560f5855c00f184d6001cfd6a5b6f",
-      "sha256": "52aab4325683fe8b1e4fe609ca9c7ceca0c560f5855c00f184d6001cfd6a5b6f",
+      "bytes": 111670,
+      "source_sha256": "661096d1f1986cf2e47c379507e6f18d616c12a1bc56c8fe6035d814f1f5ca0b",
+      "sha256": "661096d1f1986cf2e47c379507e6f18d616c12a1bc56c8fe6035d814f1f5ca0b",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/from_v26/payload/apapfp.sym",
-      "bytes": 765,
-      "source_sha256": "0de441c23cf84f6d4163a691e365269970ea84068f0f1a76c98ce3a16daa18b9",
-      "sha256": "0de441c23cf84f6d4163a691e365269970ea84068f0f1a76c98ce3a16daa18b9",
+      "bytes": 821,
+      "source_sha256": "6f8acb2e495c21745c514e9b6ec45d97eaddc8f13bb59c16d2feee3a32341332",
+      "sha256": "6f8acb2e495c21745c514e9b6ec45d97eaddc8f13bb59c16d2feee3a32341332",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/from_v26/payload/apapfp_code.bin",
-      "bytes": 5576,
-      "source_sha256": "593d2477ab54f712c1a2ae6056e8b62a3c0f9483c3d47ce82fcd657d5393969f",
-      "sha256": "593d2477ab54f712c1a2ae6056e8b62a3c0f9483c3d47ce82fcd657d5393969f",
+      "bytes": 5356,
+      "source_sha256": "9210641bf0965dd69220c958cc3b2ad75c72c045a5f9dc0c92e0555ca9ed3d31",
+      "sha256": "9210641bf0965dd69220c958cc3b2ad75c72c045a5f9dc0c92e0555ca9ed3d31",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP F&P/from_v26/payload/apapfp_second_area.bin",
+      "bytes": 780,
+      "source_sha256": "bcf568857afd20762303e2fd81116ce76ecc50e6ec1e598e70c99923094987ed",
+      "sha256": "bcf568857afd20762303e2fd81116ce76ecc50e6ec1e598e70c99923094987ed",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/from_v26/tools/annotations.json",
-      "bytes": 6317,
-      "source_sha256": "8ea9190067c9c116fab808081a217792dcd647446c7301ce0468a18dbe2c65a3",
-      "sha256": "2ad711018afefa5eb2a5f434ae5a2b0c20a31bc2de3a9d6b07cc918ddc013d3d",
+      "bytes": 6892,
+      "source_sha256": "ce7425d69280420e16d8315b2bba034ff6b00701e36270efc9de263f7af28b15",
+      "sha256": "0334f30162ffdc74f5883e50ef58432243fbe20cfccef9b965848beafe6604d6",
       "workstation_path_redacted": true
     },
     {
       "path": "patches/APAP F&P/patch.json",
-      "bytes": 6408,
-      "source_sha256": "40b9c9692565ede16cc1978864738b576c0241def6eb6303578341a9684ef3fa",
-      "sha256": "40b9c9692565ede16cc1978864738b576c0241def6eb6303578341a9684ef3fa",
+      "bytes": 7119,
+      "source_sha256": "d16295e967a80368a2b896ef0a175ccd9102dc557d00c403e79cf10fb09e2cea",
+      "sha256": "d16295e967a80368a2b896ef0a175ccd9102dc557d00c403e79cf10fb09e2cea",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/payload/apapfp.lst",
-      "bytes": 68538,
-      "source_sha256": "7babc78fa48a1730ed2099167866aef7a7c1c7ee50be118cf22282cc7869862f",
-      "sha256": "7babc78fa48a1730ed2099167866aef7a7c1c7ee50be118cf22282cc7869862f",
+      "bytes": 83295,
+      "source_sha256": "545d0dada958ed039108ba6d3473b8456668c6b8106a8acae064fea12b63228d",
+      "sha256": "545d0dada958ed039108ba6d3473b8456668c6b8106a8acae064fea12b63228d",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/payload/apapfp.sym",
-      "bytes": 672,
-      "source_sha256": "c17d7854dae3e1fa99172b81134aacb510e6d539a60482c3670d47e4d1b6b2eb",
-      "sha256": "c17d7854dae3e1fa99172b81134aacb510e6d539a60482c3670d47e4d1b6b2eb",
+      "bytes": 734,
+      "source_sha256": "e83c09f0856fa270934761f30b93c16728e760f972d7260ae7aa3bfb9017e210",
+      "sha256": "e83c09f0856fa270934761f30b93c16728e760f972d7260ae7aa3bfb9017e210",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/payload/apapfp_code.bin",
-      "bytes": 3768,
-      "source_sha256": "ddb5fb9633a22f0ad64b7b2edaf17ab4d1aa46e608d76e48d6b1a1474a2309b6",
-      "sha256": "ddb5fb9633a22f0ad64b7b2edaf17ab4d1aa46e608d76e48d6b1a1474a2309b6",
+      "bytes": 3720,
+      "source_sha256": "fe37e7b6b2bf7de0e293ac148da7e0a62065f91970b0b0b3f553672f2802f24c",
+      "sha256": "fe37e7b6b2bf7de0e293ac148da7e0a62065f91970b0b0b3f553672f2802f24c",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP F&P/payload/apapfp_second_area.bin",
+      "bytes": 780,
+      "source_sha256": "53cb3e12be4730f807e398b8331656f8c1236a24095d3965f96c2cebe7a37bf5",
+      "sha256": "53cb3e12be4730f807e398b8331656f8c1236a24095d3965f96c2cebe7a37bf5",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/README.md",
-      "bytes": 82297,
-      "source_sha256": "d7b6ed9da94d9b09c009a96139ce9932579c3b5bed26f709d9a7f5b2f5ba5b2b",
-      "sha256": "d7b6ed9da94d9b09c009a96139ce9932579c3b5bed26f709d9a7f5b2f5ba5b2b",
+      "bytes": 89460,
+      "source_sha256": "98683deadf1fc68fcbb5a85986f079ac26a330b0001dc646d299be5a2ea8f895",
+      "sha256": "98683deadf1fc68fcbb5a85986f079ac26a330b0001dc646d299be5a2ea8f895",
       "workstation_path_redacted": false
     },
     {
@@ -1640,107 +1654,121 @@
     },
     {
       "path": "patches/APAP F&P/src/apapfp.c",
-      "bytes": 29058,
-      "source_sha256": "8dee2a9b164777187671acf2b8a6cde1dc1c78f8e503cd20aee142dc93aeb441",
-      "sha256": "8dee2a9b164777187671acf2b8a6cde1dc1c78f8e503cd20aee142dc93aeb441",
+      "bytes": 35584,
+      "source_sha256": "e622899b9aff4c7818886c5e1fe5be4994ee48ee41b47061a4f4d119694188f8",
+      "sha256": "e622899b9aff4c7818886c5e1fe5be4994ee48ee41b47061a4f4d119694188f8",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_base.bin",
-      "bytes": 3768,
-      "source_sha256": "ddb5fb9633a22f0ad64b7b2edaf17ab4d1aa46e608d76e48d6b1a1474a2309b6",
-      "sha256": "ddb5fb9633a22f0ad64b7b2edaf17ab4d1aa46e608d76e48d6b1a1474a2309b6",
+      "bytes": 3720,
+      "source_sha256": "fe37e7b6b2bf7de0e293ac148da7e0a62065f91970b0b0b3f553672f2802f24c",
+      "sha256": "fe37e7b6b2bf7de0e293ac148da7e0a62065f91970b0b0b3f553672f2802f24c",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_base.elf",
-      "bytes": 10012,
-      "source_sha256": "2590435390605d09b2704c6b1e5420e5eda2a53ff90e552a2b99be0aa9c12713",
-      "sha256": "2590435390605d09b2704c6b1e5420e5eda2a53ff90e552a2b99be0aa9c12713",
+      "bytes": 10156,
+      "source_sha256": "b3295d7015de2dbf1bea2200c2b0cc4500021a52898d31c8a85a36f879b462fc",
+      "sha256": "b3295d7015de2dbf1bea2200c2b0cc4500021a52898d31c8a85a36f879b462fc",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_base.ld",
-      "bytes": 121,
-      "source_sha256": "964d551e11094459b742b0242b2eb33af937ddaa070eff15dbb1af918901bf32",
-      "sha256": "964d551e11094459b742b0242b2eb33af937ddaa070eff15dbb1af918901bf32",
+      "bytes": 157,
+      "source_sha256": "1614d52e8e748f55dcf309153bdac8f12486acf75208cd249fa695f81b419eed",
+      "sha256": "1614d52e8e748f55dcf309153bdac8f12486acf75208cd249fa695f81b419eed",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP F&P/src/build/apapfp_base_2.bin",
+      "bytes": 780,
+      "source_sha256": "53cb3e12be4730f807e398b8331656f8c1236a24095d3965f96c2cebe7a37bf5",
+      "sha256": "53cb3e12be4730f807e398b8331656f8c1236a24095d3965f96c2cebe7a37bf5",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_base_apapfp.o",
-      "bytes": 7172,
-      "source_sha256": "3c40cd29b7730da5a18e9692016baa2ebf908b4698f7246eef628554d7ca3c15",
-      "sha256": "3c40cd29b7730da5a18e9692016baa2ebf908b4698f7246eef628554d7ca3c15",
+      "bytes": 8212,
+      "source_sha256": "1100aa795c2dc3308e5d524ba5cf34e14ab673e298c79419a483f48a4f70aa72",
+      "sha256": "1100aa795c2dc3308e5d524ba5cf34e14ab673e298c79419a483f48a4f70aa72",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_from_v26.bin",
-      "bytes": 5576,
-      "source_sha256": "593d2477ab54f712c1a2ae6056e8b62a3c0f9483c3d47ce82fcd657d5393969f",
-      "sha256": "593d2477ab54f712c1a2ae6056e8b62a3c0f9483c3d47ce82fcd657d5393969f",
+      "bytes": 5356,
+      "source_sha256": "9210641bf0965dd69220c958cc3b2ad75c72c045a5f9dc0c92e0555ca9ed3d31",
+      "sha256": "9210641bf0965dd69220c958cc3b2ad75c72c045a5f9dc0c92e0555ca9ed3d31",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_from_v26.elf",
-      "bytes": 12168,
-      "source_sha256": "38bebf6785723789dc0dee3efa067bcc23f95632dda9de9269afe3d9b176974d",
-      "sha256": "38bebf6785723789dc0dee3efa067bcc23f95632dda9de9269afe3d9b176974d",
+      "bytes": 12068,
+      "source_sha256": "e77881119c77bd11b54f4f16df6981e6982bd9db106919d7c3b7ccbe3a77b86e",
+      "sha256": "e77881119c77bd11b54f4f16df6981e6982bd9db106919d7c3b7ccbe3a77b86e",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_from_v26.ld",
-      "bytes": 121,
-      "source_sha256": "964d551e11094459b742b0242b2eb33af937ddaa070eff15dbb1af918901bf32",
-      "sha256": "964d551e11094459b742b0242b2eb33af937ddaa070eff15dbb1af918901bf32",
+      "bytes": 157,
+      "source_sha256": "1614d52e8e748f55dcf309153bdac8f12486acf75208cd249fa695f81b419eed",
+      "sha256": "1614d52e8e748f55dcf309153bdac8f12486acf75208cd249fa695f81b419eed",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/APAP F&P/src/build/apapfp_from_v26_2.bin",
+      "bytes": 780,
+      "source_sha256": "bcf568857afd20762303e2fd81116ce76ecc50e6ec1e598e70c99923094987ed",
+      "sha256": "bcf568857afd20762303e2fd81116ce76ecc50e6ec1e598e70c99923094987ed",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_from_v26_apapfp.o",
-      "bytes": 7172,
-      "source_sha256": "87088a9f350c7bd72db6688982f2fbce7636f2a04a60e24123160f1070b503bc",
-      "sha256": "87088a9f350c7bd72db6688982f2fbce7636f2a04a60e24123160f1070b503bc",
+      "bytes": 8216,
+      "source_sha256": "dd50ded8edbd01ca319e341fd6e6cc83e5903bcb84a520a8ed582755f69b7fad",
+      "sha256": "dd50ded8edbd01ca319e341fd6e6cc83e5903bcb84a520a8ed582755f69b7fad",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build/apapfp_from_v26_kpap_modes.o",
-      "bytes": 3120,
-      "source_sha256": "3cf39a4d40e9b10e5fa11e84b099ce8d33d9e73a7e386d982fbee8b3ced54d57",
-      "sha256": "3cf39a4d40e9b10e5fa11e84b099ce8d33d9e73a7e386d982fbee8b3ced54d57",
+      "bytes": 2864,
+      "source_sha256": "1fb888b2d4705be88f94b4fb9fb65bc4e81095571a39c9c0cf00baded67a83f3",
+      "sha256": "1fb888b2d4705be88f94b4fb9fb65bc4e81095571a39c9c0cf00baded67a83f3",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/build_payload.py",
-      "bytes": 5000,
-      "source_sha256": "f036ad2bd7a82424213bd9ff4bf9f615aee784a88278014ab132b46571d64cc9",
-      "sha256": "f036ad2bd7a82424213bd9ff4bf9f615aee784a88278014ab132b46571d64cc9",
+      "bytes": 5659,
+      "source_sha256": "0baf41d4657944575aa5871b6e5d073b6c9aa04239b307e8ab69078164b195e2",
+      "sha256": "0baf41d4657944575aa5871b6e5d073b6c9aa04239b307e8ab69078164b195e2",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/kpap_modes.c",
-      "bytes": 4978,
-      "source_sha256": "bca6d6ce8103abd786f9944c2749533d8b362f8d9fffcadee56e6beb69741d35",
-      "sha256": "bca6d6ce8103abd786f9944c2749533d8b362f8d9fffcadee56e6beb69741d35",
+      "bytes": 6118,
+      "source_sha256": "fb6d598404d5347ccf37734ab370428f64034ea6d4e02537c21aa9160fbc836d",
+      "sha256": "fb6d598404d5347ccf37734ab370428f64034ea6d4e02537c21aa9160fbc836d",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/kpap_step.inc",
-      "bytes": 7527,
-      "source_sha256": "3a33b43d0217ab7a38be9a11add880c829ad28bde9d1c44bf748d61fc06b3093",
-      "sha256": "3a33b43d0217ab7a38be9a11add880c829ad28bde9d1c44bf748d61fc06b3093",
+      "bytes": 6835,
+      "source_sha256": "15b44b706663ee07677ef9afe66409eff102b8fd3403e1f2ae2faa73ce1b3c65",
+      "sha256": "15b44b706663ee07677ef9afe66409eff102b8fd3403e1f2ae2faa73ce1b3c65",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/src/variants.json",
-      "bytes": 3194,
-      "source_sha256": "12ba410005174b20a9038c2b1be3811a5ed4362c30467e4d6a536547f4964081",
-      "sha256": "12ba410005174b20a9038c2b1be3811a5ed4362c30467e4d6a536547f4964081",
+      "bytes": 3280,
+      "source_sha256": "c20189638a2a3639adb88f44b334d73e8d9d15b64698d517a9626c6dc133fb23",
+      "sha256": "c20189638a2a3639adb88f44b334d73e8d9d15b64698d517a9626c6dc133fb23",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/tools/annotations.json",
-      "bytes": 4773,
-      "source_sha256": "d2665b5b0a94304e49e790b1fd5ebb384f1e948f3606ca9c1629a5c9646b098a",
-      "sha256": "aab8a48012eb7e8d45e11928eb7ccf1ad6c00663194d67faf0f553d09fa5a899",
+      "bytes": 5375,
+      "source_sha256": "9da4c744a8b00ab3ca5a4a963de590189891bdec29b4b84235c96a54766034fc",
+      "sha256": "007ebecf692cdf610269de16dbb3ba9b8077d876e69ed1f4bfc8f98a421445eb",
       "workstation_path_redacted": true
     },
     {
@@ -1752,16 +1780,16 @@
     },
     {
       "path": "patches/APAP F&P/tools/check_stack.py",
-      "bytes": 6409,
-      "source_sha256": "b3b4170db18f9f5c3077b86750f9e68ca90e28a4e61e7fd4b5fde18e1284bbb6",
-      "sha256": "b3b4170db18f9f5c3077b86750f9e68ca90e28a4e61e7fd4b5fde18e1284bbb6",
+      "bytes": 6392,
+      "source_sha256": "199827853389ae21eb91de134e38da24daca59dad6f36d4df3c72f4df47df51a",
+      "sha256": "199827853389ae21eb91de134e38da24daca59dad6f36d4df3c72f4df47df51a",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/APAP F&P/tools/fp_model.py",
-      "bytes": 15940,
-      "source_sha256": "a7e8f263226dacd14d30f0cd77f9c8d4323e6b1cbed0d9b82e20ad4567e68222",
-      "sha256": "a7e8f263226dacd14d30f0cd77f9c8d4323e6b1cbed0d9b82e20ad4567e68222",
+      "bytes": 18410,
+      "source_sha256": "f29edbb4a0276749a31182da488561d9bd9f227f072989f4e53a45e453ce2e32",
+      "sha256": "f29edbb4a0276749a31182da488561d9bd9f227f072989f4e53a45e453ce2e32",
       "workstation_path_redacted": false
     },
     {
@@ -1773,9 +1801,9 @@
     },
     {
       "path": "patches/APAP F&P/tools/unit_test_apapfp.py",
-      "bytes": 37570,
-      "source_sha256": "4afed3ac121137bbf9ef242409a93d1ae5346383d6ed2937a996a5d82889dd27",
-      "sha256": "4afed3ac121137bbf9ef242409a93d1ae5346383d6ed2937a996a5d82889dd27",
+      "bytes": 54862,
+      "source_sha256": "696b5a7a3b1d776d422823194687e31f916a59efddef5135b3f8a47237054046",
+      "sha256": "696b5a7a3b1d776d422823194687e31f916a59efddef5135b3f8a47237054046",
       "workstation_path_redacted": false
     },
     {
@@ -2368,9 +2396,9 @@
     },
     {
       "path": "patches/Auto Light/README.md",
-      "bytes": 31916,
-      "source_sha256": "ee85d7d1811715a8ea9b52d40cad869c10460e40394fb756f6c2baa3b6ed0d27",
-      "sha256": "ee85d7d1811715a8ea9b52d40cad869c10460e40394fb756f6c2baa3b6ed0d27",
+      "bytes": 33137,
+      "source_sha256": "0c9cd53564b75ffa29743ad84fc440390a8bf9a8b15d5b24bf6b4bf4120ea090",
+      "sha256": "0c9cd53564b75ffa29743ad84fc440390a8bf9a8b15d5b24bf6b4bf4120ea090",
       "workstation_path_redacted": false
     },
     {
@@ -2921,9 +2949,9 @@
     },
     {
       "path": "patches/Col Pallete/README.md",
-      "bytes": 30848,
-      "source_sha256": "4643343ff5acf9d0965c31b510d1f1938f33ec00c758fc054da18db50e74584e",
-      "sha256": "4643343ff5acf9d0965c31b510d1f1938f33ec00c758fc054da18db50e74584e",
+      "bytes": 32243,
+      "source_sha256": "6e89f61fa1c5206b75753d1d0fa2b084f4cd7e5dbbbe314c1ca7ab54797984b5",
+      "sha256": "6e89f61fa1c5206b75753d1d0fa2b084f4cd7e5dbbbe314c1ca7ab54797984b5",
       "workstation_path_redacted": false
     },
     {
@@ -3411,72 +3439,72 @@
     },
     {
       "path": "patches/HFT/from_v27/patch.json",
-      "bytes": 6331,
-      "source_sha256": "04d67323ff9c2ad25ed4a3d0eede7c82f42efcbbec368aceb16d77dd5bf09e81",
-      "sha256": "04d67323ff9c2ad25ed4a3d0eede7c82f42efcbbec368aceb16d77dd5bf09e81",
+      "bytes": 5970,
+      "source_sha256": "4e0dc5d6dfc607429b226dd806b98228b96c2966b8ed649d1c55df458925eebe",
+      "sha256": "4e0dc5d6dfc607429b226dd806b98228b96c2966b8ed649d1c55df458925eebe",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/from_v27/payload/hft.lst",
-      "bytes": 22873,
-      "source_sha256": "6c2c57d318ae465cba2f5796a70a18db537057a7db979f908dba3907d3f31e3e",
-      "sha256": "6c2c57d318ae465cba2f5796a70a18db537057a7db979f908dba3907d3f31e3e",
+      "bytes": 23192,
+      "source_sha256": "dac3ebb43fa856523eec8ac14ce847bcb1602428b6a775bdd4e3d82c42784805",
+      "sha256": "dac3ebb43fa856523eec8ac14ce847bcb1602428b6a775bdd4e3d82c42784805",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/from_v27/payload/hft.sym",
       "bytes": 489,
-      "source_sha256": "57df1c9f9338799db85b27fa74c472a945d6deb99db39b430b24cc0eec21174b",
-      "sha256": "57df1c9f9338799db85b27fa74c472a945d6deb99db39b430b24cc0eec21174b",
+      "source_sha256": "1398940331da2b9a8d1c67584ac033fdfc08bf76ecf21424cffe4c1cb40a0509",
+      "sha256": "1398940331da2b9a8d1c67584ac033fdfc08bf76ecf21424cffe4c1cb40a0509",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/from_v27/payload/hft_code.bin",
-      "bytes": 1724,
-      "source_sha256": "c4a1327218d3ce85ec073342c9ab7a7e656897ed1228546417056e9289374f2b",
-      "sha256": "c4a1327218d3ce85ec073342c9ab7a7e656897ed1228546417056e9289374f2b",
+      "bytes": 1744,
+      "source_sha256": "59c8c88dc14fbaf2f6af476f1a71d8d1e4eaad75261b79fb3acb810db4850de6",
+      "sha256": "59c8c88dc14fbaf2f6af476f1a71d8d1e4eaad75261b79fb3acb810db4850de6",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/from_v27/tools/annotations.json",
-      "bytes": 4876,
-      "source_sha256": "9ad8ea890a266746458b8b95491f1085d21abb7a9f3bb80aa6474972f96c09b8",
-      "sha256": "c5615b3d57a52c82319414091e57e9d0c9ad72dd3bf444a7d6a60645e9a89a94",
+      "bytes": 4537,
+      "source_sha256": "46584a078f8f07a5c60b3cc97bf91843ebd4caa6631336084c41d52e15b14850",
+      "sha256": "0703c9206b8931b1215864376d3ea2476c3e773cab2bf45bebcf03bd454be766",
       "workstation_path_redacted": true
     },
     {
       "path": "patches/HFT/patch.json",
       "bytes": 6004,
-      "source_sha256": "ca44849f1a0fc6251ba431b984604199d8783f202dbbef5160bd202d8c5170ec",
-      "sha256": "ca44849f1a0fc6251ba431b984604199d8783f202dbbef5160bd202d8c5170ec",
+      "source_sha256": "dc785c85525bfb88f8648539024504d05ef38710d3cfaa9e50c68e4df24f738c",
+      "sha256": "dc785c85525bfb88f8648539024504d05ef38710d3cfaa9e50c68e4df24f738c",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/payload/hft.lst",
-      "bytes": 22577,
-      "source_sha256": "4a61d4d49dc91c8fef56b098a19056389ab47ad63a17d1982978a1c4231dba79",
-      "sha256": "4a61d4d49dc91c8fef56b098a19056389ab47ad63a17d1982978a1c4231dba79",
+      "bytes": 22900,
+      "source_sha256": "63005de4bcc237dff850e3924c1c70bacb90f5f33c2fe78a712334224e99346d",
+      "sha256": "63005de4bcc237dff850e3924c1c70bacb90f5f33c2fe78a712334224e99346d",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/payload/hft.sym",
       "bytes": 489,
-      "source_sha256": "ee114f6f0a01a32697c5eb7a4d181e6a6d56fd4d345b3edb446e2e5b7af824ec",
-      "sha256": "ee114f6f0a01a32697c5eb7a4d181e6a6d56fd4d345b3edb446e2e5b7af824ec",
+      "source_sha256": "dcf51b96063114cc0c52ad7652e7d1e4839421e5e53139ed43814dd0b9949cec",
+      "sha256": "dcf51b96063114cc0c52ad7652e7d1e4839421e5e53139ed43814dd0b9949cec",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/payload/hft_code.bin",
-      "bytes": 1704,
-      "source_sha256": "a1fc9b6237f70189741b253b057a0b375eb27cf27a870337a86a5ddc001bd42d",
-      "sha256": "a1fc9b6237f70189741b253b057a0b375eb27cf27a870337a86a5ddc001bd42d",
+      "bytes": 1724,
+      "source_sha256": "0abe4744175cd2f4a84eca51e338264ac7f9b90dfe5189267a19f6b71e676e55",
+      "sha256": "0abe4744175cd2f4a84eca51e338264ac7f9b90dfe5189267a19f6b71e676e55",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/README.md",
-      "bytes": 37044,
-      "source_sha256": "004d32def500509ccfe9231414190cf96482da98bf7f8f1fde7ed37d7ccd4695",
-      "sha256": "004d32def500509ccfe9231414190cf96482da98bf7f8f1fde7ed37d7ccd4695",
+      "bytes": 40637,
+      "source_sha256": "53729ec8de52410067a6f0de1fac973e57ff4aa4850366acad2a68582b0b0809",
+      "sha256": "53729ec8de52410067a6f0de1fac973e57ff4aa4850366acad2a68582b0b0809",
       "workstation_path_redacted": false
     },
     {
@@ -3621,30 +3649,30 @@
     },
     {
       "path": "patches/HFT/src/hft.c",
-      "bytes": 19677,
-      "source_sha256": "048029973405a31a51d7b17cdee2d62a7da66ab2d5e197ae333247bd202eb8b3",
-      "sha256": "048029973405a31a51d7b17cdee2d62a7da66ab2d5e197ae333247bd202eb8b3",
+      "bytes": 20548,
+      "source_sha256": "0ae191f5f58eb2864feac1cae4fe5f03c23175a1d656175a3dfd581a852a11c2",
+      "sha256": "0ae191f5f58eb2864feac1cae4fe5f03c23175a1d656175a3dfd581a852a11c2",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/src/variants.json",
       "bytes": 5627,
-      "source_sha256": "7409c14b4a7d25c17fd31b6c1559d3ecfae2a13b4a59adf8e4523e50616a27be",
-      "sha256": "7409c14b4a7d25c17fd31b6c1559d3ecfae2a13b4a59adf8e4523e50616a27be",
+      "source_sha256": "cde0b077285b70bc4d92349f7190d1ba8a91b7946a21992fff1fcf633dc21fb5",
+      "sha256": "cde0b077285b70bc4d92349f7190d1ba8a91b7946a21992fff1fcf633dc21fb5",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/HFT/tools/annotations.json",
       "bytes": 4575,
-      "source_sha256": "f60311370530ba8448f4bc7234ff1a2c3437133a976b8043ed97b376a32a9f92",
-      "sha256": "969c337f94cb8b83ff0f10a9a219ce11feb95caa450ce871e346369adefd890b",
+      "source_sha256": "3ab41293ff5b804b54fb7b6b0a157af2ada2753a1201672a692e2c13a331ccbc",
+      "sha256": "f2ee0bf373e803687fb1674375d5d098100f49c9831b6d82461adb3384edc787",
       "workstation_path_redacted": true
     },
     {
       "path": "patches/HFT/tools/check_stack.py",
-      "bytes": 6389,
-      "source_sha256": "0323fbeddb33d8cf66c7666e77bb6a590888a9bca3a48372c1bcdba85e2873f1",
-      "sha256": "0323fbeddb33d8cf66c7666e77bb6a590888a9bca3a48372c1bcdba85e2873f1",
+      "bytes": 6372,
+      "source_sha256": "9ed740691c3b7075e986db2b076ae241474f5702904462830b8804b4b9be953d",
+      "sha256": "9ed740691c3b7075e986db2b076ae241474f5702904462830b8804b4b9be953d",
       "workstation_path_redacted": false
     },
     {
@@ -4706,9 +4734,9 @@
     },
     {
       "path": "patches/Permode/README.md",
-      "bytes": 31198,
-      "source_sha256": "53a6cec1f5d22ee9af02feb45b9f06db7a064a28e0d9a5712b55a42cb01746db",
-      "sha256": "53a6cec1f5d22ee9af02feb45b9f06db7a064a28e0d9a5712b55a42cb01746db",
+      "bytes": 32593,
+      "source_sha256": "41f965b449fc963d2d8f93ae711e4d9c4891ec155f59a0473e7823bd6d7d00b4",
+      "sha256": "41f965b449fc963d2d8f93ae711e4d9c4891ec155f59a0473e7823bd6d7d00b4",
       "workstation_path_redacted": false
     },
     {
@@ -5007,9 +5035,9 @@
     },
     {
       "path": "patches/Ramp Auto/README.md",
-      "bytes": 34215,
-      "source_sha256": "c741a045ddb9e95dff33ccd5dca0d06fab915e272100f88d28d53daddb47a6ca",
-      "sha256": "c741a045ddb9e95dff33ccd5dca0d06fab915e272100f88d28d53daddb47a6ca",
+      "bytes": 35436,
+      "source_sha256": "bd8fe7ba8f298d16d735627f8d22070206dac31f95b6c28f204618f2bc857565",
+      "sha256": "bd8fe7ba8f298d16d735627f8d22070206dac31f95b6c28f204618f2bc857565",
       "workstation_path_redacted": false
     },
     {
@@ -5931,9 +5959,9 @@
     },
     {
       "path": "patches/Roof 12cmH2O/README.md",
-      "bytes": 33840,
-      "source_sha256": "653b276929c025e67622f0c3aeb19a29a70e9af63189767cd7fbd44cccf168bb",
-      "sha256": "653b276929c025e67622f0c3aeb19a29a70e9af63189767cd7fbd44cccf168bb",
+      "bytes": 35235,
+      "source_sha256": "e91f70d53b7d41a378eb0bc608e12b3764ac3120d311b482621fb98d65b4552e",
+      "sha256": "e91f70d53b7d41a378eb0bc608e12b3764ac3120d311b482621fb98d65b4552e",
       "workstation_path_redacted": false
     },
     {

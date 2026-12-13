@@ -20,10 +20,10 @@
  ],
  "models": {
   "ASV": {
-   "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29a_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "input_sha1": "348b494187a66c66932bf8c52ec941d58fc4befd",
-   "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29fi_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "output_sha1": "e82f365f2b6272f7017738ef49c56fc3ef576a33"
+   "input_name": "hft_pub_v27_ASV.bin",
+   "input_sha1": "e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c",
+   "output_name": "lp_pub_v29fi.bin",
+   "output_sha1": "2e3638dfac54e8c5592d3824bf0846911f2607d4"
   }
  },
  "regions": [

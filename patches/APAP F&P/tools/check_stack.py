@@ -96,14 +96,14 @@ def main():
                 for a, e, what in FORBIDDEN:
                     if ma < e and a < me: bad.append('%s at 0x%08X lies in %s' % (mr['id'], ma, what))
             for ma, me, mr, new in mine:
-                if mr['id'] in ('payload_code', 'new_strings', 'mode_option_records'):
+                if mr['kind'] == 'payload' or mr['id'] in ('new_strings', 'mode_option_records'):
                     old = mod.region_bytes(p, mr, 'old', model)
                     if set(old) != {0xFF}: bad.append('%s does not replace erased flash only' % mr['id'])
             code = [(ma, me) for ma, me, mr, _ in mine if mr['id'] == 'payload_code'][0]
             for ma, me, mr, new in mine:
                 if mr['kind'] == 'hook':
                     t = bl_target(new, ma)
-                    if t is None or not any(a <= t < e for a, e, r, _ in mine if r['id'] in ('payload_code', 'payload_second_area')): bad.append('%s does not branch into the injected code' % mr['id'])
+                    if t is None or not any(a <= t < e for a, e, r, _ in mine if r['kind'] == 'payload'): bad.append('%s does not branch into the injected code' % mr['id'])
             for s in sorted(set(shared)): print('    shared site  ' + s)
             for b in bad: print('    PROBLEM      ' + b)
             print('    injected code 0x%08X-0x%08X; %d regions; %s' % (code[0], code[1] - 1, len(mine), 'OK' if not bad else 'FAILED'))

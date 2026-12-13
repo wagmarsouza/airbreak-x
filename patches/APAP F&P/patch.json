@@ -1,7 +1,7 @@
 {
  "format": "s10-patch-1",
  "name": "Mode APAP F&P for SX567-0401 ASV (airbreak-plus base image)",
- "description": "Adds Mode APAP F&P: one more entry on the page of the Mode setting; inside the machine it is Mode AutoSet plus a stored flag. In that mode the pressure response of the AutoSet is replaced by rules measured on recordings of a Fisher & Paykel SleepStyle+ Auto, and the row 'Response' of the Comfort block gives place to a row 'SensAwake' (On / Off): when breathing looks awake the pressure goes down to the Start Pressure and comes back with the next respiratory event. The Mode page is shown in a new order (AutoSet for Her after AutoSet, APAP F&P after APAP). Every other mode is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the ASV base image produced by the Base iVAPS+AutoEPAP patch.",
+ "description": "Adds Mode APAP F&P: one more entry on the page of the Mode setting; inside the machine it is Mode AutoSet plus a stored flag. In that mode the pressure response of the AutoSet is replaced by rules measured on recordings of a Fisher & Paykel SleepStyle+ Auto, and the row 'Response' of the Comfort block gives place to a row 'SensAwake' (On / Off): when breathing looks awake the pressure goes down to the Start Pressure and comes back with the next respiratory event. The Mode page is shown in a new order (AutoSet for Her after AutoSet, APAP F&P after APAP). Since 2026-11-29 the row 'SensAwake' is also offered in Mode AutoSet, AutoSet for Her and APAP, one choice for each mode, born Off. Every other mode is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the ASV base image produced by the Base iVAPS+AutoEPAP patch.",
  "base_address": "0x08000000",
  "image_size": 1048576,
  "crc_blocks": [
@@ -23,7 +23,7 @@
    "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401.bin",
    "input_sha1": "60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe",
    "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-APAPFP.bin",
-   "output_sha1": "2802bbcd1b15be34977ad988c0aa0c8dbe94c51f"
+   "output_sha1": "98a675133feb75e37688c1d77f6034cd34147114"
   }
  },
  "regions": [
@@ -32,18 +32,18 @@
    "address": "0x08005C4C",
    "length": 28,
    "kind": "data",
-   "title": "Numeric variable RCF (id 0x0098) descriptor: reclaimed Reminder variable -> the APAP F&P flag, 0 to 1, default 0, no name and no row",
+   "title": "Numeric variable RCF (id 0x0098) descriptor: reclaimed Reminder variable -> bit 0 the APAP F&P flag, bits 1 to 4 the SensAwake choice remembered for each of the four modes; 0 to 31, default 0, no name and no row",
    "old": "870000000801de00060000001800000001000000000001000100de00",
-   "new": "070000000801de00000000000100000000000000000001000100de00"
+   "new": "070000000801de00000000001f00000000000000000001000100de00"
   },
   {
    "id": "var_rcm_descriptor",
    "address": "0x08005C68",
    "length": 28,
    "kind": "data",
-   "title": "Numeric variable RCM (id 0x0099) descriptor: reclaimed Reminder variable -> \"SensAwake\", 0 (Off) to 1 (On), default 1",
+   "title": "Numeric variable RCM (id 0x0099) descriptor: reclaimed Reminder variable -> \"SensAwake\", 0 (Off) to 1 (On), default 0",
    "old": "870000000801de00060000001800000001000000000001000100de00",
-   "new": "070000000801746f010000000100000000000000000001000100de00"
+   "new": "070000000801746f000000000100000000000000000001000100de00"
   },
   {
    "id": "mode_option_count",
@@ -62,6 +62,20 @@
    "title": "MOP descriptor: string of the first option 241 -> 28564 (13 consecutive new records)",
    "old": "f100",
    "new": "946f"
+  },
+  {
+   "id": "payload_second_area",
+   "address": "0x08023800",
+   "length": 780,
+   "kind": "payload",
+   "title": "Injected code (apapfp.c), second area: the routines of the menu rows (Response, SensAwake, Start Pressure) and of the SensAwake choice of each mode, in factory-erased flash of the configuration block",
+   "old": {
+    "fill": "ff"
+   },
+   "new": {
+    "file": "payload/apapfp_second_area.bin",
+    "sha1": "ff835443dc86cca9b0b0f6ce5185981f74a2fe6d"
+   }
   },
   {
    "id": "new_strings",
@@ -88,7 +102,7 @@
   {
    "id": "payload_code",
    "address": "0x0803BF80",
-   "length": 3768,
+   "length": 3720,
    "kind": "payload",
    "title": "Injected code (apapfp.c): Mode page option and order, SensAwake row, pressure response, in factory-erased flash of the configuration block",
    "old": {
@@ -96,7 +110,7 @@
    },
    "new": {
     "file": "payload/apapfp_code.bin",
-    "sha1": "09b42ec6e3a7234f8414ea43c8c6569057d27c13"
+    "sha1": "41f629939d0dc79fbb3f83092bccca0dcfc628e3"
    }
   },
   {
@@ -115,7 +129,7 @@
    "kind": "hook",
    "title": "Clinical Settings list: the call that creates the Mode row, bl 0x08065D54 -> bl fp_hook_mode",
    "old": "03f07cfe",
-   "new": "daf724f9"
+   "new": "daf75af8"
   },
   {
    "id": "hook_response",
@@ -124,7 +138,7 @@
    "kind": "hook",
    "title": "Clinical Settings list: the call that appends the Response row, bl scrollbar_add_item -> bl fp_hook_response",
    "old": "02f023fd",
-   "new": "d9f759ff"
+   "new": "c1f731fb"
   },
   {
    "id": "hook_start",
@@ -133,18 +147,18 @@
    "kind": "hook",
    "title": "Clinical Settings list: the call that appends the Start Pressure row of the AutoSet, bl scrollbar_add_item -> bl fp_hook_start",
    "old": "02f0e2fc",
-   "new": "d9f73cff"
+   "new": "c1f714fb"
   },
   {
    "id": "menu_registry_record",
    "address": "0x080637C6",
    "length": 8,
    "kind": "data",
-   "title": "airbreak custom-menu registry: one record {container 0x7F, numeric, variable 0x0099, mode mask 0x00000002 = AutoSet} in place of the terminator",
+   "title": "airbreak custom-menu registry: one record {container 0x7F, numeric, variable 0x0099, mode mask 0x00000806 = AutoSet, APAP, AutoSet for Her} in place of the terminator",
    "old": {
     "fill": "ff"
    },
-   "new": "7f01990002000000"
+   "new": "7f01990006080000"
   },
   {
    "id": "step_sum",
@@ -153,7 +167,7 @@
    "kind": "data",
    "title": "Method table of the AutoSet module that sums the components: step routine 0x080B9C55 -> fp_sum_step",
    "old": "559c0b08",
-   "new": "f5ca0308"
+   "new": "99ca0308"
   },
   {
    "id": "step_flat",
@@ -162,7 +176,7 @@
    "kind": "data",
    "title": "Method table of the AutoSet flow-limitation (flattening) module: step routine 0x080B7231 -> fp_flat_step",
    "old": "31720b08",
-   "new": "5dc30308"
+   "new": "65c10308"
   },
   {
    "id": "step_apnea",
@@ -171,7 +185,7 @@
    "kind": "data",
    "title": "Method table of the AutoSet apnea module: step routine 0x080B96F5 -> fp_apnea_step",
    "old": "f5960b08",
-   "new": "d9ca0308"
+   "new": "71ca0308"
   },
   {
    "id": "step_snore",
@@ -180,7 +194,7 @@
    "kind": "data",
    "title": "Method table of the AutoSet snore module: step routine 0x080B2F89 -> fp_snore_step",
    "old": "892f0b08",
-   "new": "c1ca0308"
+   "new": "4bca0308"
   }
  ]
 }

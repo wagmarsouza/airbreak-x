@@ -8,15 +8,15 @@ Generated from packaged `patch.json` files. Each row is one transformation, not 
 | [patches/_previous_build_v14_v15/Full iVAPS+AutoEPAP](../patches/_previous_build_v14_v15/Full%20iVAPS%2BAutoEPAP/patch.json) | ForHer | `9b102de94cf89526c13b378a76b1572d61f1d0f7` | `53d5671ccba5db13b8ccde93d5c93e532790c697` |
 | [patches/_previous_build_v14_v15/Learn Targets](../patches/_previous_build_v14_v15/Learn%20Targets/patch.json) | ASV | `7d6839e1b65b1b545c75714de7659bf5fff7c842` | `b46cc8bf2a4248c0deda724f6b2a66b94587687e` |
 | [patches/_previous_build_v14_v15/Learn Targets](../patches/_previous_build_v14_v15/Learn%20Targets/patch.json) | ForHer | `53d5671ccba5db13b8ccde93d5c93e532790c697` | `593e1a141bd6a01eaf52887844a2a10e74a232a6` |
-| [patches/All languages/from_v29a](../patches/All%20languages/from_v29a/patch.json) | ASV | `348b494187a66c66932bf8c52ec941d58fc4befd` | `73762180f9ee827376bf0e4fd287879d493f6a2b` |
-| [patches/All languages/from_v29a_fi](../patches/All%20languages/from_v29a_fi/patch.json) | ASV | `348b494187a66c66932bf8c52ec941d58fc4befd` | `e82f365f2b6272f7017738ef49c56fc3ef576a33` |
-| [patches/All languages/from_v29a_italiano](../patches/All%20languages/from_v29a_italiano/patch.json) | ASV | `348b494187a66c66932bf8c52ec941d58fc4befd` | `fd3d0c649018175cbdd26d07ec24f73cca1498b3` |
-| [patches/All languages/from_v29a_polski](../patches/All%20languages/from_v29a_polski/patch.json) | ASV | `348b494187a66c66932bf8c52ec941d58fc4befd` | `e26fbd34ad4d7c10ec493266c65a0690b0e36804` |
-| [patches/All languages/from_v29a_turkce_polski](../patches/All%20languages/from_v29a_turkce_polski/patch.json) | ASV | `348b494187a66c66932bf8c52ec941d58fc4befd` | `7928bfcdd5ec161daa8a27a61dffc2136c9f0812` |
-| [patches/All languages/from_v29a_universal](../patches/All%20languages/from_v29a_universal/patch.json) | ASV | `348b494187a66c66932bf8c52ec941d58fc4befd` | `918272b95ca41c63cba236c0d5aad76805453ab4` |
+| [patches/All languages/from_v29a](../patches/All%20languages/from_v29a/patch.json) | ASV | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` | `85753eec2d2339c3a5b818105f1c1de1daf6130d` |
+| [patches/All languages/from_v29a_fi](../patches/All%20languages/from_v29a_fi/patch.json) | ASV | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` | `2e3638dfac54e8c5592d3824bf0846911f2607d4` |
+| [patches/All languages/from_v29a_italiano](../patches/All%20languages/from_v29a_italiano/patch.json) | ASV | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` | `0cdd8cfa28c8d111bbf54b136d69e7b3cc3ffbeb` |
+| [patches/All languages/from_v29a_polski](../patches/All%20languages/from_v29a_polski/patch.json) | ASV | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` | `91255fa747a39c751731d7fb2094d8199a82d108` |
+| [patches/All languages/from_v29a_turkce_polski](../patches/All%20languages/from_v29a_turkce_polski/patch.json) | ASV | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` | `db28eed65b9235547cfafea7bc382e9d06c4c977` |
+| [patches/All languages/from_v29a_universal](../patches/All%20languages/from_v29a_universal/patch.json) | ASV | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` | `ee81764b7590a96527f4efa3b3a3e2b4c7f67a70` |
 | [patches/All languages](../patches/All%20languages/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `290620af35544f5b361e8ac9d2d2291b24800da8` |
-| [patches/APAP F&P/from_v26](../patches/APAP%20F%26P/from_v26/patch.json) | ASV | `f0d75233acd7d6611d4553d1f400f58fd327ba1f` | `20c7dbaf5345af4e0c9835489508cb6cb6d19987` |
-| [patches/APAP F&P](../patches/APAP%20F%26P/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `2802bbcd1b15be34977ad988c0aa0c8dbe94c51f` |
+| [patches/APAP F&P/from_v26](../patches/APAP%20F%26P/from_v26/patch.json) | ASV | `21de25a69fae00670f875bd200da40ffdecb8bfb` | `737f78435a1dd2b5c766b8b111d2efc03999698a` |
+| [patches/APAP F&P](../patches/APAP%20F%26P/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `98a675133feb75e37688c1d77f6034cd34147114` |
 | [patches/APAP Lowenstein/from_v22h](../patches/APAP%20Lowenstein/from_v22h/patch.json) | ASV | `08131c45dc44e6ab4eb1b7a4f9b6507855ca8578` | `0b60ea0639f913ac2293a45c5c46959a08b36d78` |
 | [patches/APAP Lowenstein/from_v23h](../patches/APAP%20Lowenstein/from_v23h/patch.json) | ASV | `7f4367e678a75cef298c406f17bb1fc274dffdd6` | `38799a16e40b6aba6e1b0ef055af209bd3c292f0` |
 | [patches/APAP Lowenstein](../patches/APAP%20Lowenstein/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `ab50faab25952420a207082d8a317325155accf2` |
@@ -32,8 +32,8 @@ Generated from packaged `patch.json` files. Each row is one transformation, not 
 | [patches/Col Pallete](../patches/Col%20Pallete/patch.json) | ForHer | `9b102de94cf89526c13b378a76b1572d61f1d0f7` | `dc07717f507b439f2fc1f593153a511f2d75ac01` |
 | [patches/Full iVAPS+AutoEPAP](../patches/Full%20iVAPS%2BAutoEPAP/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `d219d3672f55cd3adb11b3bc166d2a9705339a8f` |
 | [patches/Full iVAPS+AutoEPAP](../patches/Full%20iVAPS%2BAutoEPAP/patch.json) | ForHer | `9b102de94cf89526c13b378a76b1572d61f1d0f7` | `7d1261b40196cbfda373687267a78cfae97406db` |
-| [patches/HFT/from_v27](../patches/HFT/from_v27/patch.json) | ASV | `20c7dbaf5345af4e0c9835489508cb6cb6d19987` | `348b494187a66c66932bf8c52ec941d58fc4befd` |
-| [patches/HFT](../patches/HFT/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `787b282103d1f5ecb3bed87bfb730fd5f473855d` |
+| [patches/HFT/from_v27](../patches/HFT/from_v27/patch.json) | ASV | `737f78435a1dd2b5c766b8b111d2efc03999698a` | `e5988a2d3a25d1e88ec62d8a21f3763dc9675f7c` |
+| [patches/HFT](../patches/HFT/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `3299f777d4411447edcf0b97e1ad76f4454f51b5` |
 | [patches/KairosPAP/from_v22](../patches/KairosPAP/from_v22/patch.json) | ASV | `015b8e5a80c3a0e7ad6dbeb5b661b22e91696df6` | `a45a982f00099a54f56c83e67814659e9f183fde` |
 | [patches/KairosPAP](../patches/KairosPAP/patch.json) | ASV | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` | `0e6d4604fa093dc1a6ccec96d03accf5cc7de69c` |
 | [patches/Learn Targets](../patches/Learn%20Targets/patch.json) | ASV | `d219d3672f55cd3adb11b3bc166d2a9705339a8f` | `644a5f0333fd639e8288bdcc4399e7d3c86e010b` |

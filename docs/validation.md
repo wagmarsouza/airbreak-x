@@ -1,10 +1,10 @@
 # Validation of this publication
 
-Publication checks performed on 2026-12-06. These results are distinct from historical package reports.
+Publication checks performed on 2026-12-06 and repeated on 2026-12-12, after the revision of the packages KairosPAP, Res Hour Counter, APAP Lowenstein, PCV, APAP F&P, HFT and All languages. These results are distinct from historical package reports.
 
 | Check | Result | Scope |
 |---|---|---|
-| Publication inventory / SHA-256 | 875 / 875 package files passed | Included files match the publication manifest; source hashes also retained. |
+| Publication inventory / SHA-256 | 896 / 896 package files passed | Included files match the publication manifest; source hashes also retained. |
 | Syntax and structure | Passed | Packaged Python syntax, JSON parsing, patch-region bounds and referenced payload sizes. |
 | Patch catalogue | 41 manifests, 56 model-specific transitions | Exact hashes indexed; not 56 independent features. |
 | Offline reconstruction and reversal | 55 / 56 passed; 0 failed; 1 not tested | Expected old/new bytes, output SHA-1, block CRCs and byte-exact restoration of each reachable input. |

@@ -12,9 +12,18 @@ Inputs of one pass (dict):
    pmin, pmax, pstart   Min Pressure, Max Pressure, Start Pressure (float variables 0x0A, 0x09, 0x05)
    ramp     Ramp Time is on (integer variable 0x03 >= 1)
    sa_on    SensAwake setting (variable 0x0099): 1 = On
+   kind     (optional) 'own' = APAP F&P, the default; 'guest' = another automatic mode (AutoSet, AutoSet for Her, APAP), where
+            the response of that mode is left alone and only SensAwake is added; 'steps' = a guest mode whose response moves the
+            flattening component in whole steps (Mode APAP with the APAP Lowenstein package): there `fl` is a step up of it
+   comps    (guest) sum of the three components the mode keeps above the minimum (float variables 0xA2 + 0xD5 + 0x2B) as the
+            engine finds them
 Outputs: above = level of the APAP above the minimum (goes to the flattening component, float variable 0xA2);
 off = SensAwake descent (the floor of the automatic pressure is lowered by it while the factory sum routine runs).
 Target pressure = max(4, min(pmin + above, pmax) - off).
+In a guest mode `above` is not written (the components belong to the mode); the descent ends at the awake pressure and stays
+there, off = (pmin - awake pressure) + comps, whatever the components do meanwhile; an obstructive apnea, a hypopnea, three
+flow-limited breaths in a row, a rise of the snore or apnea component (component_event()) or, in 'steps', a step up of the
+response end it, and the pressure goes back, at the same rate, to where the response of the mode has it.
 
 Where each number comes from: [card] measured on recordings of a SleepStyle+ Auto (17 sessions, 58 h); [dossier] patents and
 training material of the manufacturer; [choice] chosen for this patch."""
@@ -53,6 +62,7 @@ THR = F(2.0)               # L/min, threshold with hysteresis
 MINPH = 5                  # passes (0.5 s) a phase must last
 ML_PER_TICK = F(1.6666666) # ml per (L/min) in one pass
 BASE0 = 300 * 16           # baseline volume at the start, 1 / 16 ml
+OFFQ_MAX = 0x3FFFF         # the descent is kept in 18 bits (15.99994 cmH2O)
 ASLEEP, DESC, HOLD, RETURN = 0, 1, 2, 3
 MARK = 0xA
 
@@ -139,11 +149,17 @@ class Model:
         if pawake < P_FLOOR: pawake = P_FLOOR
         d = F(pmin - pawake)
         dropq = int(F(d * Q)) if d > F(0.0) else 0
+        if dropq > OFFQ_MAX: dropq = OFFQ_MAX
         if room < F(0.0): room = F(0.0)
         nmax = min(63, int(F(F(room * F(2.0)) + F(0.999))))
         roomq = int(F(room * Q))
         sa_on = i['sa_on'] == 1
         oa = i['oa'] & 0xF; hyp = i['hyp'] & 0xF
+        kind = i.get('kind', 'own'); own = kind == 'own'; guestq = 0
+        if not own:
+            level = F(i.get('comps', 0.0))
+            if level > room: level = room
+            if level > F(0.0): guestq = int(F(level * Q))
         t = now * 0.01
         if not self.valid or ((now - self.last) & 0xFFF) > 50:           # first pass of a therapy (R8)
             self.b = Breaths()
@@ -152,7 +168,7 @@ class Model:
             self.n = 0; self.quiet = 0; self.offq = 0; self.sa = ASLEEP
             self.any_dec = 0; self.dec_count = 0; self.inc_total = 0; self.wait = 0; self.hb = 0
             self.oa = oa; self.hyp = hyp
-            if sa_on and not i['ramp'] and dropq > 0: self.sa = HOLD; self.offq = dropq
+            if sa_on and not i['ramp'] and dropq > 0 and guestq == 0: self.sa = HOLD; self.offq = dropq
             self.valid = True
         self.last = now & 0xFFF
         w = self.b.step(i['flow'])
@@ -166,30 +182,37 @@ class Model:
             def press():
                 level = F(F(0.5) * F(self.n))
                 return F(pmin + (room if level > room else level))
-            if self.wait: self.wait -= 1
-            if self.hb: self.hb -= 1
-            for _ in range((hyp - self.hyp) & 0xF):                      # R3
-                self.decay = 0
-                self._obstruction(1, press(), nmax, t)
-            self.hyp = hyp
-            for _ in range((oa - self.oa) & 0xF):                        # R4
-                self.decay = 0
-                if self.pause: continue
-                if self.tc and press() < EVENT_LIMIT:
-                    self._respond(AP_STEPS, nmax, t)
-                    self.grp += 1
-                    if self.grp >= 3: self.grp = 0; self.pause = PAUSE_TICKS
-                self.tc = TC_TICKS
-            self.oa = oa
-            if self.tc:
-                self.tc -= 1
-                if self.tc == 0: self.grp = 0
-            if self.pause: self.pause -= 1
+            if not own:                                                  # the mode answers the events; here they only end a descent / stay
+                self.n = 0
+                if hyp != self.hyp or oa != self.oa or (i['fl'] and kind == 'steps'): self.component_event(t)
+                self.hyp = hyp; self.oa = oa
+            else:
+                if self.wait: self.wait -= 1
+                if self.hb: self.hb -= 1
+                for _ in range((hyp - self.hyp) & 0xF):                  # R3
+                    self.decay = 0
+                    self._obstruction(1, press(), nmax, t)
+                self.hyp = hyp
+                for _ in range((oa - self.oa) & 0xF):                    # R4
+                    self.decay = 0
+                    if self.pause: continue
+                    if self.tc and press() < EVENT_LIMIT:
+                        self._respond(AP_STEPS, nmax, t)
+                        self.grp += 1
+                        if self.grp >= 3: self.grp = 0; self.pause = PAUSE_TICKS
+                    self.tc = TC_TICKS
+                self.oa = oa
+                if self.tc:
+                    self.tc -= 1
+                    if self.tc == 0: self.grp = 0
+                if self.pause: self.pause -= 1
             if breath:
                 if self.fl_cur:                                          # R2
                     self.decay = 0
                     if self.fl_run < FL_RUN: self.fl_run += 1
-                    if self.fl_run >= FL_RUN: self._obstruction(0, press(), nmax, t)
+                    if self.fl_run >= FL_RUN:
+                        if own: self._obstruction(0, press(), nmax, t)
+                        else: self.component_event(t)
                 else:
                     self.fl_run = 0
                 self.fl_cur = 0
@@ -199,14 +222,14 @@ class Model:
                 if cond:
                     if self.awk <= self.runs: self.awk += 1
                     if self.awk == self.runs and sa_on:
-                        if self.sa in (ASLEEP, RETURN) and (self.n or dropq):
+                        if self.sa in (ASLEEP, RETURN) and (self.n or guestq or dropq):
                             self.sa = DESC; self.det = 1; self.quiet = 0
                             self.any_dec = 1; self.inc_total = 0          # a descent of SensAwake counts as 'there has been a decrease'
                         elif self.sa == DESC and self.det < 15: self.det += 1
                         self.log.append((t, 'sa'))
                 else:
                     self.awk = 0
-            if self.sa == ASLEEP:                                        # R1
+            if own and self.sa == ASLEEP:                                # R1
                 self.decay += 1
                 if self.decay >= DECAY_TICKS:
                     self.decay = 0
@@ -214,14 +237,16 @@ class Model:
                         self.n -= 1; self.any_dec = 1; self.inc_total = 0
                         self.dec_count += 1
                         if self.dec_count >= DEC_RESET: self.dec_count = 0
-        aboveq = min(self.n * 8192, roomq)                               # R7, R8
+        aboveq = min(self.n * 8192 if own else guestq, roomq)            # R7, R8
+        fullq = min(aboveq + dropq, OFFQ_MAX)                            # the whole descent: to the awake pressure
+        holdq = dropq if own else fullq                                  # APAP F&P gives its level up there (n = 0); a guest mode keeps its components
         if not sa_on and self.sa != ASLEEP: self.sa = RETURN
         if self.sa == DESC:
             self.offq += SA_RATES_Q[0] if self.det <= 1 else SA_RATES_Q[1] if self.det <= 5 else SA_RATES_Q[2] if self.det <= 9 else SA_RATES_Q[3]
-            if self.offq >= aboveq + dropq:
-                self.offq = dropq; self.n = 0; self.sa = HOLD; self.decay = 0
+            if self.offq >= fullq:
+                self.offq = holdq; self.n = 0; self.sa = HOLD; self.decay = 0
         elif self.sa == HOLD:
-            self.offq = dropq
+            self.offq = holdq
         elif self.sa == RETURN:
             if self.offq <= SA_RETURN_Q: self.offq = 0; self.sa = ASLEEP; self.det = 0
             else: self.offq -= SA_RETURN_Q
@@ -230,6 +255,11 @@ class Model:
         level = F(F(0.5) * F(self.n))
         self.above = room if level > room else level
         return self.above, self.offq
+
+    def component_event(self, t=0.0):  # called right after step(): the state is live
+        """guest modes: an event (or a rise of the snore / apnea component, seen after the engine pass) ends a descent or a stay"""
+        if self.valid and self.sa in (DESC, HOLD):
+            self.sa = RETURN; self.log.append((t, 0))
 
     def off(self):
         return F(F(self.offq) * F(1.0 / 16384.0))
@@ -249,6 +279,6 @@ class Model:
         s7 = self.any_dec | (self.dec_count << 1) | (self.inc_total << 4) | (self.wait << 6) | (self.hb << 14)      # NEW word: not in the v27 payload yet
         assert self.dec_count < 7 and self.hb < 512 and self.inc_total < 4 and self.wait < 256 and self.fl_run <= FL_RUN
         assert self.decay < 2048 and self.fl_run < 8 and self.awk < 4 and self.tc < 2048 and self.pause < 4096 and self.grp < 4 and self.det < 16
-        assert b.tph < 64 and b.per < 256 and b.rn < 8 and self.n < 64 and self.quiet < 64 and self.offq < (1 << 18) and b.baseq < 65536
+        assert b.tph < 64 and b.per < 256 and b.rn < 8 and self.n < 64 and self.quiet < 64 and self.offq <= OFFQ_MAX and b.baseq < 65536
         for x in (s0, s1, s2, s3, s4, s5, s6, s7): assert 0 <= x < 1 << 32
         return (s0, s1, s2, s3, s4, s5, s6, s7), F(b.vacc)

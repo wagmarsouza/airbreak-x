@@ -3,8 +3,8 @@
  "description": "Language pack. The set of languages of the image is replaced: every string record gets a new index array with one entry per language of this variant, the texts the image did not have are added in erased flash (taken from other firmwares of the same platform, matched record by record through the texts they share; the texts of this project's own packages were translated here), and the mask that gives each language its text column is rewritten. The two reads of the mask of allowed languages are redirected to injected code that returns the languages this variant offers. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). This variant offers: English, Deutsch, Turkce, Polski. Language row: the factory page. Input: the v29a ASV image (v27 + Mode HFT), build of 2026-11-23.",
  "models": {
   "ASV": {
-   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29a_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29p_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/findings/prova_fp/build/hft_pub_v27_ASV.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/findings/prova_fp/build/lp_pub_v29p.bin"
   }
  },
  "regions": [

@@ -46,6 +46,15 @@ extern int fw_ivars[];                               /* 0x2000E750 therapy integ
 #define IV_W0        0x65
 #define IV_W1        0x67
 #define FV_W2        (0x68 - 0x7E)   /* integer slot 0x68, addressed through the float array */
+#define FV_W3        0xB6            /* fourth word (2026-11-29): another working word of the iVAPS servo */
+
+/* One comfort layer at a time. softPAP 3 raises the pressure in inspiration and KPAP lowers it in the same
+ * inspiration, and each of the two reads the flow the other one causes. From 2026-11-29 to 2026-12-05 KPAP gave
+ * nothing in Mode APAP while softPAP was On, and no menu showed it. Since 2026-12-05 it is not decided here, and
+ * the menu shows it. The owner's rule (2026-12-08): the last setting wins. KPAP stored On puts softPAP and EPR at
+ * Off; softPAP or EPR stored On puts KPAP at Off. The APAP Lowenstein package does it for softPAP (row and
+ * therapy, once this package has put Mode APAP in the record of the KPAP row) and the KairosPAP package for EPR
+ * (in every Mode of that record). Here KPAP simply acts whenever its setting is On. */
 
 #include "kpap_step.inc"
 
@@ -76,13 +85,17 @@ void km_pressure_final(void *module)
 
 /* The "expiratory pressure" (float variable 0x91) is what the SD card record puts on its EprPress line. The routines
  * called first leave there the therapy pressure, or the pressure the factory EPR or softPAP lowers it to. While KPAP
- * is following the breathing in Mode APAP or AutoSet for Her the value is lowered by the largest relief KPAP gives at
- * this pressure, min(5, pressure - 5), never below 5 cmH2O (in Mode CPAP, AutoSet and APAP F&P the KairosPAP package
- * does the same with its own state). Nothing reads that variable to control pressure. */
+ * is following the breathing in Mode APAP or AutoSet for Her (a phase of the breath known, the state not older than
+ * RESTART_GAP passes) the value is lowered on every pass by the largest relief KPAP gives at this pressure,
+ * min(5, pressure - 5), never below 5 cmH2O: one continuous line at the lowest pressure of the breath (in Mode CPAP,
+ * AutoSet and APAP F&P the KairosPAP package does the same with its own state). Nothing reads that variable to
+ * control pressure. */
 void km_epr_step(void *module)
 {
 	km_chain_epr(module);
-	if ((u32)IV[IV_MODE] == 2 && ((u32)IV[IV_W0] & (3u << 21))) {
+	u32 w0 = (u32)IV[IV_W0];
+
+	if ((u32)IV[IV_MODE] == 2 && ((w0 >> 11) & 3) - 1 <= 1 && (((u32)IV[IV_TIME] - w0) & 0x7FF) <= RESTART_GAP) {      /* KPAP is following the breathing */
 		u32 mop = (u32)fw_variable_get(MOP_VAR);
 
 		if ((mop == MODE_APAP || mop == MODE_AFH) && fw_variable_get(KPAP_VAR) == 1) {

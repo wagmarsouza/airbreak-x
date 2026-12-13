@@ -3,8 +3,8 @@
  "description": "Adds Mode HFT (high flow therapy): one more entry, the last one, on the page of the Mode setting; inside the machine it is Mode CPAP plus a stored mark. In that mode the Settings list shows the row 'Flow' (15 to 40 L/min) right below Mode and hides the pressure, mask, ramp and relief rows; the climate rows and everything from Accessories down stay as in the other modes. The pressure of the CPAP mode is driven by a flow servo, between 2 and 25 cmH2O, to keep the total flow measured by the device at the Flow setting; a blocked tube raises the factory 'Tubing blocked' alert; the cool-down of the humidifier after therapy lasts 90 minutes (drying). Every other mode is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). Input: the v27 ASV image (v26 + Mode APAP F&P), build of 2026-11-23.",
  "models": {
   "ASV": {
-   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v27_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v29a_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+   "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/findings/prova_fp/build/fp_sa_v26_ASV.bin",
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/findings/prova_fp/build/hft_pub_v27_ASV.bin"
   }
  },
  "regions": [
@@ -46,7 +46,7 @@
   {
    "id": "payload_code",
    "address": "0x0803B120",
-   "length": 1724,
+   "length": 1744,
    "kind": "payload",
    "title": "Injected code (hft.c): Mode page option, Flow row, hiding of the other rows in HFT, flow servo with the blocked-tube alert, drying time; in factory-erased flash of the configuration block",
    "file": "payload/hft_code.bin"
@@ -63,7 +63,7 @@
    "address": "0x08062058",
    "length": 4,
    "kind": "hook",
-   "title": "Clinical Settings list: the call that creates the Mode row, bl 0x0803C2A4 (the hook of the Mode APAP F&P package) -> bl hft_hook_mode"
+   "title": "Clinical Settings list: the call that creates the Mode row, bl 0x0803C114 (the hook of the Mode APAP F&P package) -> bl hft_hook_mode"
   },
   {
    "id": "hook_mask",

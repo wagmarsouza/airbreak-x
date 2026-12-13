@@ -46,7 +46,7 @@
   {
    "id": "payload_code",
    "address": "0x0803B120",
-   "length": 1704,
+   "length": 1724,
    "kind": "payload",
    "title": "Injected code (hft.c): Mode page option, Flow row, hiding of the other rows in HFT, flow servo with the blocked-tube alert, drying time; in factory-erased flash of the configuration block",
    "file": "payload/hft_code.bin"

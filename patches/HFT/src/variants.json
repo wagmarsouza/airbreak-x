@@ -200,20 +200,20 @@
    "fw_string": 134664351,
    "fw_alert_raise": 134652921,
    "fw_ivars": 536930128,
-   "hft_chain_mode": 134464165,
+   "hft_chain_mode": 134463765,
    "hft_chain_mask": 134474753,
    "hft_chain_acc": 134631053,
    "hft_chain_cpap": 134880271,
    "hft_chain_timer": 135184187,
-   "hft_prev_set_vt": 134468232,
-   "hft_prev_set_load": 134463469,
-   "hft_prev_set_commit": 134464093,
-   "hft_prev_mode_vt": 134468296,
-   "hft_prev_mode_text": 134463601
+   "hft_prev_set_vt": 134468012,
+   "hft_prev_set_load": 134363253,
+   "hft_prev_set_commit": 134363629,
+   "hft_prev_mode_vt": 134468076,
+   "hft_prev_mode_text": 134363561
   },
   "tables": {
    "hft_set_vtable": {
-    "source": 134468224,
+    "source": 134468004,
     "own": [
      4,
      5
@@ -223,12 +223,12 @@
      0,
      134633583,
      134633589,
-     134463469,
-     134464093,
+     134363253,
+     134363629,
      134633613,
      134633619,
      134633625,
-     134463405,
+     134363137,
      134633637,
      134633645,
      134633651,
@@ -238,7 +238,7 @@
     ]
    },
    "hft_mode_vtable": {
-    "source": 134468288,
+    "source": 134468068,
     "own": [
      27
     ],
@@ -270,7 +270,7 @@
      134669701,
      134669857,
      134669961,
-     134463601,
+     134363561,
      134670173,
      0,
      0,

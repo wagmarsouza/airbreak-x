@@ -1,10 +1,10 @@
 {
  "name": "Mode APAP F&P for SX567-0401 ASV (v26 -> v27)",
- "description": "Adds Mode APAP F&P: one more entry on the page of the Mode setting; inside the machine it is Mode AutoSet plus a stored flag. In that mode the pressure response of the AutoSet is replaced by rules measured on recordings of a Fisher & Paykel SleepStyle+ Auto, and the row 'Response' of the Comfort block gives place to a row 'SensAwake' (On / Off): when breathing looks awake the pressure goes down to the Start Pressure and comes back with the next respiratory event. The Mode page is shown in a new order (AutoSet for Her after AutoSet, APAP F&P after APAP). Every other mode is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). On this input (which has the KairosPAP and APAP Lowenstein packages) the Mode option 'APAP' is named 'APAP Löw' and the KPAP comfort layer also works in Mode APAP and Mode AutoSet for Her. Input: the v26 ASV image (v25 + Mode PCV).",
+ "description": "Adds Mode APAP F&P: one more entry on the page of the Mode setting; inside the machine it is Mode AutoSet plus a stored flag. In that mode the pressure response of the AutoSet is replaced by rules measured on recordings of a Fisher & Paykel SleepStyle+ Auto, and the row 'Response' of the Comfort block gives place to a row 'SensAwake' (On / Off): when breathing looks awake the pressure goes down to the Start Pressure and comes back with the next respiratory event. The Mode page is shown in a new order (AutoSet for Her after AutoSet, APAP F&P after APAP). Since 2026-11-29 the row 'SensAwake' is also offered in Mode AutoSet, AutoSet for Her and APAP, one choice for each mode, born Off. Every other mode is unchanged. No byte is written inside the airbreak-plus payload area (0x080FCF98-0x080FFFFE). On this input (which has the KairosPAP and APAP Lowenstein packages) the Mode option 'APAP' is named 'APAP Löw' and the KPAP comfort layer also works in Mode APAP and Mode AutoSet for Her; the rule of those packages (KPAP against EPR and softPAP: one comfort layer at a time, the last setting wins) then covers those two Modes too. Input: the v26 ASV image (v25 + Mode PCV).",
  "models": {
   "ASV": {
    "input": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v26_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/Finais/Novos/MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v27_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin"
+   "output": "C:/Users/USER/Projetos/S10-401-iVAPS/Fase1/findings/prova_fp/build/fp_sa_v26_ASV.bin"
   }
  },
  "regions": [
@@ -13,14 +13,14 @@
    "address": "0x08005C4C",
    "length": 28,
    "kind": "data",
-   "title": "Numeric variable RCF (id 0x0098) descriptor: reclaimed Reminder variable -> the APAP F&P flag, 0 to 1, default 0, no name and no row"
+   "title": "Numeric variable RCF (id 0x0098) descriptor: reclaimed Reminder variable -> bit 0 the APAP F&P flag, bits 1 to 4 the SensAwake choice remembered for each of the four modes; 0 to 31, default 0, no name and no row"
   },
   {
    "id": "var_rcm_descriptor",
    "address": "0x08005C68",
    "length": 28,
    "kind": "data",
-   "title": "Numeric variable RCM (id 0x0099) descriptor: reclaimed Reminder variable -> \"SensAwake\", 0 (Off) to 1 (On), default 1"
+   "title": "Numeric variable RCM (id 0x0099) descriptor: reclaimed Reminder variable -> \"SensAwake\", 0 (Off) to 1 (On), default 0"
   },
   {
    "id": "mode_option_count",
@@ -35,6 +35,14 @@
    "length": 2,
    "kind": "data",
    "title": "MOP descriptor: string of the first option 29460 -> 28564 (14 consecutive new records)"
+  },
+  {
+   "id": "payload_second_area",
+   "address": "0x08023800",
+   "length": 780,
+   "kind": "payload",
+   "title": "Injected code (apapfp.c), second area: the routines of the menu rows (Response, SensAwake, Start Pressure) and of the SensAwake choice of each mode, in factory-erased flash of the configuration block",
+   "file": "payload/apapfp_second_area.bin"
   },
   {
    "id": "new_strings",
@@ -53,7 +61,7 @@
   {
    "id": "payload_code",
    "address": "0x0803BF80",
-   "length": 5576,
+   "length": 5356,
    "kind": "payload",
    "title": "Injected code (apapfp.c, kpap_modes.c): Mode page option and order, SensAwake row, pressure response, KPAP in two more modes, in factory-erased flash of the configuration block",
    "file": "payload/apapfp_code.bin"
@@ -98,7 +106,7 @@
    "address": "0x080637F6",
    "length": 8,
    "kind": "data",
-   "title": "airbreak custom-menu registry: one record {container 0x7F, numeric, variable 0x0099, mode mask 0x00000002 = AutoSet} in place of the terminator"
+   "title": "airbreak custom-menu registry: one record {container 0x7F, numeric, variable 0x0099, mode mask 0x00000806 = AutoSet, APAP, AutoSet for Her} in place of the terminator"
   },
   {
    "id": "step_epr_record",
@@ -119,7 +127,7 @@
    "address": "0x080F8B18",
    "length": 4,
    "kind": "data",
-   "title": "Method table of the AutoSet flow-limitation (flattening) module: step routine 0x0803E001 (APAP Lowenstein package) -> fp_flat_step"
+   "title": "Method table of the AutoSet flow-limitation (flattening) module: step routine 0x0803E0AF (APAP Lowenstein package) -> fp_flat_step"
   },
   {
    "id": "step_apnea",
@@ -140,7 +148,7 @@
    "address": "0x080F93D0",
    "length": 4,
    "kind": "data",
-   "title": "Method table of the module that forms the final pressure command: step routine 0x0803F43D (kp_pressure_final, KairosPAP package) -> km_pressure_final"
+   "title": "Method table of the module that forms the final pressure command: step routine 0x0803F433 (kp_pressure_final, KairosPAP package) -> km_pressure_final"
   }
  ]
 }

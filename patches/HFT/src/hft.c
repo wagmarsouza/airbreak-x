@@ -72,6 +72,9 @@ extern const void *const hft_prev_mode_vt[];
 #define VAR_TUBE_C    0x005A
 #define VAR_TUBE_F    0x005B
 #define VAR_HUMIDITY  0x0059
+#define VAR_TARGET_VA 0x01ED   /* iVAPS: Target Va (the head of the block of four rows) */
+#define VAR_RO_FIRST  0x014C   /* iVAPS: the read-only rows of the block, MV, Vt and Vt/kg ... */
+#define VAR_RO_LAST   0x014E   /* ... 0x014C to 0x014E */
 
 #define FLOW_MIN      15
 #define FLOW_MAX      40
@@ -329,6 +332,13 @@ void hft_hook_accessories(void *list, void *header)
 
 		if (header_row ? id != TEXT_COMFORT
 			       : (id == VAR_HFT || id == VAR_CLIMATE || id == VAR_TUBE_C || id == VAR_TUBE_F || id == VAR_HUMIDITY))
+			continue;
+		/* The iVAPS block (Target Va and the three read-only rows MV, Vt, Vt/kg) keeps its factory table. The
+		 * menu package that selects those four rows as one block and previews the three values while Target Va
+		 * is edited recognises its rows by the address of that table (0x080F2BB8) and by these variable numbers:
+		 * with a copy in place of the table, the block and the live preview stop working. These rows are shown
+		 * only in iVAPS by their own rule, so in HFT (Mode CPAP) they are hidden without any help. */
+		if (!header_row && (id == VAR_TARGET_VA || (id >= VAR_RO_FIRST && id <= VAR_RO_LAST)))
 			continue;
 		for (k = 0; k < tables && seen[k] != vt; k++)
 			;
