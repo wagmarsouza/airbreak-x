@@ -5134,8 +5134,8 @@
     {
       "path": "patches/Res Hour Counter/from_v23/patch.json",
       "bytes": 5225,
-      "source_sha256": "af1f87589208946847551263d94921a637474198d85949e1674a28050486389a",
-      "sha256": "af1f87589208946847551263d94921a637474198d85949e1674a28050486389a",
+      "source_sha256": "f0c562cecb320cdc751de3810b3aae4a88348d1e82d479c8af6a73f745c7c524",
+      "sha256": "f0c562cecb320cdc751de3810b3aae4a88348d1e82d479c8af6a73f745c7c524",
       "workstation_path_redacted": false
     },
     {
@@ -5196,9 +5196,9 @@
     },
     {
       "path": "patches/Res Hour Counter/README.md",
-      "bytes": 59183,
-      "source_sha256": "7b998e9858c2959f26b51cd5cb03f01afb0f76307722daa2d9798a0416ece723",
-      "sha256": "7b998e9858c2959f26b51cd5cb03f01afb0f76307722daa2d9798a0416ece723",
+      "bytes": 60795,
+      "source_sha256": "18808e9380ce240a212e3f11e3fd75c273b5686904211bfb5d976eb8fef2cbe6",
+      "sha256": "18808e9380ce240a212e3f11e3fd75c273b5686904211bfb5d976eb8fef2cbe6",
       "workstation_path_redacted": false
     },
     {

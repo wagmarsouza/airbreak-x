@@ -1,5 +1,31 @@
 # Res Run Hours (reset of the run-hour meters) for SX567-0401 ASV
 
+## Revision 2026-12-12
+
+Only the variant `from_v23` changed again, because its input changed (the KairosPAP package was revised on
+2026-12-12): v23 `a45a982f00099a54f56c83e67814659e9f183fde` -> v23h `7f4367e678a75cef298c406f17bb1fc274dffdd6`
+(checksums 5ee5 / fc23). The payload and every region are the same as before; apply and revert were rerun on the
+three variants, and `.` and `from_v22/` gave the same output images as before (`a81dea66…`, `08131c45…`).
+
+### Input images, and what this patch needs from airbreak-plus
+
+No variant can be applied to a factory image; `apply_patch.py` refuses any input whose SHA-1 is not the expected
+one. From a factory image the shortest path is:
+
+| Step | SHA-1 |
+|---|---|
+| factory SX567-0401 image, ASV line (not distributed here) | `a348127fe65613e53b9f88a719a8a60c1ba4767d` |
+| + package *Base iVAPS+AutoEPAP* (ASV model) | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |
+| + this patch, variant `.` | `a81dea66d0d0472fa342f9127f45f3de1e0b1cc5` |
+
+The base image is the output of **airbreak-plus**
+([m-kozlowski/airbreak-plus](https://github.com/m-kozlowski/airbreak-plus), MIT licence), which builds on
+**Airbreak** ([osresearch/airbreak](https://github.com/osresearch/airbreak)); the *Base iVAPS+AutoEPAP* package
+repackages that output as a byte-exact patch and lists the option set that produces it. This patch was built and
+checked on that base and on the images that follow it in this collection; a factory image patched with a smaller
+airbreak-plus option set was not tried. The regions this patch shares with the base are listed by
+`tools/check_stack.py`.
+
 ## Revision 2026-11-22
 
 Only the variant `from_v23` changed, because its input changed (the KairosPAP package was revised): v23
@@ -39,7 +65,7 @@ There are three variants of the same patch, for three input images (ASV line onl
 |---|---|---|
 | `.` | base → base + Res Run Hours (`…-0401-ResHourCounter.bin`) | `60d7846b…` → `a81dea66d0d0472fa342f9127f45f3de1e0b1cc5` |
 | `from_v22/` | v22 → **v22h** (`…_v22h_…_RampAuto_AutoLight.bin`) | `015b8e5a…` → `08131c45dc44e6ab4eb1b7a4f9b6507855ca8578` |
-| `from_v23/` | v23 → **v23h** (`…_v23h_…_AutoLight_KPAP.bin`) | `4d0d1802…` → `facbc48f302eb67f8cc96feeb577cbef708677b7` |
+| `from_v23/` | v23 → **v23h** (`…_v23h_…_AutoLight_KPAP.bin`) | `a45a982f…` → `7f4367e678a75cef298c406f17bb1fc274dffdd6` |
 
 The base image is the ASV output of the *Base iVAPS+AutoEPAP* package. The v22 image is the output
 of the *Auto Light* package (`from_v21/`), the v23 image the output of the *KairosPAP* package
