@@ -1,5 +1,34 @@
 # Mode PCV (pressure-controlled ventilation with a volume target) for SX567-0401 ASV
 
+## Revision 2026-12-12
+
+Only the variant `from_v25` changed, because its input changed (the KairosPAP and APAP Lowenstein packages before it
+were revised): v25 `38799a16e40b6aba6e1b0ef055af209bd3c292f0` -> v26 `21de25a69fae00670f875bd200da40ffdecb8bfb`.
+The source is the same; the payload of that variant differs only in the address of the routine it chains at the Mask
+call (`lw_hook_mask` of the APAP Lowenstein package moved). The variant `.` gives the same output image as before
+(`c174f6f4b79c4c42ce9f14e9b48473d6aae124b5`). Apply and revert were rerun on both variants; `src/build_payload.py`
+and `tools/check_stack.py` pass.
+
+### Input images, and what this patch needs from Airbreak and airbreak-plus
+
+No variant can be applied to a factory image; `apply_patch.py` refuses any input whose SHA-1 is not the expected
+one. From a factory image the shortest path is:
+
+| Step | SHA-1 |
+|---|---|
+| factory SX567-0401 image, ASV line (not distributed here) | `a348127fe65613e53b9f88a719a8a60c1ba4767d` |
+| + package *Base iVAPS+AutoEPAP* (ASV model) | `60d7846b5dfb892b3c4e04b60b1f09c73e4a64fe` |
+| + this patch, variant `.` | `c174f6f4b79c4c42ce9f14e9b48473d6aae124b5` |
+
+The base image is the output of **airbreak-plus**
+([m-kozlowski/airbreak-plus](https://github.com/m-kozlowski/airbreak-plus), MIT licence), which builds on
+**Airbreak** ([osresearch/airbreak](https://github.com/osresearch/airbreak)); the *Base iVAPS+AutoEPAP* package
+repackages that output as a byte-exact patch and lists the option set that produces it. This patch uses, of that
+base, the custom-settings framework of airbreak-plus (the menu registry, reclaimed variables,
+the hook at the Mask call) and the unlocked Mode list (Mode PAC, on which PCV is built). The breath timing of PCV
+follows `breath.c` of the Airbreak project, as stated below. A factory image patched with a smaller airbreak-plus
+option set was not tried.
+
 ## Revision 2026-11-23: the value "Off" of Target Vt follows the language
 
 **Fixed.** With Target Vt at Off, the row showed the English word "Off" in every language (in Portuguese

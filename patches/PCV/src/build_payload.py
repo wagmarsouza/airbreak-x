@@ -30,7 +30,7 @@ SYMS = {'fw_malloc': 0x08063D5D, 'fw_add_item': 0x08064E8D, 'fw_inplace_ctor': 0
         'fw_variable_set': 0x08066E7F, 'fw_string': 0x0806D09F, 'fw_wave_step': 0x080B03A5, 'fw_vent_step': 0x080A41C1,
         'fw_servo_step': 0x080ABB4D, 'fw_filter_init': 0x080BF1A1, 'fw_filter170_init': 0x080BDC43, 'fw_ivars': 0x2000E750,
         'fw_vent_obj': 0x200130C0, 'fw_servo_obj': 0x20017804}
-VARIANTS = [('.', 0x080FF228), ('from_v25', 0x0803BB84)]     # folder, pcv_chain_mask
+VARIANTS = [('.', 0x080FF228), ('from_v25', 0x0803BB80)]     # folder, pcv_chain_mask
 HOOKS = [('hook_mode', 0x08062058, 'pcv_hook_mode'), ('hook_rise', 0x080623DE, 'pcv_hook_rise'), ('hook_mask', 0x08062414, 'pcv_hook_mask')]
 STR_MODE_BASE = 29460                          # id of the first of the 13 new string records of the Mode options
 POINTERS = [('step_wave', 'pcv_wave_step')]

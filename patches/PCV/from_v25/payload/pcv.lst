@@ -1,5 +1,5 @@
 
-pcv_0803BB84.elf:     file format elf32-littlearm
+pcv_0803BB80.elf:     file format elf32-littlearm
 
 Contents of section .text:
  803ea10 0949ac23 0022ae2b 04bfaf23 04310133  .I.#.".+...#.1.3
@@ -36,7 +36,7 @@ Contents of section .text:
  803ec00 70b50546 1c200e46 25f0a8f8 044650b1  p..F. .F%....FP.
  803ec10 4ff4fa71 002227f0 21fc064b 23602146  O..q."'.!..K#`!F
  803ec20 284626f0 33f93146 2846bde8 7040fcf7  (F&.3.1F(F..p@..
- 803ec30 a9bf00bf 1cef0308 08b527f0 8bf868b1  ..........'...h.
+ 803ec30 a7bf00bf 1cef0308 08b527f0 8bf868b1  ..........'...h.
  803ec40 0268074b 9a4209d1 4369da68 054b1168  .h.K.B..Ci.h.K.h
  803ec50 994201bf 044b1360 40330360 08bd00bf  .B...K.`@3.`....
  803ec60 14370f08 7c560f08 a0ef0308 29b1044b  .7..|V......)..K
@@ -339,7 +339,7 @@ Disassembly of section .text:
  803ec26:	4631      	mov	r1, r6
  803ec28:	4628      	mov	r0, r5
  803ec2a:	e8bd 4070 	ldmia.w	sp!, {r4, r5, r6, lr}
- 803ec2e:	f7fc bfa9 	b.w	803bb84 <pcv_chain_mask-0x1>
+ 803ec2e:	f7fc bfa7 	b.w	803bb80 <pcv_chain_mask-0x1>
  803ec32:	bf00      	nop
  803ec34:	0803ef1c 	.word	0x0803ef1c
 

@@ -21,9 +21,9 @@
  "models": {
   "ASV": {
    "input_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v25_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "input_sha1": "56f53fb6f8bd3ff663922389d32f5cf2f983f113",
+   "input_sha1": "38799a16e40b6aba6e1b0ef055af209bd3c292f0",
    "output_name": "MOD-S10-ASV-safev2-permode-ramp-iVAPS-Id-AutoEPAP-SX567-0401-ordem_ComoQuero_v26_Altura2_Agrupado_BlocoSel_Formato_PreviaAoVivo_LearnTargets_Roof12_ColPalette_PermodeLive_RampAuto_AutoLight_KPAP.bin",
-   "output_sha1": "f0d75233acd7d6611d4553d1f400f58fd327ba1f"
+   "output_sha1": "21de25a69fae00670f875bd200da40ffdecb8bfb"
   }
  },
  "regions": [
@@ -85,7 +85,7 @@
    },
    "new": {
     "file": "payload/pcv_code.bin",
-    "sha1": "e159476f840ff4c182374e8a77c244bbcc4fb7b6"
+    "sha1": "cc6425c8a5adf32480be4fe25bd41ed75767bd1c"
    }
   },
   {
@@ -121,7 +121,7 @@
    "length": 4,
    "kind": "hook",
    "title": "Clinical Settings list: the call that appends the Mask item, bl lw_hook_mask (APAP Lowenstein) -> bl pcv_hook_mask",
-   "old": "d9f7b6fb",
+   "old": "d9f7b4fb",
    "new": "dcf7f4fb"
   },
   {

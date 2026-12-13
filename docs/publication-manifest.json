@@ -4217,29 +4217,29 @@
     {
       "path": "patches/PCV/from_v25/patch.json",
       "bytes": 6050,
-      "source_sha256": "73933b3f1aa748e5380abab3d4c4ca3b6d1ad24924faab9a39df3f9e3a4480af",
-      "sha256": "73933b3f1aa748e5380abab3d4c4ca3b6d1ad24924faab9a39df3f9e3a4480af",
+      "source_sha256": "ff899fa321a1ba5d10348fe030f3f278fac6efa119e5a9fce154b27134a8e97e",
+      "sha256": "ff899fa321a1ba5d10348fe030f3f278fac6efa119e5a9fce154b27134a8e97e",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/PCV/from_v25/payload/pcv.lst",
       "bytes": 29407,
-      "source_sha256": "3c30718c179f20cb97ae13e25d84d116931a610d7c2c7207f6f5775c3bd8b6ec",
-      "sha256": "3c30718c179f20cb97ae13e25d84d116931a610d7c2c7207f6f5775c3bd8b6ec",
+      "source_sha256": "ad81401d43505a6f8d8bd82514996a89b1d7e51726c082495ded5f47a69854d6",
+      "sha256": "ad81401d43505a6f8d8bd82514996a89b1d7e51726c082495ded5f47a69854d6",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/PCV/from_v25/payload/pcv.sym",
       "bytes": 429,
-      "source_sha256": "6897bc469d190a3b07cca467970fe621a66ba2798ebae6a774db2b27088fce6c",
-      "sha256": "6897bc469d190a3b07cca467970fe621a66ba2798ebae6a774db2b27088fce6c",
+      "source_sha256": "46c72acb2938c4af8f4c9687b48dcb30060af07ac2923a2565992ba88356c724",
+      "sha256": "46c72acb2938c4af8f4c9687b48dcb30060af07ac2923a2565992ba88356c724",
       "workstation_path_redacted": false
     },
     {
       "path": "patches/PCV/from_v25/payload/pcv_code.bin",
       "bytes": 1744,
-      "source_sha256": "08c38e2bcafd299dd2791d081a592d3ade65126f8026348de21f2e2c01065684",
-      "sha256": "08c38e2bcafd299dd2791d081a592d3ade65126f8026348de21f2e2c01065684",
+      "source_sha256": "21e9affbee4329877d88c8986c9a7adc30ec8dd73236a03782fb71218210dd2e",
+      "sha256": "21e9affbee4329877d88c8986c9a7adc30ec8dd73236a03782fb71218210dd2e",
       "workstation_path_redacted": false
     },
     {
@@ -4279,9 +4279,9 @@
     },
     {
       "path": "patches/PCV/README.md",
-      "bytes": 84450,
-      "source_sha256": "01e46ff4606f0ffce8c8337f1739f6dfde8cd1c71feadd3bf31670490c5af96b",
-      "sha256": "01e46ff4606f0ffce8c8337f1739f6dfde8cd1c71feadd3bf31670490c5af96b",
+      "bytes": 86356,
+      "source_sha256": "3d42a316e8d55e8560e661d2d8ec2d2a7196448e64e9eebb1265de0ca4be7ebb",
+      "sha256": "3d42a316e8d55e8560e661d2d8ec2d2a7196448e64e9eebb1265de0ca4be7ebb",
       "workstation_path_redacted": false
     },
     {
@@ -4488,6 +4488,27 @@
       "workstation_path_redacted": false
     },
     {
+      "path": "patches/PCV/src/build/pcv_0803BB80.bin",
+      "bytes": 1744,
+      "source_sha256": "21e9affbee4329877d88c8986c9a7adc30ec8dd73236a03782fb71218210dd2e",
+      "sha256": "21e9affbee4329877d88c8986c9a7adc30ec8dd73236a03782fb71218210dd2e",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/PCV/src/build/pcv_0803BB80.elf",
+      "bytes": 5984,
+      "source_sha256": "b7512e06f912ec1d5c6c445fb0e49340b56cd16209f159667a61b085ec8ef9d5",
+      "sha256": "b7512e06f912ec1d5c6c445fb0e49340b56cd16209f159667a61b085ec8ef9d5",
+      "workstation_path_redacted": false
+    },
+    {
+      "path": "patches/PCV/src/build/pcv_0803BB80.ld",
+      "bytes": 121,
+      "source_sha256": "6030a2c56ccf6cd4e733371d79b9e07aaa056712954d6972cb459f4c4c3a6307",
+      "sha256": "6030a2c56ccf6cd4e733371d79b9e07aaa056712954d6972cb459f4c4c3a6307",
+      "workstation_path_redacted": false
+    },
+    {
       "path": "patches/PCV/src/build/pcv_0803BB84.bin",
       "bytes": 1744,
       "source_sha256": "08c38e2bcafd299dd2791d081a592d3ade65126f8026348de21f2e2c01065684",
@@ -4553,8 +4574,8 @@
     {
       "path": "patches/PCV/src/build_payload.py",
       "bytes": 5268,
-      "source_sha256": "de074871cfc66084fdfc6debcd78c4dc20efc721767e953adaeb2ef12015deff",
-      "sha256": "de074871cfc66084fdfc6debcd78c4dc20efc721767e953adaeb2ef12015deff",
+      "source_sha256": "da8c0dfd17c8745422ff2ac5518befab790314c62d27cf23eee637c875e6996d",
+      "sha256": "da8c0dfd17c8745422ff2ac5518befab790314c62d27cf23eee637c875e6996d",
       "workstation_path_redacted": false
     },
     {
@@ -4580,9 +4601,9 @@
     },
     {
       "path": "patches/PCV/tools/check_stack.py",
-      "bytes": 6221,
-      "source_sha256": "0adac160994bcb43b0075ef3a314c8bb284b8ac22d15525f7820b406492a1894",
-      "sha256": "0adac160994bcb43b0075ef3a314c8bb284b8ac22d15525f7820b406492a1894",
+      "bytes": 6202,
+      "source_sha256": "e6b3d99f5db9e0f11641c14167362b2c6992c5039db2825b575ecaab432c0c5d",
+      "sha256": "e6b3d99f5db9e0f11641c14167362b2c6992c5039db2825b575ecaab432c0c5d",
       "workstation_path_redacted": false
     },
     {
