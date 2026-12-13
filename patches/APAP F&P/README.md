@@ -73,14 +73,18 @@ revised.)
 * `src/build_payload.py`: the two blocks of each variant rebuilt from the sources equal the stored ones; the hook
   instructions and the method pointers equal `patch.json`.
 * `tools/check_stack.py`: no injected byte shared with any package of the chain behind each variant.
-* `tools/unit_test_apapfp.py` (Unicorn) on the output of the variant `.`: ALL PASSED, 80 checks.
-* On the author's own build of the chain, made from these same sources (it has one more step right after this
-  package, which is not part of this collection, so its images are not byte for byte the ones of this folder):
-  `tools/unit_test_apapfp.py` 107 of 107 checks on the image that follows this package and 92 of 92 on the image at
-  the end of the chain; softPAP 3 end to end with the factory routines running, 15 of 15; the SD card lines, 18 of
-  18; the rule between KPAP, EPR and softPAP, 102 of 102, with the build of 2026-12-05 as a control. In the
-  emulator, without a window, the frames of three walks through the Settings list and into therapy (65 frames) are
-  the same as before this revision except the three that show a row added by that extra step.
+* `tools/unit_test_apapfp.py` (Unicorn): ALL PASSED on both output images, 80 checks on the variant `.` and 107
+  on `from_v26/` (the second with its symbol file and its input image, which adds the checks of KPAP in the other
+  modes and of the menu routines).
+* On the output of `from_v26/`, in Unicorn with the factory EPR routine and the factory final-pressure routine
+  running: softPAP 3 end to end, 15 of 15 checks; the two pressure lines of the SD card, 18 of 18; the rule between
+  KPAP, EPR and softPAP (one comfort layer at a time, the last setting wins), 102 of 102, with the build of
+  2026-12-05 as a control (there EPR and KPAP added up and softPAP silenced KPAP). The scripts of this point use
+  this package's test harness but are not part of this folder.
+* In the emulator, without a window, on the author's own build of the chain (made from these same sources, with one
+  more step right after this package that is not part of this collection): the frames of three walks through the
+  Settings list and into therapy (65 frames) are the same as before this revision except the three that show a
+  row added by that extra step. The images of this folder themselves were not run in the emulator.
 * `tools/check_readme.py` does not pass on this file: it also checks the byte listings written for earlier builds.
 
 Not tested: any device. The rules of Mode APAP F&P were measured on recordings of one Fisher & Paykel SleepStyle+
